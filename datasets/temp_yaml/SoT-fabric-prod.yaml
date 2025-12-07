@@ -1,0 +1,10 @@
+- dns_domain: prod.lpl.com
+  dns_servers: 192.168.11.12, 192.168.10.12
+  fabric_as: 65511
+  fabric_in_mgmt_subnet: 10.105.145.0/24
+  fabric_name: ash-prod
+  fabric_out_mgmt_subnet: 10.105.58.0/24
+  in_mgmt_epg: default
+  ntp_servers: pccnapv-fsntp01.corp.lpl.com, pccnapv-fsntp02.corp.lpl.com
+  out_mgmt_epg: default
+  tacacs_servers: null

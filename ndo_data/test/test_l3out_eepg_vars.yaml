@@ -1,0 +1,36 @@
+contract_list: []
+filter_list: []
+l3out_eepg_policy: []
+l3out_eepg_routing: []
+l3outs:
+- l3out_name: lda-common-to-palo-internal-l3out
+  l3out_schema_name: lda-routing
+  l3out_template_name: lda-common-int-routing
+  state: present
+  vrf_name: lda-int
+  vrf_schema: lda-routing
+  vrf_template: lda-common-int-routing
+- l3out_name: lda-common-to-palo-dmz-l3out
+  l3out_schema_name: lda-routing
+  l3out_template_name: lda-common-dmz-routing
+  state: present
+  vrf_name: lda-dmz
+  vrf_schema: lda-routing
+  vrf_template: lda-common-dmz-routing
+- l3out_name: lda-common-to-qacore
+  l3out_schema_name: lda-routing
+  l3out_template_name: lda-common-int-routing
+  state: present
+  vrf_name: lda-int
+  vrf_schema: lda-routing
+  vrf_template: lda-common-int-routing
+template_to_deploy:
+- schema_name: lda-routing
+  state: present
+  template_name: lda-common-int-routing
+  tenant: common
+- schema_name: lda-routing
+  state: present
+  template_name: lda-common-dmz-routing
+  tenant: common
+templates: []

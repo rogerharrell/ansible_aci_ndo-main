@@ -1,0 +1,31 @@
+- name: deploy static interfaces to EPGs
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    #- aci_data/aci-epg_bulk_load_data.yaml
+    - uid_pwd.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      #username: "{{ aci_nw_local_username}}"
+      #password: "{{ aci_nw_local_password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: FALSE
+
+  tasks:
+    
+    - name: Associate Interface to EPGs in ACI
+      cisco.aci.aci_bulk_static_binding_to_epg:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        ap: "{{ item.ap }}"
+        epg: "{{ item.epg  }}"
+        interface_configs: "{{ item.interface_configs  }}"
+        state: "{{ item.state  }}"
+      loop: "{{ epg_data }}"

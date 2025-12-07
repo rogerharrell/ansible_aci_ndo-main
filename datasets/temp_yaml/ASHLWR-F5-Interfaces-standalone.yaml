@@ -1,0 +1,72 @@
+- a-side_desc: Mon_To:lwrnlbp-fc13101_EquinixVA_Rack109_RU06_Mgmt/P1
+  a-side_device/if_pair: 'LDQA Rack310 F5-R4800 LTM INT #1Mgmt/P1'
+  a-side_hostname: lwrnlbp-fc13101
+  a-side_model: r4800
+  a-side_nickname: 'LDQA Rack310 F5-R4800 LTM INT #1'
+  a-side_node_id: QAP-109-24
+  a-side_port: Mgmt/P1
+  a-side_rack: 109
+  a-side_ru: RU06
+  a-side_s/n: f5-jaqh-ilby
+  a-side_sfp/qsfp_(if_used): N/A
+  a-side_step-down_qsfp_(if_used): N/A
+  a-side_type: APP
+  aci_int_cfg?: F5 - ACP8/8
+  cable_done?: null
+  cable_part_number: CAT6 7FT Yellow
+  i/o_category: Ethernet
+  inrack/crossrack: null
+  leaf-int-profile: null
+  notes: null
+  run-id: QAP-109-174
+  speed: 1G
+  vpc: null
+  z-side_desc: Mon_To:lwrnswp-flef201_EquinixVA_Rack109_RU10_Eth1/4
+  z-side_device/if_pair: 'LDQA-Rack109 93240 Leaf #1Eth1/4'
+  z-side_hostname: lwrnswp-flef201
+  z-side_model: N9K-C93240YC-FX2
+  z-side_nickname: 'LDQA-Rack109 93240 Leaf #1'
+  z-side_node_id: QAP-109-22
+  z-side_port: Eth1/4
+  z-side_rack: 109
+  z-side_ru: RU10
+  z-side_s/n: FDO285011KV
+  z-side_sfp/qsfp_(if_used): 1G Copper Optic
+  z-side_step-down_qsfp_(if_used): N/A
+  z-side_type: SWC
+- a-side_desc: Mon_To:lwrdlbp-fc13101_EquinixVA_Rack109_RU05_Mgmt/P1
+  a-side_device/if_pair: 'LDQA Rack310 F5-R4800 LTM DMZ #1Mgmt/P1'
+  a-side_hostname: lwrdlbp-fc13101
+  a-side_model: r4800
+  a-side_nickname: 'LDQA Rack310 F5-R4800 LTM DMZ #1'
+  a-side_node_id: QAP-109-25
+  a-side_port: Mgmt/P1
+  a-side_rack: 109
+  a-side_ru: RU05
+  a-side_s/n: f5-khcm-dkft
+  a-side_sfp/qsfp_(if_used): N/A
+  a-side_step-down_qsfp_(if_used): N/A
+  a-side_type: APP
+  aci_int_cfg?: F5 - ACP8/8
+  cable_done?: null
+  cable_part_number: CAT6 7FT Yellow
+  i/o_category: Ethernet
+  inrack/crossrack: null
+  leaf-int-profile: null
+  notes: null
+  run-id: QAP-109-182
+  speed: 1G
+  vpc: null
+  z-side_desc: Mon_To:lwrnswp-flef202_EquinixVA_Rack109_RU08_Eth1/4
+  z-side_device/if_pair: 'LDQA-Rack109 93240 Leaf #2Eth1/4'
+  z-side_hostname: lwrnswp-flef202
+  z-side_model: N9K-C93240YC-FX2
+  z-side_nickname: 'LDQA-Rack109 93240 Leaf #2'
+  z-side_node_id: QAP-109-23
+  z-side_port: Eth1/4
+  z-side_rack: 109
+  z-side_ru: RU08
+  z-side_s/n: FDO28521F52
+  z-side_sfp/qsfp_(if_used): 1G Copper Optic
+  z-side_step-down_qsfp_(if_used): N/A
+  z-side_type: SWC

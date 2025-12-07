@@ -1,0 +1,16 @@
+epgs:
+- bd: compute-mgmt-bd
+  epg_anp: vmware-ap
+  epg_name: esx-mgmt-epg
+- bd: common-dmz-servers-bd
+  epg_anp: dmz-ap
+  epg_name: prd-dmz-ad-epg
+- bd: compute-mgmt-dmz-bd
+  epg_anp: vmware-ap
+  epg_name: esxmgmt-epg
+- bd: netsec-mgmt-common-dmz-bd
+  epg_anp: dmz-ap
+  epg_name: prd-dmz-infosec_scan-epg
+- bd: common-internal-servers-bd
+  epg_anp: internal-ap
+  epg_name: prd-n-prd-n-ad-epg

@@ -1,0 +1,13 @@
+l3out,eepg_name,subnets,vrf,schema,template
+qf0-common-to-qacore,qf0-common-to-qacore-policy-eepg,"10.0.0.0/8,172.16.0.0/12,192.168.0.0/16",qf0-int,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-palo-internal-l3out,qf0-common-to-palo-internal-policy-eepg,0.0.0.0/0,qf0-int,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-palo-dmz-l3out,qf0-common-to-palo-dmz-policy-eepg,0.0.0.0/0,qf0-dmz,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-internal-f5s-l3out,qf0-c-f5-int-self-policy-eepg,10.148.1.192/28,qf0-int,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-dmz-f5s-l3out,qf0-c-f5-dmz-self-policy-eepg,10.148.65.192/28,qf0-dmz,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-internal-f5s-l3out,qf0-c-f5-int-vips-policy-eepg,10.148.16.0/23,qf0-int,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-dmz-f5s-l3out,qf0-c-f5-dmz-vips-policy-eepg,10.148.80.0/23,qf0-dmz,qf0-policy-eepg,qf0-policy-eepg
+qf0-common-to-qacore,qf0-common-to-qacore-routing-eepg,10.148.0.0/17,qf0-int,qf0-routing,qf0-common-int-routing
+qf0-common-to-palo-internal-l3out,qf0-common-to-palo-internal-routing-eepg,10.148.0.0/19,qf0-int,qf0-routing,qf0-common-int-routing
+qf0-common-to-internal-f5s-l3out,qf0-common-int-f5-routing-eepg,,qf0-int,qf0-routing,qf0-common-int-routing
+qf0-common-to-palo-dmz-l3out,qf0-common-to-palo-dmz-routing-eepg,10.148.64.0/19,qf0-dmz,qf0-routing,qf0-common-dmz-routing
+qf0-common-to-dmz-f5s-l3out,qf0-common-dmz-f5-routing-eepg,,qf0-dmz,qf0-routing,qf0-common-dmz-routing

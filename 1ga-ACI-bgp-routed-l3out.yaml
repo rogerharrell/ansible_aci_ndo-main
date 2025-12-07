@@ -1,0 +1,344 @@
+- name: ACI L3Outs
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      # username: "{{ username }}"
+      # password: "{{ password }}"
+      username: "{{ aci_nw_local_username}}"
+      password: "{{ aci_nw_local_password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: False
+  
+  vars_files:
+    - uid_pwd.yaml
+    #- aci_vars.yaml
+    - aci_data/aci-routed-link.yaml
+
+  tasks:
+  ################################################
+  #####     L3 Outs                           ####
+  ################################################
+    
+    - name: Add a new L3Out
+      cisco.aci.aci_l3out:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        name: "{{ item.name }}"
+        domain: "{{ item.domain }}"
+        vrf: "{{ item.vrf }}"
+        l3protocol: "{{ item.l3protocol }}"
+        state: "{{ item.state }}"
+      loop: "{{ bgp }}"
+      when: bgp | length > 0
+      tags:
+        - 'l3out_details'
+
+    - name: Add a new L3Out node profile shell
+      cisco.aci.aci_l3out_logical_node_profile:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        node_profile: "{{ item.node_profile }}"
+        l3out: "{{ item.name }}"
+        state: "{{ item.state }}"
+      loop: "{{ bgp_nodep }}"
+      when: bgp_nodep | length > 0
+      tags:
+        - 'l3out_nodep'
+    - name: Add a new L3Out node profile detail 
+      cisco.aci.aci_l3out_logical_node:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        node_profile: "{{ item.node_profile }}"
+        l3out: "{{ item.name }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        router_id: "{{ item.router_id }}"
+        router_id_as_loopback: "{{ item.router_id_as_loopback }}"
+        state: "{{ item.state }}"
+      loop: "{{ bgp_nodep }}"
+      when: bgp_nodep | length > 0
+      tags:
+        - 'l3out_nodep_details'
+    - name: Add a new interface profile
+      cisco.aci.aci_l3out_logical_interface_profile:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        state: "{{ item.state }}"
+      loop: "{{ bgp_nodep }}"
+      when: bgp_nodep | length > 0
+      tags:
+        - "int_p" 
+
+
+    - name: Add a new routed interface for bgp
+      cisco.aci.aci_l3out_interface:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.path_ep }}"
+        interface_type: "{{ item.interface_type }}"
+        address:  "{{ item.interface_ip }}"
+        mtu: "{{ item.mtu }}"
+        state: "{{ item.state }}"
+      loop: "{{ bgp_nodep_int_routed }}"
+      when: bgp_nodep_int_routed | length > 0
+      tags:
+        - "int_p" 
+
+    - name: Add a new routed sub-interface for bgp
+      cisco.aci.aci_l3out_interface:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.path_ep }}"
+        encap: "{{ item.encaps }}"
+        interface_type: "{{ item.interface_type }}"
+        address:  "{{ item.interface_ip }}"
+        mtu: "{{ item.mtu }}"
+        state: "{{ item.state }}"
+      loop: "{{ bgp_nodep_int_sub }}"
+      when: bgp_nodep_int_sub | length > 0
+      tags:
+        - "int_p" 
+
+    - name: Add a new bgp peer for sub-interface
+      cisco.aci.aci_l3out_bgp_peer:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.path_ep }}"
+        remote_asn: "{{ item.remote_asn }}"
+        local_as_number: "{{ item.local_as_number }}"
+        peer_ip:  "{{ item.peer_ip }}"
+        bgp_password: "3n1gma"
+        state: "{{ item.state }}"
+        peer_controls:
+          - bfd
+      loop: "{{ bgp_nodep_int_sub }}"
+      when: bgp_nodep_int_sub | length > 0
+      tags:
+        - 'l3out_bgp_peer'
+
+    - name: Create a VPC svi interface,
+      cisco.aci.aci_l3out_interface:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.vpc_node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        interface_type: ext-svi
+        encap: "{{ item.svi }}"
+        mode: regular
+        state: present
+      loop: "{{ bgp_nodep_int_svi }}"
+      when: bgp_nodep_int_svi | length > 0
+      tags:
+        - "int_create_svi" 
+
+    - name: Create a VPC member based pod, node and path
+      cisco.aci.aci_l3out_logical_interface_vpc_member:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.vpc_node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        side: A
+        address: "{{ item.a_ip }}"
+        state: present
+      loop: "{{ bgp_nodep_int_svi }}"
+      when: bgp_nodep_int_svi | length > 0 
+      tags:
+        - "int_ab_ip_next" 
+    - name: Create a VPC member based pod, node and path
+      cisco.aci.aci_l3out_logical_interface_vpc_member:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.vpc_node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        side: B
+        address: "{{ item.b_ip }}"
+        state: present
+      loop: "{{ bgp_nodep_int_svi }}"
+      when: bgp_nodep_int_svi | length > 0  
+      tags:
+        - "int_ab_ip_next" 
+
+    - name: Add a new bgp peer for sub-interface
+      cisco.aci.aci_l3out_bgp_peer:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.vpc_node_id }}"
+        path_ep: "{{ item.path_ep }}"
+        remote_asn: "{{ item.remote_asn }}"
+        local_as_number: "{{ item.local_as_number }}"
+        peer_ip:  "{{ item.peer_ip }}"
+        bgp_password: "3n1gma"
+        state: "{{ item.state }}"
+        peer_controls:
+          - bfd
+      loop: "{{ bgp_nodep_int_svi }}"
+      when: bgp_nodep_int_svi | length > 0
+      tags:
+        - 'l3out_bgp_peer_svi'
+    - name: Add a new OSPF L3Out
+      cisco.aci.aci_l3out:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        name: "{{ item.name }}"
+        domain: "{{ item.domain }}"
+        vrf: "{{ item.vrf }}"
+        l3protocol: "{{ item.l3protocol }}"
+        state: "{{ item.state }}"
+      loop: "{{ ospf }}"
+      when: ospf | length > 0
+    - name: Add a new ospf L3Out node profile shell
+      cisco.aci.aci_l3out_logical_node_profile:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        node_profile: "{{ item.node_profile }}"
+        l3out: "{{ item.name }}"
+        state: "{{ item.state }}"
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+    - name: Add a new ospf L3Out node profile detail 
+      cisco.aci.aci_l3out_logical_node:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        node_profile: "{{ item.node_profile }}"
+        l3out: "{{ item.name }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        router_id: "{{ item.router_id }}"
+        router_id_as_loopback: 'no'
+        state: "{{ item.state }}"
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+    - name: Add a new ospf interface profile
+      cisco.aci.aci_l3out_logical_interface_profile:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        state: present
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+    - name: Create a ospf VPC svi interface,
+      cisco.aci.aci_l3out_interface:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.vpc_node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        interface_type: ext-svi
+        encap: "{{ item.svi }}"
+        mode: regular
+        state: present
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+    - name: Create a ospf VPC member based pod, node and path
+      cisco.aci.aci_l3out_logical_interface_vpc_member:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        side: A
+        address: "{{ item.a_ip }}"
+        state: present
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+      tags:
+        - "int_a_ip_next_sec" 
+    - name: Create a VPC secondary IP
+      cisco.aci.aci_l3out_interface_secondary_ip:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        side: A
+        address: "{{ item.secondary }}"
+        state: present
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+      tags:
+        - "int_a_ip_next_sec" 
+    - name: Create a VPC member based pod, node and path
+      cisco.aci.aci_l3out_logical_interface_vpc_member:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        side: B
+        address: "{{ item.b_ip }}"
+        state: present
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+      tags:
+        - "int_a_ip_next_sec" 
+    - name: Create a VPC secondary IP
+      cisco.aci.aci_l3out_interface_secondary_ip:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        l3out: "{{ item.name }}"
+        node_profile: "{{ item.node_profile}}"
+        interface_profile: "{{ item.interface_profile }}"
+        pod_id: "{{ item.pod_id }}"
+        node_id: "{{ item.node_id }}"
+        path_ep: "{{ item.vpc_interface }}"
+        side: B
+        address: "{{ item.secondary }}"
+        state: present
+      loop: "{{ ospf_nodep }}"
+      when: ospf_nodep | length > 0
+      tags:
+        - "int_a_ip_next_sec" 

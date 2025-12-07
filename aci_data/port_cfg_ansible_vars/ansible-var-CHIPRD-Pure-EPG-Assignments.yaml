@@ -1,0 +1,71 @@
+epg_data:
+- ap: internal-ap
+  epg: prd-n-techfound_infra-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 420
+    interface: 1/5
+    interface_mode: untagged
+    leafs: 217
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 420
+    interface: 1/5
+    interface_mode: untagged
+    leafs: 218
+    pod: 1
+  state: present
+  tenant: prd-techfound_infra
+- ap: internal-ap
+  epg: prd-n-replicate-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/39
+    interface_mode: untagged
+    leafs: 217
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/39
+    interface_mode: untagged
+    leafs: 218
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/40
+    interface_mode: untagged
+    leafs: 217
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/40
+    interface_mode: untagged
+    leafs: 218
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/41
+    interface_mode: untagged
+    leafs: 217
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/41
+    interface_mode: untagged
+    leafs: 218
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/42
+    interface_mode: untagged
+    leafs: 217
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/42
+    interface_mode: untagged
+    leafs: 218
+    pod: 1
+  state: present
+  tenant: prd-storage

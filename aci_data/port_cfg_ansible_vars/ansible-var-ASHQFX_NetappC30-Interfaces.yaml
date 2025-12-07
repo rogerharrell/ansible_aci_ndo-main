@@ -1,0 +1,144 @@
+interface_policy_group:
+  leaf:
+    vpc_pc:
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: 25gb-server
+      lldp: lldp-on
+      name: q00nstp-fnacls_a-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: 25gb-server
+      lldp: lldp-on
+      name: q00nstp-fnacls_b-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: 25gb-server
+      lldp: lldp-on
+      name: q0anstp-fnacls_a-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: 25gb-server
+      lldp: lldp-on
+      name: q0anstp-fnacls_b-vpc
+      portchannel: lacp-active
+interface_selectors:
+- desc: Q00NSTP-FNACLS_A Mgmt/P1
+  desired_state: present
+  end: '5'
+  from: '5'
+  ifProf: q0answp-flef205
+  ifSel: eth1_5
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: Q00NSTP-FNACLS_B Mgmt/P1
+  desired_state: present
+  end: '5'
+  from: '5'
+  ifProf: q0answp-flef206
+  ifSel: eth1_5
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: Q0ANSTP-FNACLS_A Mgmt/P1
+  desired_state: present
+  end: '6'
+  from: '6'
+  ifProf: q0answp-flef205
+  ifSel: eth1_6
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: Q0ANSTP-FNACLS_B Mgmt/P1
+  desired_state: present
+  end: '6'
+  from: '6'
+  ifProf: q0answp-flef206
+  ifSel: eth1_6
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: Q00NSTP-FNACLS_A Card3/e2a
+  desired_state: present
+  end: '7'
+  from: '7'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_7
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q00nstp-fnacls_a-vpc
+- desc: Q00NSTP-FNACLS_A Card3/e2b
+  desired_state: present
+  end: '7'
+  from: '7'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_7
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q00nstp-fnacls_a-vpc
+- desc: Q00NSTP-FNACLS_B Card3/e2a
+  desired_state: present
+  end: '8'
+  from: '8'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_8
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q00nstp-fnacls_b-vpc
+- desc: Q00NSTP-FNACLS_B Card3/e2b
+  desired_state: present
+  end: '8'
+  from: '8'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_8
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q00nstp-fnacls_b-vpc
+- desc: Q0ANSTP-FNACLS_A Card3/e2a
+  desired_state: present
+  end: '9'
+  from: '9'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_9
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anstp-fnacls_a-vpc
+- desc: Q0ANSTP-FNACLS_A Card3/e2b
+  desired_state: present
+  end: '9'
+  from: '9'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_9
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anstp-fnacls_a-vpc
+- desc: Q0ANSTP-FNACLS_B Card3/e2a
+  desired_state: present
+  end: '10'
+  from: '10'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_10
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anstp-fnacls_b-vpc
+- desc: Q0ANSTP-FNACLS_B Card3/e2b
+  desired_state: present
+  end: '10'
+  from: '10'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_10
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anstp-fnacls_b-vpc

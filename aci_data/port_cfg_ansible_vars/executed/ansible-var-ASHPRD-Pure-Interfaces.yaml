@@ -1,0 +1,94 @@
+interface_policy_group:
+  leaf:
+    vpc_pc: []
+interface_selectors:
+- desc: pcanstp-pure01 C0/Mgmt/Eth0
+  desired_state: present
+  end: '8'
+  from: '8'
+  ifProf: pcanswp-flef217
+  ifSel: eth1_8
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: pcanstp-pure01 C1/Mgmt/Eth0
+  desired_state: present
+  end: '8'
+  from: '8'
+  ifProf: pcanswp-flef218
+  ifSel: eth1_8
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: pcanstp-pure01 C0/PCIE2/P1
+  desired_state: present
+  end: '39'
+  from: '39'
+  ifProf: pcanswp-flef217
+  ifSel: eth1_39
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C0/PCIE2/P2
+  desired_state: present
+  end: '39'
+  from: '39'
+  ifProf: pcanswp-flef218
+  ifSel: eth1_39
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C0/PCIE3/P1
+  desired_state: present
+  end: '40'
+  from: '40'
+  ifProf: pcanswp-flef217
+  ifSel: eth1_40
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C0/PCIE3/P2
+  desired_state: present
+  end: '40'
+  from: '40'
+  ifProf: pcanswp-flef218
+  ifSel: eth1_40
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C1/PCIE2/P1
+  desired_state: present
+  end: '41'
+  from: '41'
+  ifProf: pcanswp-flef217
+  ifSel: eth1_41
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C1/PCIE2/P2
+  desired_state: present
+  end: '41'
+  from: '41'
+  ifProf: pcanswp-flef218
+  ifSel: eth1_41
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C1/PCIE3/P1
+  desired_state: present
+  end: '42'
+  from: '42'
+  ifProf: pcanswp-flef217
+  ifSel: eth1_42
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: pcanstp-pure01 C1/PCIE3/P2
+  desired_state: present
+  end: '42'
+  from: '42'
+  ifProf: pcanswp-flef218
+  ifSel: eth1_42
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server

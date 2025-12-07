@@ -1,0 +1,30 @@
+fabric:
+- fabric_as: 65511
+  fabric_name: ash-prod
+  fabric_in_mgmt_subnet: 10.105.145.0/24
+  in_mgmt_epg: default
+  out_mgmt_epg: default
+  fabric_out_mgmt_subnet: 10.105.58.0/24
+  ntp_servers:
+  - pccnapv-fsntp01.corp.lpl.com
+  - pccnapv-fsntp02.corp.lpl.com
+  tacacs_servers: null
+  dns_servers:
+  - 192.168.11.12
+  - 192.168.10.12
+  dns_domain: prod.lpl.com
+- fabric_as: 65510
+  fabric_name: ash-lda
+  fabric_in_mgmt_subnet: 10.105.145.0/24
+  in_mgmt_epg: default
+  out_mgmt_epg: default
+  fabric_out_mgmt_subnet: 10.105.58.0/24
+  ntp_servers:
+  - pccnapv-fsntp01.corp.lpl.com
+  - pccnapv-fsntp02.corp.lpl.com
+  - 4.1.1.2
+  tacacs_servers: null
+  dns_servers:
+  - 192.168.11.12
+  - 192.168.10.12
+  dns_domain: ldqa.com

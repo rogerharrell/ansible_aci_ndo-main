@@ -1,0 +1,34 @@
+- name: deploy Interfaces only
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - aci_data/aci-interface_selectors.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: "{{ validate_certs }}"
+
+  tasks:
+    
+    - name: Associate Interface Selector to Interface Leaf Profile
+      cisco.aci.aci_access_port_to_interface_policy_leaf_profile:
+        <<: *connection_details
+        leaf_interface_profile: "{{ item.ifProf}}"
+        access_port_selector: "{{ item.ifSel}}"
+        interface_type: "{{ item.iftype }}"
+        leaf_port_blk: "{{ item.lfblk  }}"
+        from_port: "{{ item.from }}"
+        to_port: "{{ item.end }}"
+        policy_group: "{{ item.polGrp}}"
+        description: "{{ item.desc}}"
+        state: "{{ item.desired_state }}"
+        #state: "absent"
+      loop: "{{ interface_selectors }}"

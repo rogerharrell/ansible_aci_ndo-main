@@ -1,0 +1,222 @@
+- A-Side Desc: Mon_To:Q0ANSTP-INF02T_EquinixVA_Rack108_RU23_Node1/Eth9
+  A-Side Device/IF Pair: 'QAP2-Rack108 Infinidat F1404T #1Node1/Eth9'
+  A-Side Hostname: Q0ANSTP-INF02T
+  A-Side Model: F1404T
+  A-Side Nickname: 'QAP2-Rack108 Infinidat F1404T #1'
+  A-Side Node ID: QAP-108-06
+  A-Side Port: Node1/Eth9
+  A-Side RU: RU23
+  A-Side Rack: 108
+  A-Side S/N: IBOX4548
+  A-Side SFP/QSFP (if used): N/A
+  A-Side Step-Down QSFP (if used): N/A
+  A-Side Type: STG
+  ACI Int CFG?: infinidatData-inProg
+  Cable Done?: null
+  Cable Part Number: OM4 3M
+  I/O Category: Ethernet
+  InRack/CrossRack: null
+  Notes: SFP-10/25G-CSR-S inside stepdown
+  Run-ID: QAP-108-026
+  Speed: 25G
+  Z-Side Desc: Mon_To:qpanswp-flef219_EquinixVA_Rack108_RU41_Eth1/9
+  Z-Side Device/IF Pair: 'QAP2-Rack108 9336 Leaf #1Eth1/9'
+  Z-Side Hostname: qpanswp-flef219
+  Z-Side Model: N9K-C9336C-FX2
+  Z-Side Nickname: 'QAP2-Rack108 9336 Leaf #1'
+  Z-Side Node ID: QAP-108-04
+  Z-Side Port: Eth1/9
+  Z-Side RU: RU41
+  Z-Side Rack: 108
+  Z-Side S/N: FDO2247092B
+  Z-Side SFP/QSFP (if used): 10/25G Short Range Optic
+  Z-Side Step-Down QSFP (if used): QSFP to SFP Module (25G)
+  Z-Side Type: 0
+  leaf-int-profile: qpanswp-flef219
+  state: present
+  vpc: N/A
+- A-Side Desc: Mon_To:Q0ANSTP-INF02T_EquinixVA_Rack108_RU23_Node1/Eth10
+  A-Side Device/IF Pair: 'QAP2-Rack108 Infinidat F1404T #1Node1/Eth10'
+  A-Side Hostname: Q0ANSTP-INF02T
+  A-Side Model: F1404T
+  A-Side Nickname: 'QAP2-Rack108 Infinidat F1404T #1'
+  A-Side Node ID: QAP-108-06
+  A-Side Port: Node1/Eth10
+  A-Side RU: RU23
+  A-Side Rack: 108
+  A-Side S/N: IBOX4548
+  A-Side SFP/QSFP (if used): N/A
+  A-Side Step-Down QSFP (if used): N/A
+  A-Side Type: STG
+  ACI Int CFG?: infinidatData-inProg
+  Cable Done?: null
+  Cable Part Number: OM4 3M
+  I/O Category: Ethernet
+  InRack/CrossRack: null
+  Notes: SFP-10/25G-CSR-S inside stepdown
+  Run-ID: QAP-108-027
+  Speed: 25G
+  Z-Side Desc: Mon_To:qpanswp-flef220_EquinixVA_Rack108_RU40_Eth1/9
+  Z-Side Device/IF Pair: 'QAP2-Rack108 9336 Leaf #2Eth1/9'
+  Z-Side Hostname: qpanswp-flef220
+  Z-Side Model: N9K-C9336C-FX2
+  Z-Side Nickname: 'QAP2-Rack108 9336 Leaf #2'
+  Z-Side Node ID: QAP-108-05
+  Z-Side Port: Eth1/9
+  Z-Side RU: RU40
+  Z-Side Rack: 108
+  Z-Side S/N: FDO2247093Q
+  Z-Side SFP/QSFP (if used): 10/25G Short Range Optic
+  Z-Side Step-Down QSFP (if used): QSFP to SFP Module (25G)
+  Z-Side Type: 0
+  leaf-int-profile: qpanswp-flef220
+  state: present
+  vpc: N/A
+- A-Side Desc: Mon_To:Q0ANSTP-INF02T_EquinixVA_Rack108_RU23_Node2/Eth9
+  A-Side Device/IF Pair: 'QAP2-Rack108 Infinidat F1404T #1Node2/Eth9'
+  A-Side Hostname: Q0ANSTP-INF02T
+  A-Side Model: F1404T
+  A-Side Nickname: 'QAP2-Rack108 Infinidat F1404T #1'
+  A-Side Node ID: QAP-108-06
+  A-Side Port: Node2/Eth9
+  A-Side RU: RU23
+  A-Side Rack: 108
+  A-Side S/N: IBOX4548
+  A-Side SFP/QSFP (if used): N/A
+  A-Side Step-Down QSFP (if used): N/A
+  A-Side Type: STG
+  ACI Int CFG?: infinidatData-inProg
+  Cable Done?: null
+  Cable Part Number: OM4 3M
+  I/O Category: Ethernet
+  InRack/CrossRack: null
+  Notes: SFP-10/25G-CSR-S inside stepdown
+  Run-ID: QAP-108-032
+  Speed: 25G
+  Z-Side Desc: Mon_To:qpanswp-flef219_EquinixVA_Rack108_RU41_Eth1/10
+  Z-Side Device/IF Pair: 'QAP2-Rack108 9336 Leaf #1Eth1/10'
+  Z-Side Hostname: qpanswp-flef219
+  Z-Side Model: N9K-C9336C-FX2
+  Z-Side Nickname: 'QAP2-Rack108 9336 Leaf #1'
+  Z-Side Node ID: QAP-108-04
+  Z-Side Port: Eth1/10
+  Z-Side RU: RU41
+  Z-Side Rack: 108
+  Z-Side S/N: FDO2247092B
+  Z-Side SFP/QSFP (if used): 10/25G Short Range Optic
+  Z-Side Step-Down QSFP (if used): QSFP to SFP Module (25G)
+  Z-Side Type: 0
+  leaf-int-profile: qpanswp-flef219
+  state: present
+  vpc: N/A
+- A-Side Desc: Mon_To:Q0ANSTP-INF02T_EquinixVA_Rack108_RU23_Node2/Eth10
+  A-Side Device/IF Pair: 'QAP2-Rack108 Infinidat F1404T #1Node2/Eth10'
+  A-Side Hostname: Q0ANSTP-INF02T
+  A-Side Model: F1404T
+  A-Side Nickname: 'QAP2-Rack108 Infinidat F1404T #1'
+  A-Side Node ID: QAP-108-06
+  A-Side Port: Node2/Eth10
+  A-Side RU: RU23
+  A-Side Rack: 108
+  A-Side S/N: IBOX4548
+  A-Side SFP/QSFP (if used): N/A
+  A-Side Step-Down QSFP (if used): N/A
+  A-Side Type: STG
+  ACI Int CFG?: infinidatData-inProg
+  Cable Done?: null
+  Cable Part Number: OM4 3M
+  I/O Category: Ethernet
+  InRack/CrossRack: null
+  Notes: SFP-10/25G-CSR-S inside stepdown
+  Run-ID: QAP-108-033
+  Speed: 25G
+  Z-Side Desc: Mon_To:qpanswp-flef220_EquinixVA_Rack108_RU40_Eth1/10
+  Z-Side Device/IF Pair: 'QAP2-Rack108 9336 Leaf #2Eth1/10'
+  Z-Side Hostname: qpanswp-flef220
+  Z-Side Model: N9K-C9336C-FX2
+  Z-Side Nickname: 'QAP2-Rack108 9336 Leaf #2'
+  Z-Side Node ID: QAP-108-05
+  Z-Side Port: Eth1/10
+  Z-Side RU: RU40
+  Z-Side Rack: 108
+  Z-Side S/N: FDO2247093Q
+  Z-Side SFP/QSFP (if used): 10/25G Short Range Optic
+  Z-Side Step-Down QSFP (if used): QSFP to SFP Module (25G)
+  Z-Side Type: 0
+  leaf-int-profile: qpanswp-flef220
+  state: present
+  vpc: N/A
+- A-Side Desc: Mon_To:Q0ANSTP-INF02T_EquinixVA_Rack108_RU23_Node3/Eth9
+  A-Side Device/IF Pair: 'QAP2-Rack108 Infinidat F1404T #1Node3/Eth9'
+  A-Side Hostname: Q0ANSTP-INF02T
+  A-Side Model: F1404T
+  A-Side Nickname: 'QAP2-Rack108 Infinidat F1404T #1'
+  A-Side Node ID: QAP-108-06
+  A-Side Port: Node3/Eth9
+  A-Side RU: RU23
+  A-Side Rack: 108
+  A-Side S/N: IBOX4548
+  A-Side SFP/QSFP (if used): N/A
+  A-Side Step-Down QSFP (if used): N/A
+  A-Side Type: STG
+  ACI Int CFG?: infinidatData-inProg
+  Cable Done?: null
+  Cable Part Number: OM4 3M
+  I/O Category: Ethernet
+  InRack/CrossRack: null
+  Notes: SFP-10/25G-CSR-S inside stepdown
+  Run-ID: QAP-108-038
+  Speed: 25G
+  Z-Side Desc: Mon_To:qpanswp-flef219_EquinixVA_Rack108_RU41_Eth1/11
+  Z-Side Device/IF Pair: 'QAP2-Rack108 9336 Leaf #1Eth1/11'
+  Z-Side Hostname: qpanswp-flef219
+  Z-Side Model: N9K-C9336C-FX2
+  Z-Side Nickname: 'QAP2-Rack108 9336 Leaf #1'
+  Z-Side Node ID: QAP-108-04
+  Z-Side Port: Eth1/11
+  Z-Side RU: RU41
+  Z-Side Rack: 108
+  Z-Side S/N: FDO2247092B
+  Z-Side SFP/QSFP (if used): 10/25G Short Range Optic
+  Z-Side Step-Down QSFP (if used): QSFP to SFP Module (25G)
+  Z-Side Type: 0
+  leaf-int-profile: qpanswp-flef219
+  state: present
+  vpc: N/A
+- A-Side Desc: Mon_To:Q0ANSTP-INF02T_EquinixVA_Rack108_RU23_Node3/Eth10
+  A-Side Device/IF Pair: 'QAP2-Rack108 Infinidat F1404T #1Node3/Eth10'
+  A-Side Hostname: Q0ANSTP-INF02T
+  A-Side Model: F1404T
+  A-Side Nickname: 'QAP2-Rack108 Infinidat F1404T #1'
+  A-Side Node ID: QAP-108-06
+  A-Side Port: Node3/Eth10
+  A-Side RU: RU23
+  A-Side Rack: 108
+  A-Side S/N: IBOX4548
+  A-Side SFP/QSFP (if used): N/A
+  A-Side Step-Down QSFP (if used): N/A
+  A-Side Type: STG
+  ACI Int CFG?: infinidatData-inProg
+  Cable Done?: null
+  Cable Part Number: OM4 3M
+  I/O Category: Ethernet
+  InRack/CrossRack: null
+  Notes: SFP-10/25G-CSR-S inside stepdown
+  Run-ID: QAP-108-039
+  Speed: 25G
+  Z-Side Desc: Mon_To:qpanswp-flef220_EquinixVA_Rack108_RU40_Eth1/11
+  Z-Side Device/IF Pair: 'QAP2-Rack108 9336 Leaf #2Eth1/11'
+  Z-Side Hostname: qpanswp-flef220
+  Z-Side Model: N9K-C9336C-FX2
+  Z-Side Nickname: 'QAP2-Rack108 9336 Leaf #2'
+  Z-Side Node ID: QAP-108-05
+  Z-Side Port: Eth1/11
+  Z-Side RU: RU40
+  Z-Side Rack: 108
+  Z-Side S/N: FDO2247093Q
+  Z-Side SFP/QSFP (if used): 10/25G Short Range Optic
+  Z-Side Step-Down QSFP (if used): QSFP to SFP Module (25G)
+  Z-Side Type: 0
+  leaf-int-profile: qpanswp-flef220
+  state: present
+  vpc: N/A

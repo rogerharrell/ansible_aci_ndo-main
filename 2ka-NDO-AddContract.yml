@@ -1,0 +1,95 @@
+---
+
+- name: add Contract to EPG
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+
+  vars_files:
+    #- mso_infrastructure_prod_schema_vars.yml
+    - ndo_data/ndo_contract_vars.yaml
+    - uid_pwd.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+
+  tasks: 
+
+    - name: Add a new contract to a schema/template
+      cisco.mso.mso_schema_template_contract_filter:
+        <<: *connection_details
+        schema: "{{ item.contract_schema }}"
+        template: "{{ item.contract_template}}"
+        contract: "{{ item.contract }}"
+        contract_scope: "global"
+        contract_filter_type: "both-way"
+        description: "{{ item.contract_description }}"
+        filter: "{{ item.filter }}"
+        filter_directives: "policy_compression"
+        filter_schema: "{{ item.filter_schema }}"
+        filter_template: "{{ item.filter_template }}"
+        filter_type: "both-way"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ epg_contracts }}"
+      when: epg_contracts | length > 0
+
+    - name: Add a new contract to a schema/template
+      cisco.mso.mso_schema_template_contract_filter:
+        <<: *connection_details
+        schema: "{{ item.contract_schema }}"
+        template: "{{ item.contract_template}}"
+        contract: "{{ item.contract }}"
+        contract_scope: "global"
+        contract_filter_type: "both-way"
+        description: "{{ item.contract_description }}"
+        filter: "{{ item.filter }}"
+        filter_directives: "policy_compression"
+        filter_schema: "{{ item.filter_schema }}"
+        filter_template: "{{ item.filter_template }}"
+        filter_type: "both-way"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ eepg_contracts }}"
+      when: eepg_contracts | length > 0
+      tags:
+        - "build_eepgs" 
+
+    - name: Add a contract to a VRF
+      cisco.mso.mso_schema_template_vrf_contract:
+        <<: *connection_details
+        schema: "{{ item.vzany_schema }}"
+        template: "{{ item.vzany_template }}"
+        vrf: "{{ item.vrf }}"
+        contract:
+          name: "{{ item.contract }}"
+          type: consumer
+          schema: "{{ item.contract_schema }}"
+          template: "{{ item.contract_template}}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ vzany }}"
+      when: vzany | length > 0
+      tags:
+        - "build_vzany" 
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        template: "{{ item.epg_tenant_template }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ templates_to_deploy }}"
+      tags:
+        - "deploy" 

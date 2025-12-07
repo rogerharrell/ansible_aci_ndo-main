@@ -1,0 +1,51 @@
+---
+
+- name: add VRF to templates
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_bd_epg_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+  tasks:
+    - name: Add a new VRF to template
+      cisco.mso.mso_schema_template_vrf:
+        <<: *connection_details
+        schema: "{{ item.vrf_schema }}"
+        template: "{{ item.vrf_template }}"
+        vrf: "{{ item.vrf_name }}"
+        state: present
+      delegate_to: localhost
+      loop: "{{ bds }}"
+      when: bds | length > 0
+      tags:
+        - "build_vrfs"
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 
+
+
+
+
+# usage: ansible-playbook --ask-vault-pass 1c.AddVRF.yaml -i hosts -vvv
+# usage: ansible-playbook --vault-id vaultPass 1c.AddVRF.yaml -i hosts -vvv
+# mso_schema_template_vrf – Manage VRFs in schema templates:  https://docs.ansible.com/ansible/latest/modules/mso_schema_template_vrf_module.html#mso-schema-template-vrf-module 

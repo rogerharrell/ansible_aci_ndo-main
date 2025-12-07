@@ -1,0 +1,24 @@
+- EPG AP: vmware-ap
+  EPG BD: compute-mgmt-bd
+  EPG name: esx-mgmt-epg
+  Environment: edc-prod,qpa,qf0,qf1,qf2,qf3
+- EPG AP: dmz-ap
+  EPG BD: common-dmz-servers-bd
+  EPG name: ad-epg
+  Environment: edc-prod,qpa,qf0,qf1,qf2,qf3
+- EPG AP: vmware-ap
+  EPG BD: compute-mgmt-dmz-bd
+  EPG name: esxmgmt-epg
+  Environment: edc-prod,qpa,qf0,qf1,qf2,qf3
+- EPG AP: dmz-ap
+  EPG BD: netsec-mgmt-common-dmz-bd
+  EPG name: infosec_mon-epg
+  Environment: qpa,qf0,qf1,qf2,qf3
+- EPG AP: dmz-ap
+  EPG BD: netsec-mgmt-common-dmz-bd
+  EPG name: infosec_scan-epg
+  Environment: edc-prod,qpa,qf0,qf1,qf2,qf3
+- EPG AP: internal-ap
+  EPG BD: common-internal-servers-bd
+  EPG name: prd-n-ad-epg
+  Environment: edc-prod,qpa,qf0,qf1,qf2,qf3

@@ -1,0 +1,27 @@
+inb_mgmt_ips: []
+nodes:
+- node_id: '203'
+  pod_id: '1'
+  serial: FDO26141T43
+  switch: lwrnswp-flef203
+- node_id: '204'
+  pod_id: '1'
+  serial: FDO26141T1C
+  switch: lwrnswp-flef204
+- node_id: '205'
+  pod_id: '1'
+  serial: FLM29170UKR
+  switch: lwrnswp-flef205
+- node_id: '206'
+  pod_id: '1'
+  serial: FLM29170RLC
+  switch: lwrnswp-flef206
+- node_id: '207'
+  pod_id: '1'
+  serial: FDO285202SH
+  switch: lwrnswp-flef207
+- node_id: '208'
+  pod_id: '1'
+  serial: FDO28521F6M
+  switch: lwrnswp-flef208
+oob_mgmt_ips: []

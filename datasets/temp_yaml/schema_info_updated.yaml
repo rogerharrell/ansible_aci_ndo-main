@@ -1,0 +1,890 @@
+-   schema-name: qpa-storage
+    templates:
+    -   TenantName: qpa-storage
+        name: qpa-storage
+        tenantId: 66c8c55d80d7581e70801d2e
+-   schema-name: qf1-invest
+    templates:
+    -   TenantName: qf1-invest
+        name: qf1-invest
+        tenantId: 66cc804880d7581e708021fc
+-   schema-name: qf1-lsg
+    templates:
+    -   TenantName: qf1-lsg
+        name: qf1-lsg
+        tenantId: 66cc806780d7581e708021ff
+-   schema-name: qpa-redhatsat
+    templates:
+    -   TenantName: qpa-redhatsat
+        name: qpa-redhatsat
+        tenantId: 66d7092910f009661af1c527
+-   schema-name: qpa-policy-eepgs
+    templates:
+    -   TenantName: common
+        name: qpa-policy-eepgs
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-practice
+    templates:
+    -   TenantName: qpa-practice
+        name: qpa-practice
+        tenantId: 66c8c53510f009661af1b1e7
+-   schema-name: qf0-techfound_citrix
+    templates:
+    -   TenantName: qf0-techfound_citrix
+        name: qf0-techfound_citrix
+        tenantId: 66cc801810f009661af1b67c
+-   schema-name: qf0-techfound_infra
+    templates:
+    -   TenantName: qf0-techfound_infra
+        name: qf0-techfound_infra
+        tenantId: 66cc802380d7581e708021f9
+-   schema-name: qf3-ad
+    templates:
+    -   TenantName: qf3-ad
+        name: qf3-ad
+        tenantId: 66d70f0380d7581e708030e3
+-   schema-name: qf3-infosec_scan
+    templates:
+    -   TenantName: qf3-infosec_scan
+        name: qf3-infosec_scan
+        tenantId: 66cc81f210f009661af1b6d6
+-   schema-name: qf3-techfound_exch
+    templates:
+    -   TenantName: qf3-techfound_exch
+        name: qf3-techfound_exch
+        tenantId: 66cc820580d7581e7080225e
+-   schema-name: qf2-policy-eepg
+    templates:
+    -   TenantName: common
+        name: qf2-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-mw_msg
+    templates:
+    -   TenantName: qpa-mw_msg
+        name: qpa-mw_msg
+        tenantId: 66c8c56e10f009661af1b1ec
+-   schema-name: qf0-alm
+    templates:
+    -   TenantName: qf0-alm
+        name: qf0-alm
+        tenantId: 66cc7f8880d7581e708021ee
+-   schema-name: qf2-storage
+    templates:
+    -   TenantName: qf2-storage
+        name: qf2-storage
+        tenantId: 66cc812b10f009661af1b68f
+-   schema-name: qf2-techfound_infra
+    templates:
+    -   TenantName: qf2-techfound_infra
+        name: qf2-techfound_infra
+        tenantId: 66cc816f10f009661af1b692
+-   schema-name: qf3-practice
+    templates:
+    -   TenantName: qf3-practice
+        name: qf3-practice
+        tenantId: 66cc81a780d7581e70802257
+-   schema-name: qf1-mw_mgt
+    templates:
+    -   TenantName: qf1-mw_mgt
+        name: qf1-mw_mgt
+        tenantId: 66cc809280d7581e70802203
+-   schema-name: qf2-shared
+    templates:
+    -   TenantName: qf2-shared
+        name: qf2-shared
+        tenantId: 66cc811e10f009661af1b68e
+-   schema-name: qf3-policy-eepg
+    templates:
+    -   TenantName: common
+        name: qf3-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-ccs_bank
+    templates:
+    -   TenantName: qpa-ccs_bank
+        name: qpa-ccs_bank
+        tenantId: 66c8c52b10f009661af1b1e5
+-   schema-name: qpa-trading_ops
+    templates:
+    -   TenantName: qpa-trading_ops
+        name: qpa-trading_ops
+        tenantId: 66c8c53a10f009661af1b1e8
+-   schema-name: qpa-mw_filetrans
+    templates:
+    -   TenantName: qpa-mw_filetrans
+        name: qpa-mw_filetrans
+        tenantId: 66c8c56480d7581e70801d2f
+-   schema-name: qf1-corp
+    templates:
+    -   TenantName: qf1-corp
+        name: qf1-corp
+        tenantId: 66cc805580d7581e708021fd
+-   schema-name: qf1-tools
+    templates:
+    -   TenantName: qf1-tools
+        name: qf1-tools
+        tenantId: 66cc807f10f009661af1b682
+-   schema-name: qf0-sccm
+    templates:
+    -   TenantName: qf0-sccm
+        name: qf0-sccm
+        tenantId: 66d70ee110f009661af1c58a
+-   schema-name: qf0-mw_msg
+    templates:
+    -   TenantName: qf0-mw_msg
+        name: qf0-mw_msg
+        tenantId: 66cc7ff080d7581e708021f6
+-   schema-name: qf1-src_cr
+    templates:
+    -   TenantName: qf1-src_cr
+        name: qf1-src_cr
+        tenantId: 66cc803080d7581e708021fb
+-   schema-name: qpa-routing
+    templates:
+    -   TenantName: common
+        name: qpa-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   TenantName: common
+        name: qpa-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-av
+    templates:
+    -   TenantName: qpa-av
+        name: qpa-av
+        tenantId: 66c8c54d80d7581e70801d2b
+-   schema-name: qpa-techfound_netw
+    templates:
+    -   TenantName: qpa-techfound_netw
+        name: qpa-techfound_netw
+        tenantId: 66c8c58310f009661af1b1ef
+-   schema-name: qf0-servsupp
+    templates:
+    -   TenantName: qf0-servsupp
+        name: qf0-servsupp
+        tenantId: 66cc7ee980d7581e708021ec
+-   schema-name: qf0-tools
+    templates:
+    -   TenantName: qf0-tools
+        name: qf0-tools
+        tenantId: 66cc7fd210f009661af1b675
+-   schema-name: qf0-storage
+    templates:
+    -   TenantName: qf0-storage
+        name: qf0-storage
+        tenantId: 66cc7fda10f009661af1b676
+-   schema-name: qf2-servsupp
+    templates:
+    -   TenantName: qf2-servsupp
+        name: qf2-servsupp
+        tenantId: 66cc80d010f009661af1b688
+-   schema-name: qf3-src_cr
+    templates:
+    -   TenantName: qf3-src_cr
+        name: qf3-src_cr
+        tenantId: 66cc817b10f009661af1b693
+-   schema-name: qpa-invest
+    templates:
+    -   TenantName: qpa-invest
+        name: qpa-invest
+        tenantId: 66c8c52610f009661af1b1e4
+-   schema-name: qf1-infosec_scan
+    templates:
+    -   TenantName: qf1-infosec_scan
+        name: qf1-infosec_scan
+        tenantId: 66cc80a510f009661af1b685
+-   schema-name: qf2-infosec_scan
+    templates:
+    -   TenantName: qf2-infosec_scan
+        name: qf2-infosec_scan
+        tenantId: 66cc814a80d7581e7080224c
+-   schema-name: qf0-data
+    templates:
+    -   TenantName: qf0-data
+        name: qf0-data
+        tenantId: 66cc7f8e10f009661af1b671
+-   schema-name: qf2-practice
+    templates:
+    -   TenantName: qf2-practice
+        name: qf2-practice
+        tenantId: 66cc80ff80d7581e70802245
+-   schema-name: qf3-techfound_infra
+    templates:
+    -   TenantName: qf3-techfound_infra
+        name: qf3-techfound_infra
+        tenantId: 66cc821810f009661af1b6da
+-   schema-name: qf1-mw_msg
+    templates:
+    -   TenantName: qf1-mw_msg
+        name: qf1-mw_msg
+        tenantId: 66cc809880d7581e70802204
+-   schema-name: qf1-infosec_mon
+    templates:
+    -   TenantName: qf1-infosec_mon
+        name: qf1-infosec_mon
+        tenantId: 66cc80ab80d7581e70802206
+-   schema-name: qf2-corp
+    templates:
+    -   TenantName: qf2-corp
+        name: qf2-corp
+        tenantId: 66cc80fa10f009661af1b68b
+-   schema-name: qpa-techfound_infra
+    templates:
+    -   TenantName: qpa-techfound_infra
+        name: qpa-techfound_infra
+        tenantId: 66c8c59980d7581e70801d32
+-   schema-name: qf0-cw
+    templates:
+    -   TenantName: qf0-cw
+        name: qf0-cw
+        tenantId: 66cc7fbb10f009661af1b673
+-   schema-name: qf0-mw_filetrans
+    templates:
+    -   TenantName: qf0-mw_filetrans
+        name: qf0-mw_filetrans
+        tenantId: 66cc7fe210f009661af1b677
+-   schema-name: qf2-infosec_mon
+    templates:
+    -   TenantName: qf2-infosec_mon
+        name: qf2-infosec_mon
+        tenantId: 66cc815080d7581e7080224d
+-   schema-name: qf3-data
+    templates:
+    -   TenantName: qf3-data
+        name: qf3-data
+        tenantId: 66cc818e80d7581e70802254
+-   schema-name: qf3-policy
+    templates:
+    -   TenantName: common
+        name: qf3-common-policy
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-lsg
+    templates:
+    -   TenantName: qpa-lsg
+        name: qpa-lsg
+        tenantId: 66c8c54110f009661af1b1e9
+-   schema-name: qpa-shared
+    templates:
+    -   TenantName: qpa-shared
+        name: qpa-shared
+        tenantId: 66c8c55280d7581e70801d2c
+-   schema-name: qpa-infosec_mon
+    templates:
+    -   TenantName: qpa-infosec_mon
+        name: qpa-infosec_mon
+        tenantId: 66c8c57e10f009661af1b1ee
+-   schema-name: qf0-corp
+    templates:
+    -   TenantName: qf0-corp
+        name: qf0-corp
+        tenantId: 66cc7fa080d7581e708021f1
+-   schema-name: qf0-techfound_netw
+    templates:
+    -   TenantName: qf0-techfound_netw
+        name: qf0-techfound_netw
+        tenantId: 66cc800c10f009661af1b67a
+-   schema-name: qf1-policy
+    templates:
+    -   TenantName: common
+        name: qf1-common-policy
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf2-techfound_vpn
+    templates:
+    -   TenantName: qf2-techfound_vpn
+        name: qf2-techfound_vpn
+        tenantId: 66cc816810f009661af1b691
+-   schema-name: qf3-invest
+    templates:
+    -   TenantName: qf3-invest
+        name: qf3-invest
+        tenantId: 66cc819480d7581e70802255
+-   schema-name: qf3-techfound_netw
+    templates:
+    -   TenantName: qf3-techfound_netw
+        name: qf3-techfound_netw
+        tenantId: 66cc81ff10f009661af1b6d7
+-   schema-name: qpa-sccm
+    templates:
+    -   TenantName: qpa-sccm
+        name: qpa-sccm
+        tenantId: 66d7092e10f009661af1c528
+-   schema-name: qf0-infrastructure
+    templates:
+    -   TenantName: Infra-qf0
+        name: Infra-qf0
+        tenantId: 66913f3380d7581e70800d48
+    -   TenantName: SharedServices-qf0
+        name: SharedServices-qf0
+        tenantId: 66913f3880d7581e70800d49
+    -   TenantName: Middleware-qf0
+        name: Middleware-qf0
+        tenantId: 66913f3d10f009661af1a4a8
+-   schema-name: qf1-techfound_vpn
+    templates:
+    -   TenantName: qf1-techfound_vpn
+        name: qf1-techfound_vpn
+        tenantId: 66cc80c410f009661af1b687
+-   schema-name: qf3-ccs_bank
+    templates:
+    -   TenantName: qf3-ccs_bank
+        name: qf3-ccs_bank
+        tenantId: 66cc819a10f009661af1b694
+-   schema-name: qpa-src_cr
+    templates:
+    -   TenantName: qpa-src_cr
+        name: qpa-src_cr
+        tenantId: 66c8c50610f009661af1b1e1
+-   schema-name: qf0-src_cr
+    templates:
+    -   TenantName: qf0-src_cr
+        name: qf0-src_cr
+        tenantId: 66cc7eef10f009661af1b670
+-   schema-name: qf0-practice
+    templates:
+    -   TenantName: qf0-practice
+        name: qf0-practice
+        tenantId: 66cc7fa680d7581e708021f2
+-   schema-name: qf1-techfound_netw
+    templates:
+    -   TenantName: qf1-techfound_netw
+        name: qf1-techfound_netw
+        tenantId: 66cc80b280d7581e70802207
+-   schema-name: qf3-redhatsat
+    templates:
+    -   TenantName: qf3-redhatsat
+        name: qf3-redhatsat
+        tenantId: 66d70f0880d7581e708030e4
+-   schema-name: qf3-sccm
+    templates:
+    -   TenantName: qf3-sccm
+        name: qf3-sccm
+        tenantId: 66d70f0c10f009661af1c58e
+-   schema-name: qf2-policy
+    templates:
+    -   TenantName: common
+        name: qf2-common-policy
+        tenantId: 0000ffff0000000000000010
+-   schema-name: test-schema
+    templates:
+    -   TenantName: common
+        name: qap-common-int-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-servsupp
+    templates:
+    -   TenantName: qpa-servsupp
+        name: qpa-servsupp
+        tenantId: 66c8c50180d7581e70801d29
+-   schema-name: qpa-cw
+    templates:
+    -   TenantName: qpa-cw
+        name: qpa-cw
+        tenantId: 66c8c54710f009661af1b1ea
+-   schema-name: qf3-av
+    templates:
+    -   TenantName: qf3-av
+        name: qf3-av
+        tenantId: 66cc81c010f009661af1b6d2
+-   schema-name: qf2-sccm
+    templates:
+    -   TenantName: qf2-sccm
+        name: qf2-sccm
+        tenantId: 66d70efe80d7581e708030e2
+-   schema-name: qf3-trading_ops
+    templates:
+    -   TenantName: qf3-trading_ops
+        name: qf3-trading_ops
+        tenantId: 66cc81ad10f009661af1b6d0
+-   schema-name: qf3-cw
+    templates:
+    -   TenantName: qf3-cw
+        name: qf3-cw
+        tenantId: 66cc81ba80d7581e70802258
+-   schema-name: qpa-src_other
+    templates:
+    -   TenantName: qpa-src_other
+        name: qpa-src_other
+        tenantId: 66c8c51610f009661af1b1e2
+-   schema-name: qf0-lsg
+    templates:
+    -   TenantName: qf0-lsg
+        name: qf0-lsg
+        tenantId: 66cc7fb310f009661af1b672
+-   schema-name: qf2-alm
+    templates:
+    -   TenantName: qf2-alm
+        name: qf2-alm
+        tenantId: 66cc80e180d7581e70802243
+-   schema-name: qf2-data
+    templates:
+    -   TenantName: qf2-data
+        name: qf2-data
+        tenantId: 66cc80e780d7581e70802244
+-   schema-name: qf2-infosec_mgt
+    templates:
+    -   TenantName: qf2-infosec_mgt
+        name: qf2-infosec_mgt
+        tenantId: 66cc814410f009661af1b690
+-   schema-name: qf3-servsupp
+    templates:
+    -   TenantName: qf3-servsupp
+        name: qf3-servsupp
+        tenantId: 66cc817580d7581e70802251
+-   schema-name: qpa-infosec_mgt
+    templates:
+    -   TenantName: qpa-infosec_mgt
+        name: qpa-infosec_mgt
+        tenantId: 66c8c57410f009661af1b1ed
+-   schema-name: qf0-shared
+    templates:
+    -   TenantName: qf0-shared
+        name: qf0-shared
+        tenantId: 66cc7fca80d7581e708021f4
+-   schema-name: qf0-techfound_vpn
+    templates:
+    -   TenantName: qf0-techfound_vpn
+        name: qf0-techfound_vpn
+        tenantId: 66cc801d80d7581e708021f8
+-   schema-name: qf2-src_cr
+    templates:
+    -   TenantName: qf2-src_cr
+        name: qf2-src_cr
+        tenantId: 66cc80d680d7581e7080220a
+-   schema-name: qf3-tools
+    templates:
+    -   TenantName: qf3-tools
+        name: qf3-tools
+        tenantId: 66cc81cc80d7581e7080225a
+-   schema-name: qf1-routing
+    templates:
+    -   TenantName: common
+        name: qf1-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   TenantName: common
+        name: qf1-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf1-policy-eepg
+    templates:
+    -   TenantName: common
+        name: qf1-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf3-techfound_vpn
+    templates:
+    -   TenantName: qf3-techfound_vpn
+        name: qf3-techfound_vpn
+        tenantId: 66cc821210f009661af1b6d9
+-   schema-name: qpa-infrastructure
+    templates:
+    -   TenantName: Infra-qpa
+        name: Infra-qpa
+        tenantId: 6661b1e680d7581e707ff0cd
+    -   TenantName: Middleware-qpa
+        name: Middleware-qpa
+        tenantId: 6661b1f610f009661af18a67
+    -   TenantName: SharedServices-qpa
+        name: SharedServices-qpa
+        tenantId: 6661b1da80d7581e707ff0cc
+-   schema-name: qf1-trading_ops
+    templates:
+    -   TenantName: qf1-trading_ops
+        name: qf1-trading_ops
+        tenantId: 66cc806110f009661af1b681
+-   schema-name: qf1-storage
+    templates:
+    -   TenantName: qf1-storage
+        name: qf1-storage
+        tenantId: 66cc808610f009661af1b683
+-   schema-name: qf2-techfound_citrix
+    templates:
+    -   TenantName: qf2-techfound_citrix
+        name: qf2-techfound_citrix
+        tenantId: 66cc816280d7581e70802250
+-   schema-name: qf0-invest
+    templates:
+    -   TenantName: qf0-invest
+        name: qf0-invest
+        tenantId: 66cc7f9480d7581e708021ef
+-   schema-name: qf1-src_other
+    templates:
+    -   TenantName: qf1-src_other
+        name: qf1-src_other
+        tenantId: 66cc803610f009661af1b67d
+-   schema-name: qf2-invest
+    templates:
+    -   TenantName: qf2-invest
+        name: qf2-invest
+        tenantId: 66cc80ed10f009661af1b689
+-   schema-name: qf1-ad
+    templates:
+    -   TenantName: qf1-ad
+        name: qf1-ad
+        tenantId: 66d70ee680d7581e708030e0
+-   schema-name: qf2-routing
+    templates:
+    -   TenantName: common
+        name: qf2-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   TenantName: common
+        name: qf2-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf0-infosec_mon
+    templates:
+    -   TenantName: qf0-infosec_mon
+        name: qf0-infosec_mon
+        tenantId: 66cc800580d7581e708021f7
+-   schema-name: qf1-alm
+    templates:
+    -   TenantName: qf1-alm
+        name: qf1-alm
+        tenantId: 66cc803c10f009661af1b67e
+-   schema-name: qf1-mw_filetrans
+    templates:
+    -   TenantName: qf1-mw_filetrans
+        name: qf1-mw_filetrans
+        tenantId: 66cc808c10f009661af1b684
+-   schema-name: qf2-lsg
+    templates:
+    -   TenantName: qf2-lsg
+        name: qf2-lsg
+        tenantId: 66cc810c80d7581e70802246
+-   schema-name: qf0-policy-eepg
+    templates:
+    -   TenantName: common
+        name: qf0-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf1-shared
+    templates:
+    -   TenantName: qf1-shared
+        name: qf1-shared
+        tenantId: 66cc807980d7581e70802202
+-   schema-name: qf2-av
+    templates:
+    -   TenantName: qf2-av
+        name: qf2-av
+        tenantId: 66cc811810f009661af1b68d
+-   schema-name: qf3-storage
+    templates:
+    -   TenantName: qf3-storage
+        name: qf3-storage
+        tenantId: 66cc81d280d7581e7080225b
+-   schema-name: qf3-infosec_mon
+    templates:
+    -   TenantName: qf3-infosec_mon
+        name: qf3-infosec_mon
+        tenantId: 66cc81f880d7581e7080225d
+-   schema-name: leg-np-qa-netcentric
+    templates:
+    -   TenantName: leg-np-qa-netcentric
+        name: leg-np-qa-netcentric
+        tenantId: 680fc1b980d7581e708050ac
+-   schema-name: qf1-infosec_mgt
+    templates:
+    -   TenantName: qf1-infosec_mgt
+        name: qf1-infosec_mgt
+        tenantId: 66cc809f80d7581e70802205
+-   schema-name: qf2-mw_filetrans
+    templates:
+    -   TenantName: qf2-mw_filetrans
+        name: qf2-mw_filetrans
+        tenantId: 66cc813180d7581e70802249
+-   schema-name: qpa-tech-foundational
+    templates:
+    -   TenantName: Tech-Foundational-qpa
+        name: qpa-tech-foundational
+        tenantId: 66709e8a80d7581e707ff97b
+-   schema-name: qpa-corp
+    templates:
+    -   TenantName: qpa-corp
+        name: qpa-corp
+        tenantId: 66c8c53010f009661af1b1e6
+-   schema-name: qf0-mw_mgt
+    templates:
+    -   TenantName: qf0-mw_mgt
+        name: qf0-mw_mgt
+        tenantId: 66cc7fe980d7581e708021f5
+-   schema-name: qf0-infosec_mgt
+    templates:
+    -   TenantName: qf0-infosec_mgt
+        name: qf0-infosec_mgt
+        tenantId: 66cc7ff710f009661af1b678
+-   schema-name: qf1-practice
+    templates:
+    -   TenantName: qf1-practice
+        name: qf1-practice
+        tenantId: 66cc805b80d7581e708021fe
+-   schema-name: qf1-av
+    templates:
+    -   TenantName: qf1-av
+        name: qf1-av
+        tenantId: 66cc807380d7581e70802201
+-   schema-name: qf2-mw_mgt
+    templates:
+    -   TenantName: qf2-mw_mgt
+        name: qf2-mw_mgt
+        tenantId: 66cc813780d7581e7080224a
+-   schema-name: qf3-corp
+    templates:
+    -   TenantName: qf3-corp
+        name: qf3-corp
+        tenantId: 66cc81a180d7581e70802256
+-   schema-name: qf3-mw_filetrans
+    templates:
+    -   TenantName: qf3-mw_filetrans
+        name: qf3-mw_filetrans
+        tenantId: 66cc81d910f009661af1b6d3
+-   schema-name: qf0-ad
+    templates:
+    -   TenantName: qf0-ad
+        name: qf0-ad
+        tenantId: 66d70ed710f009661af1c589
+-   schema-name: qf2-ad
+    templates:
+    -   TenantName: qf2-ad
+        name: qf2-ad
+        tenantId: 66d70ef580d7581e708030e1
+-   schema-name: qf0-src_other
+    templates:
+    -   TenantName: qf0-src_other
+        name: qf0-src_other
+        tenantId: 66cc7f8280d7581e708021ed
+-   schema-name: qf1-data
+    templates:
+    -   TenantName: qf1-data
+        name: qf1-data
+        tenantId: 66cc804210f009661af1b67f
+-   schema-name: qf1-cw
+    templates:
+    -   TenantName: qf1-cw
+        name: qf1-cw
+        tenantId: 66cc806d80d7581e70802200
+-   schema-name: qf2-cw
+    templates:
+    -   TenantName: qf2-cw
+        name: qf2-cw
+        tenantId: 66cc811280d7581e70802247
+-   schema-name: qf3-alm
+    templates:
+    -   TenantName: qf3-alm
+        name: qf3-alm
+        tenantId: 66cc818780d7581e70802253
+-   schema-name: qf3-mw_msg
+    templates:
+    -   TenantName: qf3-mw_msg
+        name: qf3-mw_msg
+        tenantId: 66cc81e510f009661af1b6d5
+-   schema-name: qpa-policy
+    templates:
+    -   TenantName: common
+        name: qpa-common-policy
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-alm
+    templates:
+    -   TenantName: qpa-alm
+        name: qpa-alm
+        tenantId: 66c8c51c10f009661af1b1e3
+-   schema-name: qpa-infosec_scan
+    templates:
+    -   TenantName: qpa-infosec_scan
+        name: qpa-infosec_scan
+        tenantId: 66c8c57980d7581e70801d30
+-   schema-name: qf1-ccs_bank
+    templates:
+    -   TenantName: qf1-ccs_bank
+        name: qf1-ccs_bank
+        tenantId: 66cc804f10f009661af1b680
+-   schema-name: qf1-techfound_exch
+    templates:
+    -   TenantName: qf1-techfound_exch
+        name: qf1-techfound_exch
+        tenantId: 66cc80b810f009661af1b686
+-   schema-name: qf2-src_other
+    templates:
+    -   TenantName: qf2-src_other
+        name: qf2-src_other
+        tenantId: 66cc80db80d7581e70802242
+-   schema-name: qpa-data
+    templates:
+    -   TenantName: qpa-data
+        name: qpa-data
+        tenantId: 66c8c52180d7581e70801d2a
+-   schema-name: qpa-mw_mgt
+    templates:
+    -   TenantName: qpa-mw_mgt
+        name: qpa-mw_mgt
+        tenantId: 66c8c56910f009661af1b1eb
+-   schema-name: qf1-techfound_citrix
+    templates:
+    -   TenantName: qf1-techfound_citrix
+        name: qf1-techfound_citrix
+        tenantId: 66cc80be80d7581e70802208
+-   schema-name: qf2-ccs_bank
+    templates:
+    -   TenantName: qf2-ccs_bank
+        name: qf2-ccs_bank
+        tenantId: 66cc80f410f009661af1b68a
+-   schema-name: qf2-trading_ops
+    templates:
+    -   TenantName: qf2-trading_ops
+        name: qf2-trading_ops
+        tenantId: 66cc810510f009661af1b68c
+-   schema-name: qf2-techfound_exch
+    templates:
+    -   TenantName: qf2-techfound_exch
+        name: qf2-techfound_exch
+        tenantId: 66cc815c80d7581e7080224f
+-   schema-name: qf0-policy
+    templates:
+    -   TenantName: common
+        name: qf0-common-policy
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf1-redhatsat
+    templates:
+    -   TenantName: qf1-redhatsat
+        name: qf1-redhatsat
+        tenantId: 66d70eeb10f009661af1c58b
+-   schema-name: qf3-routing
+    templates:
+    -   TenantName: common
+        name: qf3-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   TenantName: common
+        name: qf3-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qf0-ccs_bank
+    templates:
+    -   TenantName: qf0-ccs_bank
+        name: qf0-ccs_bank
+        tenantId: 66cc7f9a80d7581e708021f0
+-   schema-name: qf0-av
+    templates:
+    -   TenantName: qf0-av
+        name: qf0-av
+        tenantId: 66cc7fc210f009661af1b674
+-   schema-name: qf0-infosec_scan
+    templates:
+    -   TenantName: qf0-infosec_scan
+        name: qf0-infosec_scan
+        tenantId: 66cc7ffe10f009661af1b679
+-   schema-name: qf3-src_other
+    templates:
+    -   TenantName: qf3-src_other
+        name: qf3-src_other
+        tenantId: 66cc818180d7581e70802252
+-   schema-name: qf3-lsg
+    templates:
+    -   TenantName: qf3-lsg
+        name: qf3-lsg
+        tenantId: 66cc81b310f009661af1b6d1
+-   schema-name: qf2-redhatsat
+    templates:
+    -   TenantName: qf2-redhatsat
+        name: qf2-redhatsat
+        tenantId: 66d70efa10f009661af1c58d
+-   schema-name: qf0-trading_ops
+    templates:
+    -   TenantName: qf0-trading_ops
+        name: qf0-trading_ops
+        tenantId: 66cc7fac80d7581e708021f3
+-   schema-name: qf2-tools
+    templates:
+    -   TenantName: qf2-tools
+        name: qf2-tools
+        tenantId: 66cc812580d7581e70802248
+-   schema-name: qf3-mw_mgt
+    templates:
+    -   TenantName: qf3-mw_mgt
+        name: qf3-mw_mgt
+        tenantId: 66cc81df10f009661af1b6d4
+-   schema-name: qf3-infosec_mgt
+    templates:
+    -   TenantName: qf3-infosec_mgt
+        name: qf3-infosec_mgt
+        tenantId: 66cc81ec80d7581e7080225c
+-   schema-name: qpa-ad
+    templates:
+    -   TenantName: qpa-ad
+        name: qpa-ad
+        tenantId: 66d7092580d7581e708030a2
+-   schema-name: qf0-redhatsat
+    templates:
+    -   TenantName: qf0-redhatsat
+        name: qf0-redhatsat
+        tenantId: 66d70edc80d7581e708030df
+-   schema-name: qa-internet
+    templates:
+    -   TenantName: Internet-qa
+        name: qa-internet-policy
+        tenantId: 6660d00710f009661af18a49
+    -   TenantName: common
+        name: qa-internet-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-techfound_vpn
+    templates:
+    -   TenantName: qpa-techfound_vpn
+        name: qpa-techfound_vpn
+        tenantId: 66c8c59310f009661af1b1f1
+-   schema-name: qf1-techfound_infra
+    templates:
+    -   TenantName: qf1-techfound_infra
+        name: qf1-techfound_infra
+        tenantId: 66cc80ca80d7581e70802209
+-   schema-name: qf3-shared
+    templates:
+    -   TenantName: qf3-shared
+        name: qf3-shared
+        tenantId: 66cc81c680d7581e70802259
+-   schema-name: qpa-techfound_exch
+    templates:
+    -   TenantName: qpa-techfound_exch
+        name: qpa-techfound_exch
+        tenantId: 66c8c58980d7581e70801d31
+-   schema-name: qf1-servsupp
+    templates:
+    -   TenantName: qf1-servsupp
+        name: qf1-servsupp
+        tenantId: 66cc802980d7581e708021fa
+-   schema-name: qf2-mw_msg
+    templates:
+    -   TenantName: qf2-mw_msg
+        name: qf2-mw_msg
+        tenantId: 66cc813d80d7581e7080224b
+-   schema-name: qf3-techfound_citrix
+    templates:
+    -   TenantName: qf3-techfound_citrix
+        name: qf3-techfound_citrix
+        tenantId: 66cc820c10f009661af1b6d8
+-   schema-name: qf1-sccm
+    templates:
+    -   TenantName: qf1-sccm
+        name: qf1-sccm
+        tenantId: 66d70ef010f009661af1c58c
+-   schema-name: qf0-routing
+    templates:
+    -   TenantName: common
+        name: qf0-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   TenantName: common
+        name: qf0-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   schema-name: qpa-tools
+    templates:
+    -   TenantName: qpa-tools
+        name: qpa-tools
+        tenantId: 66c8c55780d7581e70801d2d
+-   schema-name: qpa-techfound_citrix
+    templates:
+    -   TenantName: qpa-techfound_citrix
+        name: qpa-techfound_citrix
+        tenantId: 66c8c58e10f009661af1b1f0
+-   schema-name: qf0-techfound_exch
+    templates:
+    -   TenantName: qf0-techfound_exch
+        name: qf0-techfound_exch
+        tenantId: 66cc801210f009661af1b67b
+-   schema-name: qf2-techfound_netw
+    templates:
+    -   TenantName: qf2-techfound_netw
+        name: qf2-techfound_netw
+        tenantId: 66cc815680d7581e7080224e
+-   schema-name: leg-np-qa-routing
+    templates:
+    -   TenantName: common
+        name: leg-np-qa-routing
+        tenantId: 0000ffff0000000000000010

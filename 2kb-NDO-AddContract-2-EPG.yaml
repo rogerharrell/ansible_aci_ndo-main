@@ -1,0 +1,71 @@
+---
+
+- name: add Contract to EPG
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+
+  vars_files:
+    #- mso_infrastructure_prod_schema_vars.yml
+    - ndo_data/ndo_contract_vars.yaml
+    - uid_pwd.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+  tasks: 
+    - name: Add a contract to an EPG
+      cisco.mso.mso_schema_template_anp_epg_contract:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        template: "{{ item.epg_tenant_template}}"
+        anp: "{{ item.epg_app_profile }}"
+        epg: "{{ item.src_epg }}"
+        contract:
+          name: "{{ item.contract }}"
+          type: "{{ item.contract_direction }}"
+          schema: "{{ item.contract_schema }}"
+          template: "{{ item.contract_template }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ epg_contracts }}"
+
+      when: epg_contracts | length > 0
+    - name: Add a contract to an EEPG
+      cisco.mso.mso_schema_template_external_epg_contract:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        template: "{{ item.epg_tenant_template}}"
+        external_epg: "{{ item.src_epg }}"
+        contract:
+          name: "{{ item.contract }}"
+          type: "{{ item.contract_direction }}"
+          schema: "{{ item.contract_schema }}"
+          template: "{{ item.contract_template }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ eepg_contracts }}"
+      when: eepg_contracts | length > 0
+      tags:
+        - "build_eepgs" 
+
+
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        template: "{{ item.epg_tenant_template }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ templates_to_deploy }}"
+      tags:
+        - "deploy" 

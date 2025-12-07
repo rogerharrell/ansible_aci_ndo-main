@@ -1,0 +1,51 @@
+---
+
+- name: Make a Tenant
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_bd_epg_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+  tasks:
+    - name: First Build Tenant
+      cisco.mso.mso_tenant:
+        <<: *connection_details
+        tenant: "{{ item.template_name }}"
+        sites: "{{ item.site_name }}"
+        remote_users: [{'login_domain':TACACS,'name':erigregg},{'login_domain':TACACS,'name':mawilson},{'login_domain':TACACS,'name':aproveau}]
+        #description: "{{tenant.description}}"
+        #display_name: "{{tenant.displayname}}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ templates }}"
+      when: templates | length > 0
+      tags:
+        - "templates" 
+
+        
+
+
+
+
+
+
+
+
+
+# usage: ansible-playbook --ask-vault-pass 1a.CreateTenant.yaml -i hosts -vvv
+# usage: ansible-playbook --vault-id vaultPass 1a.CreateTenant.yaml -i hosts -vvv
+# # Module Listing:  https://docs.ansible.com/ansible/latest/modules/mso_tenant_module.html#mso-tenant-module

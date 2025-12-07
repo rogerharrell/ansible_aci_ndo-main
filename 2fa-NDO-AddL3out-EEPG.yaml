@@ -1,0 +1,112 @@
+---
+
+- name: add L3out EEPG Build 
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_l3out_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+  
+  tasks:
+    - name: Add a new Policy EEPG
+      cisco.mso.mso_schema_template_external_epg:
+        <<: *connection_details
+        schema: "{{ item.l3out_eepg_policy_schema }}"
+        template: "{{ item.l3out_eepg_policy_template }}"  # this is the template where the L3Out will be defined
+        vrf: 
+         name: "{{ item.vrf_name }}"
+         schema: "{{ item.vrf_schema }}"
+         template: "{{ item.vrf_template }}" # this is the template where the vrf is        
+        l3out:
+         name:  "{{ item.l3out_name }}"
+         schema: "{{ item.l3out_schema_name }}"
+         template: "{{ item.l3out_template_name }}" # this is the template where the L3Out is
+        external_epg: "{{ item.l3out_eepg_policy_name }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ l3out_eepg_policy }}"
+      when: l3out_eepg_policy | length > 0
+      tags:
+        - "build_policy_eepgs"
+
+    - name: Add a new Routing EEPG
+      cisco.mso.mso_schema_template_external_epg:
+        <<: *connection_details
+        schema: "{{ item.l3out_eepg_routing_schema }}"
+        template: "{{ item.l3out_eepg_routing_template }}"  # this is the template where the L3Out will be defined
+        vrf: 
+         name: "{{ item.vrf_name }}"
+         schema: "{{ item.vrf_schema }}"
+         template: "{{ item.vrf_template }}" # this is the template where the vrf is        
+        l3out:
+         name:  "{{ item.l3out_name }}"
+         schema: "{{ item.l3out_schema_name }}"
+         template: "{{ item.l3out_template_name }}" # this is the template where the L3Out is
+        external_epg: "{{ item.l3out_eepg_routing_name }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ l3out_eepg_routing }}"
+      when: l3out_eepg_routing | length > 0
+      tags:
+        - "build_routing_eepgs"
+
+    - name: Add a new Policy filter
+      cisco.mso.mso_schema_template_filter_entry:
+        <<: *connection_details
+        schema: "{{ item.schema_name}}"
+        template: "{{ item.template_name }}"  # this is the template where the L3Out will be defined
+        filter: "{{ item.l3out_eepg_policy_filter_name }}"
+        entry: "{{ item.l3out_eepg_policy_filter_name }}"
+        ethertype: ip
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ filter_list }}"
+      when: filter_list | length > 0
+      tags:
+        - "filter_list"
+    - name: Add a new contract to a schema/template
+      cisco.mso.mso_schema_template_contract_filter:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name}}"
+        contract: "{{ item.l3out_eepg_policy_contract_name }}"
+        contract_scope: "global"
+        contract_filter_type: "both-way"
+        filter: "{{ item.filter}}"
+        ##filter_directives: "policy_compression"
+        #filter_schema: "blue-green-common-policy"
+        #filter_template: "common-policy"
+        filter_type: "both-way"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ contract_list }}"
+      when: contract_list | length > 0
+      tags:
+        - "build_eepgs_contract" 
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 
+
+
+            

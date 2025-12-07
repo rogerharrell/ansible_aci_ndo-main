@@ -1,0 +1,300 @@
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.59.56:3011
+  DCNode-ID: QAP-109-14
+  Device Type: FWL
+  Environment: LDQA(NEW)
+  Hostname: ldanfwp-fldqa01
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067351
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.55
+  Model: Palo 5410
+  Nickname: 'LDQA-Rack109 Palo 5410 #1'
+  Notes: null
+  RU: RU21
+  Rack: 109
+  'Serial ': '025201006040'
+  Team: Security Eng
+  Use: 'LDQA - Edge Firewall #1'
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.59.56:3012
+  DCNode-ID: QAP-109-15
+  Device Type: FWL
+  Environment: LDQA(NEW)
+  Hostname: ldanfwp-fldqa02
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067352
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.56
+  Model: Palo 5410
+  Nickname: 'LDQA-Rack109 Palo 5410 #2'
+  Notes: null
+  RU: RU19
+  Rack: 109
+  'Serial ': '025201006051'
+  Team: Security Eng
+  Use: 'LDQA - Edge Firewall #2'
+  production traffic?: null
+- CIMC IP: 10.105.58.163
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-17
+  Device Type: SVR
+  Environment: LDQA(NEW)
+  Hostname: ldanaci-fapic01
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067075
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.160
+  Model: APIC-CLUSTER-L4
+  Nickname: 'LDQA-Rack109 APIC #1'
+  Notes: null
+  RU: RU17
+  Rack: 109
+  'Serial ': WZP28519DZY
+  Team: Server
+  Use: null
+  production traffic?: null
+- CIMC IP: 10.105.58.164
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-18
+  Device Type: SVR
+  Environment: LDQA(NEW)
+  Hostname: ldanaci-fapic02
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067074
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.161
+  Model: APIC-CLUSTER-L4
+  Nickname: 'LDQA-Rack109 APIC #2'
+  Notes: null
+  RU: RU16
+  Rack: 109
+  'Serial ': WZP28519DZ2
+  Team: Server
+  Use: null
+  production traffic?: null
+- CIMC IP: 10.105.58.165
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-19
+  Device Type: SVR
+  Environment: LDQA(NEW)
+  Hostname: ldanaci-fapic03
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067073
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.162
+  Model: APIC-CLUSTER-L4
+  Nickname: 'LDQA-Rack109 APIC #3'
+  Notes: null
+  RU: RU15
+  Rack: 109
+  'Serial ': WZP28509NWF
+  Team: Server
+  Use: null
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-20
+  Device Type: SWC
+  Environment: LDQA(NEW)
+  Hostname: ldanswp-fspn101
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067072
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.166
+  Model: '   N9K-C93600CD-GX'
+  Nickname: 'LDQA-Rack109 93600 Spine #1'
+  Notes: null
+  RU: RU13
+  Rack: 109
+  'Serial ': FLM29190B4L
+  Team: Network Engineering
+  Use: null
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-21
+  Device Type: SWC
+  Environment: LDQA(NEW)
+  Hostname: ldanswp-fspn102
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067071
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.167
+  Model: '   N9K-C93600CD-GX'
+  Nickname: 'LDQA-Rack109 93600 Spine #2'
+  Notes: null
+  RU: RU12
+  Rack: 109
+  'Serial ': FLM29190B8S
+  Team: Network Engineering
+  Use: null
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-22
+  Device Type: SWC
+  Environment: LDQA(NEW)
+  Hostname: ldanswp-flef201
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067070
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.168
+  Model: '   N9K-C93240YC-FX2'
+  Nickname: 'LDQA-Rack109 93240 Leaf #1'
+  Notes: null
+  RU: RU10
+  Rack: 109
+  'Serial ': FDO285011KV
+  Team: Network Engineering
+  Use: null
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: null
+  DCNode-ID: QAP-109-23
+  Device Type: SWC
+  Environment: LDQA(NEW)
+  Hostname: ldanswp-flef202
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067069
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.169
+  Model: '   N9K-C93240YC-FX2'
+  Nickname: 'LDQA-Rack109 93240 Leaf #2'
+  Notes: null
+  RU: RU08
+  Rack: 109
+  'Serial ': FDO28521F52
+  Team: Network Engineering
+  Use: null
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.59.64:3003
+  DCNode-ID: QAP-209-05
+  Device Type: SWC
+  Environment: LDQA(NEW)
+  Hostname: ldanswp-flef203
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067079
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.170
+  Model: N9K-C93108TC-FX3P
+  Nickname: 'LDQA-Rack209 93108 Leaf #1'
+  Notes: this device does not exist, cabling is stubbed out
+  RU: RU37
+  Rack: 209
+  'Serial ': FLM29170UKR
+  Team: Network Engineering
+  Use: 'Nexus 93108 leafs #1'
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.59.64:3004
+  DCNode-ID: QAP-209-06
+  Device Type: SWC
+  Environment: LDQA(NEW)
+  Hostname: ldanswp-flef204
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067078
+  LPL BPO: null
+  MGMT IP Address: 10.105.58.171
+  Model: N9K-C93108TC-FX3P
+  Nickname: 'LDQA-Rack209 93108 Leaf #2'
+  Notes: this device does not exist, cabling is stubbed out
+  RU: RU34
+  Rack: 209
+  'Serial ': FLM29170RLC
+  Team: Network Engineering
+  Use: 'Nexus 93108 leafs #2'
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.52.142:3003
+  DCNode-ID: QAP-209-18
+  Device Type: APP
+  Environment: LDQA(NEW)
+  Hostname: ldanapv-sdpin01
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067427
+  LPL BPO: BPO50154
+  MGMT IP Address: 10.144.4.121
+  Model: 8496-52X
+  Nickname: 'LDQA-Rack209 Datapower Internal #1'
+  Notes: null
+  RU: RU12
+  Rack: 209
+  'Serial ': '7801761'
+  Team: Middleware
+  Use: 'Datapower LDQA Internal #1'
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.52.142:3004
+  DCNode-ID: QAP-209-19
+  Device Type: APP
+  Environment: LDQA(NEW)
+  Hostname: ldanapv-sdpex01
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067426
+  LPL BPO: BPO50154
+  MGMT IP Address: 10.144.4.123
+  Model: 8496-52X
+  Nickname: 'LDQA-Rack209 Datapower External #1'
+  Notes: null
+  RU: RU10
+  Rack: 209
+  'Serial ': '7801751'
+  Team: Middleware
+  Use: 'Datapower LDQA External #1'
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.52.121:3003
+  DCNode-ID: QAP-209-20
+  Device Type: APP
+  Environment: LDQA(NEW)
+  Hostname: ldanapv-sdpin02
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067431
+  LPL BPO: BPO50154
+  MGMT IP Address: 10.144.4.122
+  Model: 8496-52X
+  Nickname: 'LDQA-Rack209 Datapower Internal #2'
+  Notes: null
+  RU: RU08
+  Rack: 209
+  'Serial ': '7801747'
+  Team: Middleware
+  Use: 'Datapower LDQA Internal #2'
+  production traffic?: null
+- CIMC IP: null
+  Cage: DC11:01:011121
+  Console Address: 10.105.52.121:3004
+  DCNode-ID: QAP-209-21
+  Device Type: APP
+  Environment: LDQA(NEW)
+  Hostname: ldanapv-sdpex02
+  Installed?: 'Yes'
+  LPL Asset Tag: A0000067430
+  LPL BPO: BPO50154
+  MGMT IP Address: 10.144.4.124
+  Model: 8496-52X
+  Nickname: 'LDQA-Rack209 Datapower External #2'
+  Notes: null
+  RU: RU06
+  Rack: 209
+  'Serial ': '7801746'
+  Team: Middleware
+  Use: 'Datapower LDQA External #2'
+  production traffic?: null

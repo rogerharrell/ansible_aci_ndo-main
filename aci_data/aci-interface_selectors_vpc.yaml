@@ -1,0 +1,196 @@
+interface_policy_group:
+  leaf:
+    vpc_pc:
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: q0anapv-sdpin01-int-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: q0anapv-sdpex01-int-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: 10gb-auto
+      lldp: lldp-on
+      name: q0anapv-sdpex01-ext-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: q0anapv-sdpin02-int-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: q0anapv-sdpex02-int-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: A-Side Nickname
+      desired_state: present
+      lag_type: node
+      link_level: 10gb-auto
+      lldp: lldp-on
+      name: q0anapv-sdpex02-ext-vpc
+      portchannel: lacp-active
+interface_selectors:
+- desc: q0anapv-sdpin01 Card4/P1
+  desired_state: present
+  end: '49'
+  from: '49'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_49
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpin01-int-vpc
+- desc: q0anapv-sdpin01 Card4/P2
+  desired_state: present
+  end: '49'
+  from: '49'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_49
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpin01-int-vpc
+- desc: q0anapv-sdpex01 Card4/P1
+  desired_state: present
+  end: '50'
+  from: '50'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_50
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex01-int-vpc
+- desc: q0anapv-sdpex01 Card4/P2
+  desired_state: present
+  end: '50'
+  from: '50'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_50
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex01-int-vpc
+- desc: q0anapv-sdpex01 Card3/P0
+  desired_state: present
+  end: '1'
+  from: '1'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_1
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex01-ext-vpc
+- desc: q0anapv-sdpex01 Card3/P1
+  desired_state: present
+  end: '2'
+  from: '2'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_2
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex01-ext-vpc
+- desc: q0anapv-sdpex01 Card3/P2
+  desired_state: present
+  end: '1'
+  from: '1'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_1
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex01-ext-vpc
+- desc: q0anapv-sdpex01 Card3/P3
+  desired_state: present
+  end: '2'
+  from: '2'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_2
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex01-ext-vpc
+- desc: q0anapv-sdpin02 Card4/P1
+  desired_state: present
+  end: '51'
+  from: '51'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_51
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpin02-int-vpc
+- desc: q0anapv-sdpin02 Card4/P2
+  desired_state: present
+  end: '51'
+  from: '51'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_51
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpin02-int-vpc
+- desc: q0anapv-sdpex02 Card4/P1
+  desired_state: present
+  end: '52'
+  from: '52'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_52
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex02-int-vpc
+- desc: q0anapv-sdpex02 Card4/P2
+  desired_state: present
+  end: '52'
+  from: '52'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_52
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex02-int-vpc
+- desc: q0anapv-sdpex02 Card3/P0
+  desired_state: present
+  end: '3'
+  from: '3'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_3
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex02-ext-vpc
+- desc: q0anapv-sdpex02 Card3/P1
+  desired_state: present
+  end: '4'
+  from: '4'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_4
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex02-ext-vpc
+- desc: q0anapv-sdpex02 Card3/P2
+  desired_state: present
+  end: '3'
+  from: '3'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_3
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex02-ext-vpc
+- desc: q0anapv-sdpex02 Card3/P3
+  desired_state: present
+  end: '4'
+  from: '4'
+  ifProf: q0answp-flef205_206
+  ifSel: eth1_4
+  iftype: vpc
+  lfblk: '1'
+  polGrp: q0anapv-sdpex02-ext-vpc

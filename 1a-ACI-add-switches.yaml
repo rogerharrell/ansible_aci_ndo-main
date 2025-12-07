@@ -1,0 +1,34 @@
+- name: Add Node
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - aci_data/aci_switch_vars.yaml
+    - uid_pwd.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      # username: "{{ username }}"
+      # password: "{{ password }}"
+      username: "{{ aci_nw_local_username}}"
+      password: "{{ aci_nw_local_password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: "False"
+
+  tasks:
+    
+    - name: Add fabric node
+      cisco.aci.aci_fabric_node:
+        <<: *connection_details
+        serial: "{{ item.serial }}"
+        node_id: "{{ item.node_id }}"
+        switch: "{{ item.switch }}"
+        pod_id: "{{ item.pod_id }}"
+        state: "present"
+      loop: "{{ nodes }}"
+
+
+

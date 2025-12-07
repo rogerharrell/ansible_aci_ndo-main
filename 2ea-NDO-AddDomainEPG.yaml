@@ -1,0 +1,73 @@
+---
+
+- name: add ANP & EPG
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_bd_epg_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+      use_ssl: true 
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+
+
+  tasks: 
+    - name: physical domain binding to EPG
+      cisco.mso.mso_schema_site_anp_epg_domain:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        site: "{{ item.site }}"
+        template: "{{ item.epg_template }}"
+        anp: "{{ item.anp }}"
+        epg: "{{ item.epg_name }}"
+        domain_association_type: physicalDomain
+        domain_profile: "{{ item.domain }}"
+        deployment_immediacy: immediate
+        resolution_immediacy: immediate
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ epg_phys }}"
+      when: epg_phys| length > 0
+      tags:
+        - "associate_epg_phys" 
+
+    - name: vmm domain binding to EPG
+      cisco.mso.mso_schema_site_anp_epg_domain:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        site: "{{ item.site }}"
+        template: "{{ item.epg_template }}"
+        anp: "{{ item.anp }}"
+        epg: "{{ item.epg_name }}"
+        domain_association_type: vmmDomain
+        domain_profile: "{{ item.domain }}"
+        deployment_immediacy: immediate
+        resolution_immediacy: lazy
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ epg_vmm }}"
+      when: epg_vmm| length > 0
+      tags:
+        - "associate_epg_vmm" 
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 

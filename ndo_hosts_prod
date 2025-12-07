@@ -1,0 +1,24 @@
+[nd]
+nd1 ansible_host=10.104.50.35
+mso ansible_host=10.104.50.35
+[mso]
+mso1/mso/login
+
+ansible_connection=ansible.netcommon.httpapi
+ansible_network_os=cisco.nd.nd
+ansible_httpapi_validate_certs=False
+ansible_httpapi_use_ssl=True
+#ansible_httpapi_use_proxy=True
+ansible_python_interpreter=/usr/bin/python3
+mso_login_domain: "TACACS"
+
+[nd:vars]
+ansible_connection=ansible.netcommon.httpapi
+ansible_network_os=cisco.nd.nd
+ansible_httpapi_validate_certs=False
+ansible_httpapi_use_ssl=True
+#ansible_httpapi_use_proxy=True
+ansible_python_interpreter=/usr/bin/python3
+mso_login_domain: "TACACS"
+
+

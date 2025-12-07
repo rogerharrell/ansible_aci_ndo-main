@@ -1,0 +1,2935 @@
+changed: false
+current:
+-   _updateVersion: 3
+    _versionDefaulted: false
+    description: Common tenant for use with all other tenants
+    displayName: common
+    id: 0000ffff0000000000000010
+    name: common
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: Infra tenant for use with all other tenants
+    displayName: infra
+    id: 0000ffff0000000000000011
+    name: infra
+    siteAssociations: []
+    userAssociations:
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: Default tenant for NDFC sites
+    displayName: dcnm-default-tn
+    id: 0000ffff0000000000000012
+    name: dcnm-default-tn
+    siteAssociations: []
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 3
+    _versionDefaulted: false
+    description: ''
+    displayName: Internet-qa
+    id: 6660d00710f009661af18a49
+    name: Internet-qa
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: SharedServices-qpa
+    id: 6661b1da80d7581e707ff0cc
+    name: SharedServices-qpa
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: Infra-qpa
+    id: 6661b1e680d7581e707ff0cd
+    name: Infra-qpa
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: Middleware-qpa
+    id: 6661b1f610f009661af18a67
+    name: Middleware-qpa
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: Tech-Foundational-qpa
+    id: 66709e8a80d7581e707ff97b
+    name: Tech-Foundational-qpa
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: Infra-qf0
+    id: 66913f3380d7581e70800d48
+    name: Infra-qf0
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: SharedServices-qf0
+    id: 66913f3880d7581e70800d49
+    name: SharedServices-qf0
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 2
+    _versionDefaulted: false
+    description: ''
+    displayName: Middleware-qf0
+    id: 66913f3d10f009661af1a4a8
+    name: Middleware-qf0
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: Infra-qf0-matt
+    id: 6696af3d10f009661af1a726
+    name: Infra-qf0-matt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-servsupp
+    id: 66c8c50180d7581e70801d29
+    name: qpa-servsupp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-src_cr
+    id: 66c8c50610f009661af1b1e1
+    name: qpa-src_cr
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-src_other
+    id: 66c8c51610f009661af1b1e2
+    name: qpa-src_other
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-alm
+    id: 66c8c51c10f009661af1b1e3
+    name: qpa-alm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-data
+    id: 66c8c52180d7581e70801d2a
+    name: qpa-data
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-invest
+    id: 66c8c52610f009661af1b1e4
+    name: qpa-invest
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-ccs_bank
+    id: 66c8c52b10f009661af1b1e5
+    name: qpa-ccs_bank
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-corp
+    id: 66c8c53010f009661af1b1e6
+    name: qpa-corp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-practice
+    id: 66c8c53510f009661af1b1e7
+    name: qpa-practice
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-trading_ops
+    id: 66c8c53a10f009661af1b1e8
+    name: qpa-trading_ops
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-lsg
+    id: 66c8c54110f009661af1b1e9
+    name: qpa-lsg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-cw
+    id: 66c8c54710f009661af1b1ea
+    name: qpa-cw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-av
+    id: 66c8c54d80d7581e70801d2b
+    name: qpa-av
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-shared
+    id: 66c8c55280d7581e70801d2c
+    name: qpa-shared
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-tools
+    id: 66c8c55780d7581e70801d2d
+    name: qpa-tools
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-storage
+    id: 66c8c55d80d7581e70801d2e
+    name: qpa-storage
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-mw_filetrans
+    id: 66c8c56480d7581e70801d2f
+    name: qpa-mw_filetrans
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-mw_mgt
+    id: 66c8c56910f009661af1b1eb
+    name: qpa-mw_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-mw_msg
+    id: 66c8c56e10f009661af1b1ec
+    name: qpa-mw_msg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-infosec_mgt
+    id: 66c8c57410f009661af1b1ed
+    name: qpa-infosec_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-infosec_scan
+    id: 66c8c57980d7581e70801d30
+    name: qpa-infosec_scan
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-infosec_mon
+    id: 66c8c57e10f009661af1b1ee
+    name: qpa-infosec_mon
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-techfound_netw
+    id: 66c8c58310f009661af1b1ef
+    name: qpa-techfound_netw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-techfound_exch
+    id: 66c8c58980d7581e70801d31
+    name: qpa-techfound_exch
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-techfound_citrix
+    id: 66c8c58e10f009661af1b1f0
+    name: qpa-techfound_citrix
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-techfound_vpn
+    id: 66c8c59310f009661af1b1f1
+    name: qpa-techfound_vpn
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-techfound_infra
+    id: 66c8c59980d7581e70801d32
+    name: qpa-techfound_infra
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-servsupp
+    id: 66cc7ee980d7581e708021ec
+    name: qf0-servsupp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-src_cr
+    id: 66cc7eef10f009661af1b670
+    name: qf0-src_cr
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-src_other
+    id: 66cc7f8280d7581e708021ed
+    name: qf0-src_other
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-alm
+    id: 66cc7f8880d7581e708021ee
+    name: qf0-alm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-data
+    id: 66cc7f8e10f009661af1b671
+    name: qf0-data
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-invest
+    id: 66cc7f9480d7581e708021ef
+    name: qf0-invest
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-ccs_bank
+    id: 66cc7f9a80d7581e708021f0
+    name: qf0-ccs_bank
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-corp
+    id: 66cc7fa080d7581e708021f1
+    name: qf0-corp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-practice
+    id: 66cc7fa680d7581e708021f2
+    name: qf0-practice
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-trading_ops
+    id: 66cc7fac80d7581e708021f3
+    name: qf0-trading_ops
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-lsg
+    id: 66cc7fb310f009661af1b672
+    name: qf0-lsg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-cw
+    id: 66cc7fbb10f009661af1b673
+    name: qf0-cw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-av
+    id: 66cc7fc210f009661af1b674
+    name: qf0-av
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-shared
+    id: 66cc7fca80d7581e708021f4
+    name: qf0-shared
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-tools
+    id: 66cc7fd210f009661af1b675
+    name: qf0-tools
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-storage
+    id: 66cc7fda10f009661af1b676
+    name: qf0-storage
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-mw_filetrans
+    id: 66cc7fe210f009661af1b677
+    name: qf0-mw_filetrans
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-mw_mgt
+    id: 66cc7fe980d7581e708021f5
+    name: qf0-mw_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-mw_msg
+    id: 66cc7ff080d7581e708021f6
+    name: qf0-mw_msg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-infosec_mgt
+    id: 66cc7ff710f009661af1b678
+    name: qf0-infosec_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-infosec_scan
+    id: 66cc7ffe10f009661af1b679
+    name: qf0-infosec_scan
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-infosec_mon
+    id: 66cc800580d7581e708021f7
+    name: qf0-infosec_mon
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-techfound_netw
+    id: 66cc800c10f009661af1b67a
+    name: qf0-techfound_netw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-techfound_exch
+    id: 66cc801210f009661af1b67b
+    name: qf0-techfound_exch
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-techfound_citrix
+    id: 66cc801810f009661af1b67c
+    name: qf0-techfound_citrix
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-techfound_vpn
+    id: 66cc801d80d7581e708021f8
+    name: qf0-techfound_vpn
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-techfound_infra
+    id: 66cc802380d7581e708021f9
+    name: qf0-techfound_infra
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-servsupp
+    id: 66cc802980d7581e708021fa
+    name: qf1-servsupp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-src_cr
+    id: 66cc803080d7581e708021fb
+    name: qf1-src_cr
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-src_other
+    id: 66cc803610f009661af1b67d
+    name: qf1-src_other
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-alm
+    id: 66cc803c10f009661af1b67e
+    name: qf1-alm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-data
+    id: 66cc804210f009661af1b67f
+    name: qf1-data
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-invest
+    id: 66cc804880d7581e708021fc
+    name: qf1-invest
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-ccs_bank
+    id: 66cc804f10f009661af1b680
+    name: qf1-ccs_bank
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-corp
+    id: 66cc805580d7581e708021fd
+    name: qf1-corp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-practice
+    id: 66cc805b80d7581e708021fe
+    name: qf1-practice
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-trading_ops
+    id: 66cc806110f009661af1b681
+    name: qf1-trading_ops
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-lsg
+    id: 66cc806780d7581e708021ff
+    name: qf1-lsg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-cw
+    id: 66cc806d80d7581e70802200
+    name: qf1-cw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-av
+    id: 66cc807380d7581e70802201
+    name: qf1-av
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-shared
+    id: 66cc807980d7581e70802202
+    name: qf1-shared
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-tools
+    id: 66cc807f10f009661af1b682
+    name: qf1-tools
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-storage
+    id: 66cc808610f009661af1b683
+    name: qf1-storage
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-mw_filetrans
+    id: 66cc808c10f009661af1b684
+    name: qf1-mw_filetrans
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-mw_mgt
+    id: 66cc809280d7581e70802203
+    name: qf1-mw_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-mw_msg
+    id: 66cc809880d7581e70802204
+    name: qf1-mw_msg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-infosec_mgt
+    id: 66cc809f80d7581e70802205
+    name: qf1-infosec_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-infosec_scan
+    id: 66cc80a510f009661af1b685
+    name: qf1-infosec_scan
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-infosec_mon
+    id: 66cc80ab80d7581e70802206
+    name: qf1-infosec_mon
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-techfound_netw
+    id: 66cc80b280d7581e70802207
+    name: qf1-techfound_netw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-techfound_exch
+    id: 66cc80b810f009661af1b686
+    name: qf1-techfound_exch
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-techfound_citrix
+    id: 66cc80be80d7581e70802208
+    name: qf1-techfound_citrix
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-techfound_vpn
+    id: 66cc80c410f009661af1b687
+    name: qf1-techfound_vpn
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-techfound_infra
+    id: 66cc80ca80d7581e70802209
+    name: qf1-techfound_infra
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-servsupp
+    id: 66cc80d010f009661af1b688
+    name: qf2-servsupp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-src_cr
+    id: 66cc80d680d7581e7080220a
+    name: qf2-src_cr
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-src_other
+    id: 66cc80db80d7581e70802242
+    name: qf2-src_other
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-alm
+    id: 66cc80e180d7581e70802243
+    name: qf2-alm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-data
+    id: 66cc80e780d7581e70802244
+    name: qf2-data
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-invest
+    id: 66cc80ed10f009661af1b689
+    name: qf2-invest
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-ccs_bank
+    id: 66cc80f410f009661af1b68a
+    name: qf2-ccs_bank
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-corp
+    id: 66cc80fa10f009661af1b68b
+    name: qf2-corp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-practice
+    id: 66cc80ff80d7581e70802245
+    name: qf2-practice
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-trading_ops
+    id: 66cc810510f009661af1b68c
+    name: qf2-trading_ops
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-lsg
+    id: 66cc810c80d7581e70802246
+    name: qf2-lsg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-cw
+    id: 66cc811280d7581e70802247
+    name: qf2-cw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-av
+    id: 66cc811810f009661af1b68d
+    name: qf2-av
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-shared
+    id: 66cc811e10f009661af1b68e
+    name: qf2-shared
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-tools
+    id: 66cc812580d7581e70802248
+    name: qf2-tools
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-storage
+    id: 66cc812b10f009661af1b68f
+    name: qf2-storage
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-mw_filetrans
+    id: 66cc813180d7581e70802249
+    name: qf2-mw_filetrans
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-mw_mgt
+    id: 66cc813780d7581e7080224a
+    name: qf2-mw_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-mw_msg
+    id: 66cc813d80d7581e7080224b
+    name: qf2-mw_msg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-infosec_mgt
+    id: 66cc814410f009661af1b690
+    name: qf2-infosec_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-infosec_scan
+    id: 66cc814a80d7581e7080224c
+    name: qf2-infosec_scan
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-infosec_mon
+    id: 66cc815080d7581e7080224d
+    name: qf2-infosec_mon
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-techfound_netw
+    id: 66cc815680d7581e7080224e
+    name: qf2-techfound_netw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-techfound_exch
+    id: 66cc815c80d7581e7080224f
+    name: qf2-techfound_exch
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-techfound_citrix
+    id: 66cc816280d7581e70802250
+    name: qf2-techfound_citrix
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-techfound_vpn
+    id: 66cc816810f009661af1b691
+    name: qf2-techfound_vpn
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-techfound_infra
+    id: 66cc816f10f009661af1b692
+    name: qf2-techfound_infra
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-servsupp
+    id: 66cc817580d7581e70802251
+    name: qf3-servsupp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-src_cr
+    id: 66cc817b10f009661af1b693
+    name: qf3-src_cr
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-src_other
+    id: 66cc818180d7581e70802252
+    name: qf3-src_other
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-alm
+    id: 66cc818780d7581e70802253
+    name: qf3-alm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-data
+    id: 66cc818e80d7581e70802254
+    name: qf3-data
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-invest
+    id: 66cc819480d7581e70802255
+    name: qf3-invest
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-ccs_bank
+    id: 66cc819a10f009661af1b694
+    name: qf3-ccs_bank
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-corp
+    id: 66cc81a180d7581e70802256
+    name: qf3-corp
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-practice
+    id: 66cc81a780d7581e70802257
+    name: qf3-practice
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-trading_ops
+    id: 66cc81ad10f009661af1b6d0
+    name: qf3-trading_ops
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-lsg
+    id: 66cc81b310f009661af1b6d1
+    name: qf3-lsg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-cw
+    id: 66cc81ba80d7581e70802258
+    name: qf3-cw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-av
+    id: 66cc81c010f009661af1b6d2
+    name: qf3-av
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-shared
+    id: 66cc81c680d7581e70802259
+    name: qf3-shared
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-tools
+    id: 66cc81cc80d7581e7080225a
+    name: qf3-tools
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-storage
+    id: 66cc81d280d7581e7080225b
+    name: qf3-storage
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-mw_filetrans
+    id: 66cc81d910f009661af1b6d3
+    name: qf3-mw_filetrans
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-mw_mgt
+    id: 66cc81df10f009661af1b6d4
+    name: qf3-mw_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-mw_msg
+    id: 66cc81e510f009661af1b6d5
+    name: qf3-mw_msg
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-infosec_mgt
+    id: 66cc81ec80d7581e7080225c
+    name: qf3-infosec_mgt
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-infosec_scan
+    id: 66cc81f210f009661af1b6d6
+    name: qf3-infosec_scan
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-infosec_mon
+    id: 66cc81f880d7581e7080225d
+    name: qf3-infosec_mon
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-techfound_netw
+    id: 66cc81ff10f009661af1b6d7
+    name: qf3-techfound_netw
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-techfound_exch
+    id: 66cc820580d7581e7080225e
+    name: qf3-techfound_exch
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-techfound_citrix
+    id: 66cc820c10f009661af1b6d8
+    name: qf3-techfound_citrix
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-techfound_vpn
+    id: 66cc821210f009661af1b6d9
+    name: qf3-techfound_vpn
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-techfound_infra
+    id: 66cc821810f009661af1b6da
+    name: qf3-techfound_infra
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-ad
+    id: 66d7092580d7581e708030a2
+    name: qpa-ad
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-redhatsat
+    id: 66d7092910f009661af1c527
+    name: qpa-redhatsat
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qpa-sccm
+    id: 66d7092e10f009661af1c528
+    name: qpa-sccm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 665dbf7456ed4bf897a897b5
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-ad
+    id: 66d70ed710f009661af1c589
+    name: qf0-ad
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-redhatsat
+    id: 66d70edc80d7581e708030df
+    name: qf0-redhatsat
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf0-sccm
+    id: 66d70ee110f009661af1c58a
+    name: qf0-sccm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-ad
+    id: 66d70ee680d7581e708030e0
+    name: qf1-ad
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-redhatsat
+    id: 66d70eeb10f009661af1c58b
+    name: qf1-redhatsat
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf1-sccm
+    id: 66d70ef010f009661af1c58c
+    name: qf1-sccm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-ad
+    id: 66d70ef580d7581e708030e1
+    name: qf2-ad
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-redhatsat
+    id: 66d70efa10f009661af1c58d
+    name: qf2-redhatsat
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf2-sccm
+    id: 66d70efe80d7581e708030e2
+    name: qf2-sccm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-ad
+    id: 66d70f0380d7581e708030e3
+    name: qf3-ad
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-redhatsat
+    id: 66d70f0880d7581e708030e4
+    name: qf3-redhatsat
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 0
+    _versionDefaulted: false
+    description: ''
+    displayName: qf3-sccm
+    id: 66d70f0c10f009661af1c58e
+    name: qf3-sccm
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+-   _updateVersion: 1
+    _versionDefaulted: false
+    description: ''
+    displayName: leg-np-qa-netcentric
+    id: 680fc1b980d7581e708050ac
+    name: leg-np-qa-netcentric
+    siteAssociations:
+    -   awsAccount: []
+        azureAccount: []
+        gatewayRouter: []
+        gcpAccount: []
+        securityDomains: []
+        siteId: 6675dc0d185dc2d6edabc9f3
+    userAssociations:
+    -   userId: 1996de09bfa6901d1fd0c88b8709574fba535a320dcbf7277330924a40f58c88
+    -   userId: 5fc73a5eeef59093f38030dced2dc44df53d7f65106b410dd6b5fdd1350f5fbf
+    -   userId: 91288f9a41128b81bd107b5239ae7263246c61a20dbc30e270398f9fc6471b31
+    -   userId: 9ec7a28296981a4a0daefb3d9bd04a1d75f195ba2f9806a17157cbb996d4e1bf
+    -   userId: 48d105bdfbc49a5fcf39a10b961386e61dfe40085cb0315d818b761c5735dafa
+failed: false

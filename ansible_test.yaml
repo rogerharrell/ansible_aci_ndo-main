@@ -1,0 +1,35 @@
+---
+
+- name: add L3out Build Test EWG
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_l3out_vars.yaml
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+  
+
+
+  
+  tasks:
+
+    - name: print the loop
+      ansible.builtin.debug:
+        msg: "outer item={{ outer_item }} inner item={{ item }}"
+      delegate_to: localhost
+      loop: "{{ l3out_eepg}}"
+      loop_control:
+        loop_var: outer_item
+
+      

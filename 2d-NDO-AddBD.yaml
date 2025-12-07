@@ -1,0 +1,57 @@
+---
+
+- name: add Stretched BD
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_bd_epg_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+  tasks:
+    - name: Create and Assign Bridge Domains to VRFs
+      mso_schema_template_bd:
+        <<: *connection_details
+        schema: "{{ item.bd_schema_name }}"
+        template: "{{ item.bd_template_name }}"
+        #unicast_routing: false
+        #layer2_unknown_unicast: flood
+        #intersite_bum_traffic: "{{ item.layer2_stretch }}"
+        bd: "{{ item.bd_name }}"
+        layer2_stretch: "{{ item.layer2_stretch }}"
+        vrf:
+          name: "{{ item.vrf_name }}"
+          schema: "{{ item.vrf_schema }}"
+          template: "{{ item.vrf_template }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ bds }}"
+      when: bds | length > 0
+      tags:
+        - "build_bd" 
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 
+
+
+# usage:  ansible-playbook --ask-vault-pass 2da-MSO-AddBd-ip.yaml -i hosts -vvv

@@ -1,0 +1,56 @@
+epg_data:
+- ap: internal-ap
+  epg: prd-n-techfound_infra-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 47
+    interface: 1/7
+    interface_mode: untagged
+    leafs: 217
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 47
+    interface: 1/7
+    interface_mode: untagged
+    leafs: 218
+    pod: 1
+  state: present
+  tenant: prd-techfound_infra
+- ap: internal-ap
+  epg: prd-n-replicate-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: pcanstp-fnacls02_a-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 217-218
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: pcanstp-fnacls02_b-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 217-218
+    pod: 1
+  state: present
+  tenant: prd-storage
+- ap: internal-ap
+  epg: prd-n-storage-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 85
+    interface: pcanstp-fnacls02_a-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 217-218
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 85
+    interface: pcanstp-fnacls02_b-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 217-218
+    pod: 1
+  state: present
+  tenant: prd-storage

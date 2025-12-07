@@ -1,0 +1,71 @@
+epg_data:
+- ap: internal-ap
+  epg: qpa-n-replicate-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/35
+    interface_mode: untagged
+    leafs: 207
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/35
+    interface_mode: untagged
+    leafs: 208
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/36
+    interface_mode: untagged
+    leafs: 207
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/36
+    interface_mode: untagged
+    leafs: 208
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/37
+    interface_mode: untagged
+    leafs: 207
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/37
+    interface_mode: untagged
+    leafs: 208
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/38
+    interface_mode: untagged
+    leafs: 207
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: 1/38
+    interface_mode: untagged
+    leafs: 208
+    pod: 1
+  state: present
+  tenant: qpa-storage
+- ap: internal-ap
+  epg: qpa-n-techfound_infra-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 420
+    interface: 1/15
+    interface_mode: untagged
+    leafs: 209
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 420
+    interface: 1/15
+    interface_mode: untagged
+    leafs: 210
+    pod: 1
+  state: present
+  tenant: qpa-techfound_infra

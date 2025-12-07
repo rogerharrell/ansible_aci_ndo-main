@@ -1,0 +1,5 @@
+username: <username>
+password: <password>
+
+aci_nw_local_username: admin
+aci_nw_local_password: <aci_local_admin_pwd>

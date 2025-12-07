@@ -1,0 +1,708 @@
+-   displayName: qpa-storage
+    templates:
+    -   name: qpa-storage
+        tenantId: 66c8c55d80d7581e70801d2e
+-   displayName: qf1-invest
+    templates:
+    -   name: qf1-invest
+        tenantId: 66cc804880d7581e708021fc
+-   displayName: qf1-lsg
+    templates:
+    -   name: qf1-lsg
+        tenantId: 66cc806780d7581e708021ff
+-   displayName: qpa-redhatsat
+    templates:
+    -   name: qpa-redhatsat
+        tenantId: 66d7092910f009661af1c527
+-   displayName: qpa-policy-eepgs
+    templates:
+    -   name: qpa-policy-eepgs
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-practice
+    templates:
+    -   name: qpa-practice
+        tenantId: 66c8c53510f009661af1b1e7
+-   displayName: qf0-techfound_citrix
+    templates:
+    -   name: qf0-techfound_citrix
+        tenantId: 66cc801810f009661af1b67c
+-   displayName: qf0-techfound_infra
+    templates:
+    -   name: qf0-techfound_infra
+        tenantId: 66cc802380d7581e708021f9
+-   displayName: qf3-ad
+    templates:
+    -   name: qf3-ad
+        tenantId: 66d70f0380d7581e708030e3
+-   displayName: qf3-infosec_scan
+    templates:
+    -   name: qf3-infosec_scan
+        tenantId: 66cc81f210f009661af1b6d6
+-   displayName: qf3-techfound_exch
+    templates:
+    -   name: qf3-techfound_exch
+        tenantId: 66cc820580d7581e7080225e
+-   displayName: qf2-policy-eepg
+    templates:
+    -   name: qf2-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-mw_msg
+    templates:
+    -   name: qpa-mw_msg
+        tenantId: 66c8c56e10f009661af1b1ec
+-   displayName: qf0-alm
+    templates:
+    -   name: qf0-alm
+        tenantId: 66cc7f8880d7581e708021ee
+-   displayName: qf2-storage
+    templates:
+    -   name: qf2-storage
+        tenantId: 66cc812b10f009661af1b68f
+-   displayName: qf2-techfound_infra
+    templates:
+    -   name: qf2-techfound_infra
+        tenantId: 66cc816f10f009661af1b692
+-   displayName: qf3-practice
+    templates:
+    -   name: qf3-practice
+        tenantId: 66cc81a780d7581e70802257
+-   displayName: qf1-mw_mgt
+    templates:
+    -   name: qf1-mw_mgt
+        tenantId: 66cc809280d7581e70802203
+-   displayName: qf2-shared
+    templates:
+    -   name: qf2-shared
+        tenantId: 66cc811e10f009661af1b68e
+-   displayName: qf3-policy-eepg
+    templates:
+    -   name: qf3-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-ccs_bank
+    templates:
+    -   name: qpa-ccs_bank
+        tenantId: 66c8c52b10f009661af1b1e5
+-   displayName: qpa-trading_ops
+    templates:
+    -   name: qpa-trading_ops
+        tenantId: 66c8c53a10f009661af1b1e8
+-   displayName: qpa-mw_filetrans
+    templates:
+    -   name: qpa-mw_filetrans
+        tenantId: 66c8c56480d7581e70801d2f
+-   displayName: qf1-corp
+    templates:
+    -   name: qf1-corp
+        tenantId: 66cc805580d7581e708021fd
+-   displayName: qf1-tools
+    templates:
+    -   name: qf1-tools
+        tenantId: 66cc807f10f009661af1b682
+-   displayName: qf0-sccm
+    templates:
+    -   name: qf0-sccm
+        tenantId: 66d70ee110f009661af1c58a
+-   displayName: qf0-mw_msg
+    templates:
+    -   name: qf0-mw_msg
+        tenantId: 66cc7ff080d7581e708021f6
+-   displayName: qf1-src_cr
+    templates:
+    -   name: qf1-src_cr
+        tenantId: 66cc803080d7581e708021fb
+-   displayName: qpa-routing
+    templates:
+    -   name: qpa-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   name: qpa-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-av
+    templates:
+    -   name: qpa-av
+        tenantId: 66c8c54d80d7581e70801d2b
+-   displayName: qpa-techfound_netw
+    templates:
+    -   name: qpa-techfound_netw
+        tenantId: 66c8c58310f009661af1b1ef
+-   displayName: qf0-servsupp
+    templates:
+    -   name: qf0-servsupp
+        tenantId: 66cc7ee980d7581e708021ec
+-   displayName: qf0-tools
+    templates:
+    -   name: qf0-tools
+        tenantId: 66cc7fd210f009661af1b675
+-   displayName: qf0-storage
+    templates:
+    -   name: qf0-storage
+        tenantId: 66cc7fda10f009661af1b676
+-   displayName: qf2-servsupp
+    templates:
+    -   name: qf2-servsupp
+        tenantId: 66cc80d010f009661af1b688
+-   displayName: qf3-src_cr
+    templates:
+    -   name: qf3-src_cr
+        tenantId: 66cc817b10f009661af1b693
+-   displayName: qpa-invest
+    templates:
+    -   name: qpa-invest
+        tenantId: 66c8c52610f009661af1b1e4
+-   displayName: qf1-infosec_scan
+    templates:
+    -   name: qf1-infosec_scan
+        tenantId: 66cc80a510f009661af1b685
+-   displayName: qf2-infosec_scan
+    templates:
+    -   name: qf2-infosec_scan
+        tenantId: 66cc814a80d7581e7080224c
+-   displayName: qf0-data
+    templates:
+    -   name: qf0-data
+        tenantId: 66cc7f8e10f009661af1b671
+-   displayName: qf2-practice
+    templates:
+    -   name: qf2-practice
+        tenantId: 66cc80ff80d7581e70802245
+-   displayName: qf3-techfound_infra
+    templates:
+    -   name: qf3-techfound_infra
+        tenantId: 66cc821810f009661af1b6da
+-   displayName: qf1-mw_msg
+    templates:
+    -   name: qf1-mw_msg
+        tenantId: 66cc809880d7581e70802204
+-   displayName: qf1-infosec_mon
+    templates:
+    -   name: qf1-infosec_mon
+        tenantId: 66cc80ab80d7581e70802206
+-   displayName: qf2-corp
+    templates:
+    -   name: qf2-corp
+        tenantId: 66cc80fa10f009661af1b68b
+-   displayName: qpa-techfound_infra
+    templates:
+    -   name: qpa-techfound_infra
+        tenantId: 66c8c59980d7581e70801d32
+-   displayName: qf0-cw
+    templates:
+    -   name: qf0-cw
+        tenantId: 66cc7fbb10f009661af1b673
+-   displayName: qf0-mw_filetrans
+    templates:
+    -   name: qf0-mw_filetrans
+        tenantId: 66cc7fe210f009661af1b677
+-   displayName: qf2-infosec_mon
+    templates:
+    -   name: qf2-infosec_mon
+        tenantId: 66cc815080d7581e7080224d
+-   displayName: qf3-data
+    templates:
+    -   name: qf3-data
+        tenantId: 66cc818e80d7581e70802254
+-   displayName: qf3-policy
+    templates:
+    -   name: qf3-common-policy
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-lsg
+    templates:
+    -   name: qpa-lsg
+        tenantId: 66c8c54110f009661af1b1e9
+-   displayName: qpa-shared
+    templates:
+    -   name: qpa-shared
+        tenantId: 66c8c55280d7581e70801d2c
+-   displayName: qpa-infosec_mon
+    templates:
+    -   name: qpa-infosec_mon
+        tenantId: 66c8c57e10f009661af1b1ee
+-   displayName: qf0-corp
+    templates:
+    -   name: qf0-corp
+        tenantId: 66cc7fa080d7581e708021f1
+-   displayName: qf0-techfound_netw
+    templates:
+    -   name: qf0-techfound_netw
+        tenantId: 66cc800c10f009661af1b67a
+-   displayName: qf1-policy
+    templates:
+    -   name: qf1-common-policy
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf2-techfound_vpn
+    templates:
+    -   name: qf2-techfound_vpn
+        tenantId: 66cc816810f009661af1b691
+-   displayName: qf3-invest
+    templates:
+    -   name: qf3-invest
+        tenantId: 66cc819480d7581e70802255
+-   displayName: qf3-techfound_netw
+    templates:
+    -   name: qf3-techfound_netw
+        tenantId: 66cc81ff10f009661af1b6d7
+-   displayName: qpa-sccm
+    templates:
+    -   name: qpa-sccm
+        tenantId: 66d7092e10f009661af1c528
+-   displayName: qf0-infrastructure
+    templates:
+    -   name: Infra-qf0
+        tenantId: 66913f3380d7581e70800d48
+    -   name: SharedServices-qf0
+        tenantId: 66913f3880d7581e70800d49
+    -   name: Middleware-qf0
+        tenantId: 66913f3d10f009661af1a4a8
+-   displayName: qf1-techfound_vpn
+    templates:
+    -   name: qf1-techfound_vpn
+        tenantId: 66cc80c410f009661af1b687
+-   displayName: qf3-ccs_bank
+    templates:
+    -   name: qf3-ccs_bank
+        tenantId: 66cc819a10f009661af1b694
+-   displayName: qpa-src_cr
+    templates:
+    -   name: qpa-src_cr
+        tenantId: 66c8c50610f009661af1b1e1
+-   displayName: qf0-src_cr
+    templates:
+    -   name: qf0-src_cr
+        tenantId: 66cc7eef10f009661af1b670
+-   displayName: qf0-practice
+    templates:
+    -   name: qf0-practice
+        tenantId: 66cc7fa680d7581e708021f2
+-   displayName: qf1-techfound_netw
+    templates:
+    -   name: qf1-techfound_netw
+        tenantId: 66cc80b280d7581e70802207
+-   displayName: qf3-redhatsat
+    templates:
+    -   name: qf3-redhatsat
+        tenantId: 66d70f0880d7581e708030e4
+-   displayName: qf3-sccm
+    templates:
+    -   name: qf3-sccm
+        tenantId: 66d70f0c10f009661af1c58e
+-   displayName: qf2-policy
+    templates:
+    -   name: qf2-common-policy
+        tenantId: 0000ffff0000000000000010
+-   displayName: test-schema
+    templates:
+    -   name: qap-common-int-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-servsupp
+    templates:
+    -   name: qpa-servsupp
+        tenantId: 66c8c50180d7581e70801d29
+-   displayName: qpa-cw
+    templates:
+    -   name: qpa-cw
+        tenantId: 66c8c54710f009661af1b1ea
+-   displayName: qf3-av
+    templates:
+    -   name: qf3-av
+        tenantId: 66cc81c010f009661af1b6d2
+-   displayName: qf2-sccm
+    templates:
+    -   name: qf2-sccm
+        tenantId: 66d70efe80d7581e708030e2
+-   displayName: qf3-trading_ops
+    templates:
+    -   name: qf3-trading_ops
+        tenantId: 66cc81ad10f009661af1b6d0
+-   displayName: qf3-cw
+    templates:
+    -   name: qf3-cw
+        tenantId: 66cc81ba80d7581e70802258
+-   displayName: qpa-src_other
+    templates:
+    -   name: qpa-src_other
+        tenantId: 66c8c51610f009661af1b1e2
+-   displayName: qf0-lsg
+    templates:
+    -   name: qf0-lsg
+        tenantId: 66cc7fb310f009661af1b672
+-   displayName: qf2-alm
+    templates:
+    -   name: qf2-alm
+        tenantId: 66cc80e180d7581e70802243
+-   displayName: qf2-data
+    templates:
+    -   name: qf2-data
+        tenantId: 66cc80e780d7581e70802244
+-   displayName: qf2-infosec_mgt
+    templates:
+    -   name: qf2-infosec_mgt
+        tenantId: 66cc814410f009661af1b690
+-   displayName: qf3-servsupp
+    templates:
+    -   name: qf3-servsupp
+        tenantId: 66cc817580d7581e70802251
+-   displayName: qpa-infosec_mgt
+    templates:
+    -   name: qpa-infosec_mgt
+        tenantId: 66c8c57410f009661af1b1ed
+-   displayName: qf0-shared
+    templates:
+    -   name: qf0-shared
+        tenantId: 66cc7fca80d7581e708021f4
+-   displayName: qf0-techfound_vpn
+    templates:
+    -   name: qf0-techfound_vpn
+        tenantId: 66cc801d80d7581e708021f8
+-   displayName: qf2-src_cr
+    templates:
+    -   name: qf2-src_cr
+        tenantId: 66cc80d680d7581e7080220a
+-   displayName: qf3-tools
+    templates:
+    -   name: qf3-tools
+        tenantId: 66cc81cc80d7581e7080225a
+-   displayName: qf1-routing
+    templates:
+    -   name: qf1-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   name: qf1-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf1-policy-eepg
+    templates:
+    -   name: qf1-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf3-techfound_vpn
+    templates:
+    -   name: qf3-techfound_vpn
+        tenantId: 66cc821210f009661af1b6d9
+-   displayName: qpa-infrastructure
+    templates:
+    -   name: Infra-qpa
+        tenantId: 6661b1e680d7581e707ff0cd
+    -   name: Middleware-qpa
+        tenantId: 6661b1f610f009661af18a67
+    -   name: SharedServices-qpa
+        tenantId: 6661b1da80d7581e707ff0cc
+-   displayName: qf1-trading_ops
+    templates:
+    -   name: qf1-trading_ops
+        tenantId: 66cc806110f009661af1b681
+-   displayName: qf1-storage
+    templates:
+    -   name: qf1-storage
+        tenantId: 66cc808610f009661af1b683
+-   displayName: qf2-techfound_citrix
+    templates:
+    -   name: qf2-techfound_citrix
+        tenantId: 66cc816280d7581e70802250
+-   displayName: qf0-invest
+    templates:
+    -   name: qf0-invest
+        tenantId: 66cc7f9480d7581e708021ef
+-   displayName: qf1-src_other
+    templates:
+    -   name: qf1-src_other
+        tenantId: 66cc803610f009661af1b67d
+-   displayName: qf2-invest
+    templates:
+    -   name: qf2-invest
+        tenantId: 66cc80ed10f009661af1b689
+-   displayName: qf1-ad
+    templates:
+    -   name: qf1-ad
+        tenantId: 66d70ee680d7581e708030e0
+-   displayName: qf2-routing
+    templates:
+    -   name: qf2-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   name: qf2-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf0-infosec_mon
+    templates:
+    -   name: qf0-infosec_mon
+        tenantId: 66cc800580d7581e708021f7
+-   displayName: qf1-alm
+    templates:
+    -   name: qf1-alm
+        tenantId: 66cc803c10f009661af1b67e
+-   displayName: qf1-mw_filetrans
+    templates:
+    -   name: qf1-mw_filetrans
+        tenantId: 66cc808c10f009661af1b684
+-   displayName: qf2-lsg
+    templates:
+    -   name: qf2-lsg
+        tenantId: 66cc810c80d7581e70802246
+-   displayName: qf0-policy-eepg
+    templates:
+    -   name: qf0-policy-eepg
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf1-shared
+    templates:
+    -   name: qf1-shared
+        tenantId: 66cc807980d7581e70802202
+-   displayName: qf2-av
+    templates:
+    -   name: qf2-av
+        tenantId: 66cc811810f009661af1b68d
+-   displayName: qf3-storage
+    templates:
+    -   name: qf3-storage
+        tenantId: 66cc81d280d7581e7080225b
+-   displayName: qf3-infosec_mon
+    templates:
+    -   name: qf3-infosec_mon
+        tenantId: 66cc81f880d7581e7080225d
+-   displayName: leg-np-qa-netcentric
+    templates:
+    -   name: leg-np-qa-netcentric
+        tenantId: 680fc1b980d7581e708050ac
+-   displayName: qf1-infosec_mgt
+    templates:
+    -   name: qf1-infosec_mgt
+        tenantId: 66cc809f80d7581e70802205
+-   displayName: qf2-mw_filetrans
+    templates:
+    -   name: qf2-mw_filetrans
+        tenantId: 66cc813180d7581e70802249
+-   displayName: qpa-tech-foundational
+    templates:
+    -   name: qpa-tech-foundational
+        tenantId: 66709e8a80d7581e707ff97b
+-   displayName: qpa-corp
+    templates:
+    -   name: qpa-corp
+        tenantId: 66c8c53010f009661af1b1e6
+-   displayName: qf0-mw_mgt
+    templates:
+    -   name: qf0-mw_mgt
+        tenantId: 66cc7fe980d7581e708021f5
+-   displayName: qf0-infosec_mgt
+    templates:
+    -   name: qf0-infosec_mgt
+        tenantId: 66cc7ff710f009661af1b678
+-   displayName: qf1-practice
+    templates:
+    -   name: qf1-practice
+        tenantId: 66cc805b80d7581e708021fe
+-   displayName: qf1-av
+    templates:
+    -   name: qf1-av
+        tenantId: 66cc807380d7581e70802201
+-   displayName: qf2-mw_mgt
+    templates:
+    -   name: qf2-mw_mgt
+        tenantId: 66cc813780d7581e7080224a
+-   displayName: qf3-corp
+    templates:
+    -   name: qf3-corp
+        tenantId: 66cc81a180d7581e70802256
+-   displayName: qf3-mw_filetrans
+    templates:
+    -   name: qf3-mw_filetrans
+        tenantId: 66cc81d910f009661af1b6d3
+-   displayName: qf0-ad
+    templates:
+    -   name: qf0-ad
+        tenantId: 66d70ed710f009661af1c589
+-   displayName: qf2-ad
+    templates:
+    -   name: qf2-ad
+        tenantId: 66d70ef580d7581e708030e1
+-   displayName: qf0-src_other
+    templates:
+    -   name: qf0-src_other
+        tenantId: 66cc7f8280d7581e708021ed
+-   displayName: qf1-data
+    templates:
+    -   name: qf1-data
+        tenantId: 66cc804210f009661af1b67f
+-   displayName: qf1-cw
+    templates:
+    -   name: qf1-cw
+        tenantId: 66cc806d80d7581e70802200
+-   displayName: qf2-cw
+    templates:
+    -   name: qf2-cw
+        tenantId: 66cc811280d7581e70802247
+-   displayName: qf3-alm
+    templates:
+    -   name: qf3-alm
+        tenantId: 66cc818780d7581e70802253
+-   displayName: qf3-mw_msg
+    templates:
+    -   name: qf3-mw_msg
+        tenantId: 66cc81e510f009661af1b6d5
+-   displayName: qpa-policy
+    templates:
+    -   name: qpa-common-policy
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-alm
+    templates:
+    -   name: qpa-alm
+        tenantId: 66c8c51c10f009661af1b1e3
+-   displayName: qpa-infosec_scan
+    templates:
+    -   name: qpa-infosec_scan
+        tenantId: 66c8c57980d7581e70801d30
+-   displayName: qf1-ccs_bank
+    templates:
+    -   name: qf1-ccs_bank
+        tenantId: 66cc804f10f009661af1b680
+-   displayName: qf1-techfound_exch
+    templates:
+    -   name: qf1-techfound_exch
+        tenantId: 66cc80b810f009661af1b686
+-   displayName: qf2-src_other
+    templates:
+    -   name: qf2-src_other
+        tenantId: 66cc80db80d7581e70802242
+-   displayName: qpa-data
+    templates:
+    -   name: qpa-data
+        tenantId: 66c8c52180d7581e70801d2a
+-   displayName: qpa-mw_mgt
+    templates:
+    -   name: qpa-mw_mgt
+        tenantId: 66c8c56910f009661af1b1eb
+-   displayName: qf1-techfound_citrix
+    templates:
+    -   name: qf1-techfound_citrix
+        tenantId: 66cc80be80d7581e70802208
+-   displayName: qf2-ccs_bank
+    templates:
+    -   name: qf2-ccs_bank
+        tenantId: 66cc80f410f009661af1b68a
+-   displayName: qf2-trading_ops
+    templates:
+    -   name: qf2-trading_ops
+        tenantId: 66cc810510f009661af1b68c
+-   displayName: qf2-techfound_exch
+    templates:
+    -   name: qf2-techfound_exch
+        tenantId: 66cc815c80d7581e7080224f
+-   displayName: qf0-policy
+    templates:
+    -   name: qf0-common-policy
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf1-redhatsat
+    templates:
+    -   name: qf1-redhatsat
+        tenantId: 66d70eeb10f009661af1c58b
+-   displayName: qf3-routing
+    templates:
+    -   name: qf3-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   name: qf3-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qf0-ccs_bank
+    templates:
+    -   name: qf0-ccs_bank
+        tenantId: 66cc7f9a80d7581e708021f0
+-   displayName: qf0-av
+    templates:
+    -   name: qf0-av
+        tenantId: 66cc7fc210f009661af1b674
+-   displayName: qf0-infosec_scan
+    templates:
+    -   name: qf0-infosec_scan
+        tenantId: 66cc7ffe10f009661af1b679
+-   displayName: qf3-src_other
+    templates:
+    -   name: qf3-src_other
+        tenantId: 66cc818180d7581e70802252
+-   displayName: qf3-lsg
+    templates:
+    -   name: qf3-lsg
+        tenantId: 66cc81b310f009661af1b6d1
+-   displayName: qf2-redhatsat
+    templates:
+    -   name: qf2-redhatsat
+        tenantId: 66d70efa10f009661af1c58d
+-   displayName: qf0-trading_ops
+    templates:
+    -   name: qf0-trading_ops
+        tenantId: 66cc7fac80d7581e708021f3
+-   displayName: qf2-tools
+    templates:
+    -   name: qf2-tools
+        tenantId: 66cc812580d7581e70802248
+-   displayName: qf3-mw_mgt
+    templates:
+    -   name: qf3-mw_mgt
+        tenantId: 66cc81df10f009661af1b6d4
+-   displayName: qf3-infosec_mgt
+    templates:
+    -   name: qf3-infosec_mgt
+        tenantId: 66cc81ec80d7581e7080225c
+-   displayName: qpa-ad
+    templates:
+    -   name: qpa-ad
+        tenantId: 66d7092580d7581e708030a2
+-   displayName: qf0-redhatsat
+    templates:
+    -   name: qf0-redhatsat
+        tenantId: 66d70edc80d7581e708030df
+-   displayName: qa-internet
+    templates:
+    -   name: qa-internet-policy
+        tenantId: 6660d00710f009661af18a49
+    -   name: qa-internet-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-techfound_vpn
+    templates:
+    -   name: qpa-techfound_vpn
+        tenantId: 66c8c59310f009661af1b1f1
+-   displayName: qf1-techfound_infra
+    templates:
+    -   name: qf1-techfound_infra
+        tenantId: 66cc80ca80d7581e70802209
+-   displayName: qf3-shared
+    templates:
+    -   name: qf3-shared
+        tenantId: 66cc81c680d7581e70802259
+-   displayName: qpa-techfound_exch
+    templates:
+    -   name: qpa-techfound_exch
+        tenantId: 66c8c58980d7581e70801d31
+-   displayName: qf1-servsupp
+    templates:
+    -   name: qf1-servsupp
+        tenantId: 66cc802980d7581e708021fa
+-   displayName: qf2-mw_msg
+    templates:
+    -   name: qf2-mw_msg
+        tenantId: 66cc813d80d7581e7080224b
+-   displayName: qf3-techfound_citrix
+    templates:
+    -   name: qf3-techfound_citrix
+        tenantId: 66cc820c10f009661af1b6d8
+-   displayName: qf1-sccm
+    templates:
+    -   name: qf1-sccm
+        tenantId: 66d70ef010f009661af1c58c
+-   displayName: qf0-routing
+    templates:
+    -   name: qf0-common-int-routing
+        tenantId: 0000ffff0000000000000010
+    -   name: qf0-common-dmz-routing
+        tenantId: 0000ffff0000000000000010
+-   displayName: qpa-tools
+    templates:
+    -   name: qpa-tools
+        tenantId: 66c8c55780d7581e70801d2d
+-   displayName: qpa-techfound_citrix
+    templates:
+    -   name: qpa-techfound_citrix
+        tenantId: 66c8c58e10f009661af1b1f0
+-   displayName: qf0-techfound_exch
+    templates:
+    -   name: qf0-techfound_exch
+        tenantId: 66cc801210f009661af1b67b
+-   displayName: qf2-techfound_netw
+    templates:
+    -   name: qf2-techfound_netw
+        tenantId: 66cc815680d7581e7080224e
+-   displayName: leg-np-qa-routing
+    templates:
+    -   name: leg-np-qa-routing
+        tenantId: 0000ffff0000000000000010

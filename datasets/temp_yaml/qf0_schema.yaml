@@ -1,0 +1,1064 @@
+_updateVersion: 32
+description: ''
+displayName: qf0-routing
+id: 66884a4f10f009661af1a077
+sites:
+- anps: []
+  bds:
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-infra-mgmt-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: ''
+      ip: 10.148.2.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-ocp-mgmt
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets: []
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-storage-rep-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.148.14.1/24
+      ip: 10.148.14.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: private
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-compute-mgmt-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.148.6.1/23
+      ip: 10.148.6.1/23
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    - description: ''
+      ip: 10.148.8.1/23
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    - description: ''
+      ip: 10.148.10.1/23
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    - description: ''
+      ip: 10.148.12.1/23
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-f5-ha-internal-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets: []
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-common-internal-servers-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.148.24.1/22
+      ip: 10.148.24.1/22
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: private
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-infosec-mgmt-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.148.4.1/24
+      ip: 10.148.4.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: private
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-ocp-vm-mgmt
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets: []
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-netsec-mgmt-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.148.3.1/24
+      ip: 10.148.3.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  contracts:
+  - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/contracts/qf0-int-vzany
+  externalEpgs:
+  - externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/externalEpgs/qf0-common-to-qacore-routing-eepg
+    l3outDn: ''
+    routeReachabilityInternetType: internet
+    subnets: []
+  - externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/externalEpgs/qf0-common-to-palo-internal-routing-eepg
+    l3outDn: ''
+    routeReachabilityInternetType: internet
+    subnets: []
+  - externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/externalEpgs/qf0-common-int-f5-routing-eepg
+    l3outDn: ''
+    routeReachabilityInternetType: internet
+    subnets: []
+  intersiteL3outs:
+  - l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-qacore
+    srLocationProfiles: []
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-palo-internal-l3out
+    srLocationProfiles: []
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-internal-f5s-l3out
+    srLocationProfiles: []
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  networks: []
+  serviceGraphs: []
+  siteId: 6675dc0d185dc2d6edabc9f3
+  templateID: 66884a4f10f009661af1a078
+  templateName: qf0-common-int-routing
+  vrfs:
+  - dcnmStaticLeafs: []
+    isRPExternal: false
+    regions: []
+    routeLeak: []
+    routeTargetAddresses: []
+    routeTargetExportMvpn: []
+    routeTargetImportMvpn: []
+    trmEnabled: false
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+- anps: []
+  bds:
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-common-dmz-servers-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.148.88.1/22
+      ip: 10.148.88.1/22
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-f5-ha-dmz-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets: []
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-dmz-infosec-mgmt-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: 10.145.68.1/24
+      ip: 10.145.68.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-infra-mgmt-dmz-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: ''
+      ip: 10.148.66.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-netsec-mgmt-dmz-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets:
+    - description: ''
+      ip: 10.148.67.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+  - bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-compute-mgmt-dmz-bd
+    hostBasedRouting: false
+    l3OutRefs: []
+    l3Outs: []
+    mac: 00:22:BD:F8:19:FF
+    subnets: []
+  contracts:
+  - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/contracts/qf0-dmz-vzany
+  externalEpgs:
+  - externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/externalEpgs/qf0-common-to-palo-dmz-routing-eepg
+    l3outDn: ''
+    routeReachabilityInternetType: internet
+    subnets: []
+  - externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/externalEpgs/qf0-common-dmz-f5-routing-eepg
+    l3outDn: ''
+    routeReachabilityInternetType: internet
+    subnets: []
+  intersiteL3outs:
+  - l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/l3outs/qf0-common-to-palo-dmz-l3out
+    srLocationProfiles: []
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/l3outs/qf0-common-to-dmz-f5s-l3out
+    srLocationProfiles: []
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  networks: []
+  serviceGraphs: []
+  siteId: 6675dc0d185dc2d6edabc9f3
+  templateID: 66885ba910f009661af1a0a2
+  templateName: qf0-common-dmz-routing
+  vrfs:
+  - dcnmStaticLeafs: []
+    isRPExternal: false
+    regions: []
+    routeLeak: []
+    routeTargetAddresses: []
+    routeTargetExportMvpn: []
+    routeTargetImportMvpn: []
+    trmEnabled: false
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+templates:
+- anps: []
+  bds:
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-common-internal-servers-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-common-internal-servers-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-common-internal-servers-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 2b326a30-3f48-469a-8012-7fb89d60f482
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-compute-mgmt-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-compute-mgmt-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-compute-mgmt-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 27e85b3c-24f2-484e-823f-2acb0dbfda58
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-f5-ha-internal-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-f5-ha-internal-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-f5-ha-internal-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 94b94a45-7f64-4b94-a92a-78e12951d7fb
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-infosec-mgmt-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-infosec-mgmt-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-infosec-mgmt-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 32f4a017-bc3b-458f-85b7-1da26f38c8f7
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-infra-mgmt-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-infra-mgmt-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-infra-mgmt-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 8d0703c8-94bd-40af-9951-9e1f5bb58865
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-storage-rep-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-storage-rep-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-storage-rep-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 9cf34429-f6fa-4dee-880b-b5e60791bf39
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-netsec-mgmt-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-netsec-mgmt-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-netsec-mgmt-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 2e879831-a9fd-4191-857e-16cdd10ab9c2
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-ocp-vm-mgmt
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-ocp-vm-mgmt
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: true
+    l2Stretch: true
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-ocp-vm-mgmt
+    optimizeWanBandwidth: true
+    subnets:
+    - description: ''
+      ip: 10.148.18.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 80f67cc2-c7f0-4fc7-b009-59397f1f3653
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/bds/qf0-ocp-mgmt
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-ocp-mgmt
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: true
+    l2Stretch: true
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-ocp-mgmt
+    optimizeWanBandwidth: true
+    subnets:
+    - description: ''
+      ip: 10.148.19.1/24
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 26c4578c-1e3b-40a7-a227-b7aa41b6e73f
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  contracts:
+  - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/contracts/qf0-int-vzany
+    description: ''
+    displayName: qf0-int-vzany
+    filterRelationships:
+    - action: permit
+      directives: []
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-icmp
+      priorityOverride: default
+    - action: permit
+      directives: []
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-tcp-est
+      priorityOverride: default
+    filterRelationshipsConsumerToProvider:
+    - action: permit
+      directives: []
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-icmp
+      priorityOverride: default
+    - action: permit
+      directives: []
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-tcp-est
+      priorityOverride: default
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-any
+      priorityOverride: default
+    filterRelationshipsProviderToConsumer:
+    - action: permit
+      directives: []
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-icmp
+      priorityOverride: default
+    - action: permit
+      directives: []
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-tcp-est
+      priorityOverride: default
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-any
+      priorityOverride: default
+    filterType: oneWay
+    name: qf0-int-vzany
+    prio: unspecified
+    scope: context
+    subjectName: msc-subject
+    tagAnnotations: []
+    targetDscp: unspecified
+    uuid: 27db6eb5-a7bb-427e-af53-8bd5f5772464
+  description: ''
+  displayName: qf0-common-int-routing
+  externalEpgs:
+  - contractRelationships: []
+    description: ''
+    displayName: qf0-common-to-qacore-routing-eepg
+    extEpgType: on-premise
+    externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/externalEpgs/qf0-common-to-qacore-routing-eepg
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-qacore
+    name: qf0-common-to-qacore-routing-eepg
+    preferredGroup: false
+    qosPriority: unspecified
+    selectors: []
+    subnets:
+    - aggregate: []
+      ip: 10.148.0.0/17
+      scope:
+      - export-rtctrl
+    tagAnnotations: []
+    uuid: 0e0ecf53-5f57-4527-9ae1-94f85649f84f
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - contractRelationships: []
+    description: ''
+    displayName: qf0-common-to-palo-internal-routing-eepg
+    extEpgType: on-premise
+    externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/externalEpgs/qf0-common-to-palo-internal-routing-eepg
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-palo-internal-l3out
+    name: qf0-common-to-palo-internal-routing-eepg
+    preferredGroup: false
+    qosPriority: unspecified
+    selectors: []
+    subnets:
+    - aggregate: []
+      ip: 10.148.0.0/19
+      scope:
+      - export-rtctrl
+    tagAnnotations: []
+    uuid: 8b719b98-88ad-432e-bd8b-b65b549a8d5e
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - contractRelationships: []
+    description: ''
+    displayName: qf0-common-int-f5-routing-eepg
+    extEpgType: on-premise
+    externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/externalEpgs/qf0-common-int-f5-routing-eepg
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-internal-f5s-l3out
+    name: qf0-common-int-f5-routing-eepg
+    preferredGroup: false
+    qosPriority: unspecified
+    selectors: []
+    subnets: []
+    tagAnnotations: []
+    uuid: 20138387-ca19-4be6-b1d8-cfa4f98ebb7a
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  filters:
+  - description: ''
+    displayName: qf0-int-icmp
+    entries:
+    - arpFlag: unspecified
+      description: ''
+      destinationFrom: unspecified
+      destinationTo: unspecified
+      displayName: int-icmp
+      etherType: ip
+      ipProtocol: icmp
+      matchOnlyFragments: false
+      name: int-icmp
+      sourceFrom: unspecified
+      sourceTo: unspecified
+      stateful: false
+      tcpSessionRules:
+      - unspecified
+    filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-icmp
+    name: qf0-int-icmp
+    tagAnnotations: []
+    uuid: 8d3fbc0b-1f42-491f-9986-908ad08f36c3
+  - description: ''
+    displayName: qf0-int-tcp-est
+    entries:
+    - arpFlag: unspecified
+      description: ''
+      destinationFrom: unspecified
+      destinationTo: unspecified
+      displayName: tcp-est
+      etherType: ip
+      ipProtocol: tcp
+      matchOnlyFragments: false
+      name: tcp-est
+      sourceFrom: unspecified
+      sourceTo: unspecified
+      stateful: false
+      tcpSessionRules:
+      - established
+    filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-tcp-est
+    name: qf0-int-tcp-est
+    tagAnnotations: []
+    uuid: d2adc277-5341-4567-b20a-739f80a4a27f
+  - description: ''
+    displayName: qf0-any
+    entries:
+    - arpFlag: unspecified
+      description: ''
+      destinationFrom: unspecified
+      destinationTo: unspecified
+      displayName: qf0-any
+      etherType: ip
+      ipProtocol: unspecified
+      matchOnlyFragments: false
+      name: qf0-any
+      sourceFrom: unspecified
+      sourceTo: unspecified
+      stateful: false
+      tcpSessionRules:
+      - unspecified
+    filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-any
+    name: qf0-any
+    tagAnnotations: []
+    uuid: 8bd2f8a3-8ef6-44fd-96e9-df00905fb9be
+  intersiteL3outs:
+  - description: ''
+    displayName: qf0-common-to-qacore
+    externalEpgs: []
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-qacore
+    name: qf0-common-to-qacore
+    uuid: 38ac008f-73ba-4902-9bba-aef11595887c
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - description: ''
+    displayName: qf0-common-to-palo-internal-l3out
+    externalEpgs: []
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-palo-internal-l3out
+    name: qf0-common-to-palo-internal-l3out
+    uuid: f0a86ab9-70db-47d4-bfaf-4dbc4db9b02a
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - description: ''
+    displayName: qf0-common-to-internal-f5s-l3out
+    externalEpgs: []
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/l3outs/qf0-common-to-internal-f5s-l3out
+    name: qf0-common-to-internal-f5s-l3out
+    uuid: cef8d8a7-3868-41e2-8213-1b0472b9987f
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  name: qf0-common-int-routing
+  networks: []
+  serviceGraphs: []
+  templateID: 66884a4f10f009661af1a078
+  templateType: stretched-template
+  tenantId: 0000ffff0000000000000010
+  version: 45
+  vrfs:
+  - autoRouteTargetExport:
+    - aci: route-target:as4-nn2:16777224:24203
+    autoRouteTargetImport:
+    - aci: route-target:as4-nn2:16777225:24203
+    bdEnfStatus: false
+    description: ''
+    displayName: qf0-int
+    externalPrefixes: []
+    ipDataPlaneLearning: enabled
+    l3MCast: true
+    name: qf0-int
+    pcEnfPref: enforced
+    preferredGroup: false
+    routeLeak: []
+    routeTargetExport: []
+    routeTargetExportEvpn: []
+    routeTargetImport: []
+    routeTargetImportEvpn: []
+    rpConfigs: []
+    rtAutoDisabled: false
+    siteAwarePolicyEnforcementMode: false
+    tagAnnotations: []
+    uuid: f28d11c9-f90d-4c7e-a6b7-3ab9df6f2a23
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+    vzAnyConsumerContracts:
+    - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/contracts/qf0-int-vzany
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-common-to-palo-internal-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-common-to-qacore-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-n-infosec_scan-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-n-ad-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-n-redhatsat-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-n-sccm-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-c-f5-int-self-policy-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-c-f5-int-vips-p-ctr
+    vzAnyEnabled: true
+    vzAnyProviderContracts:
+    - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/contracts/qf0-int-vzany
+- anps: []
+  bds:
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-common-dmz-servers-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-common-dmz-servers-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-common-dmz-servers-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 5f4aaa83-6b11-4615-bc66-bd238c909495
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-dmz-infosec-mgmt-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-dmz-infosec-mgmt-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-dmz-infosec-mgmt-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 104c50c8-17ed-4ca3-b035-f77cc4e79f5b
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-f5-ha-dmz-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-f5-ha-dmz-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-f5-ha-dmz-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 0c31a3cf-e841-4c6a-971f-2a509fabe0f1
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/vrfs/qf0-int
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-infra-mgmt-dmz-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-infra-mgmt-dmz-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-infra-mgmt-dmz-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: de0414d0-5f57-4e1c-be91-2bcf2aab427a
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-netsec-mgmt-dmz-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-netsec-mgmt-dmz-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: false
+    l2Stretch: false
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-netsec-mgmt-dmz-bd
+    optimizeWanBandwidth: false
+    subnets: []
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: 64478494-53b8-453d-b7f2-395a4a412820
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - arpFlood: true
+    bdRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/bds/qf0-compute-mgmt-dmz-bd
+    description: ''
+    dhcpLabels: []
+    displayName: qf0-compute-mgmt-dmz-bd
+    epMoveDetectMode: none
+    intersiteBumTrafficAllow: true
+    l2Stretch: true
+    l2UnknownUnicast: proxy
+    l3MCast: false
+    multiDstPktAct: bd-flood
+    name: qf0-compute-mgmt-dmz-bd
+    optimizeWanBandwidth: true
+    subnets:
+    - description: ''
+      ip: 10.148.70.1/23
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    - description: ''
+      ip: 10.148.72.1/23
+      ipDPLearning: enabled
+      noDefaultGateway: false
+      primary: false
+      querier: false
+      scope: public
+      shared: false
+      virtual: false
+    tagAnnotations: []
+    unicastRouting: true
+    unkMcastAct: flood
+    uuid: d899ba22-a22b-4259-b1ed-f5fa9b40414f
+    v6unkMcastAct: flood
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  contracts:
+  - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/contracts/qf0-dmz-vzany
+    description: ''
+    displayName: qf0-dmz-vzany
+    filterRelationships: []
+    filterRelationshipsConsumerToProvider:
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-icmp
+      priorityOverride: default
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-tcp-est
+      priorityOverride: default
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-any
+      priorityOverride: default
+    filterRelationshipsProviderToConsumer:
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-icmp
+      priorityOverride: default
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-int-routing/filters/qf0-int-tcp-est
+      priorityOverride: default
+    - action: permit
+      directives:
+      - no_stats
+      filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-any
+      priorityOverride: default
+    filterType: oneWay
+    name: qf0-dmz-vzany
+    prio: unspecified
+    scope: context
+    subjectName: msc-subject
+    tagAnnotations: []
+    targetDscp: unspecified
+    uuid: 5d03b8b4-a488-4c9e-9643-7237dc313bef
+  description: ''
+  displayName: qf0-common-dmz-routing
+  externalEpgs:
+  - contractRelationships: []
+    description: ''
+    displayName: qf0-common-to-palo-dmz-routing-eepg
+    extEpgType: on-premise
+    externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/externalEpgs/qf0-common-to-palo-dmz-routing-eepg
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/l3outs/qf0-common-to-palo-dmz-l3out
+    name: qf0-common-to-palo-dmz-routing-eepg
+    preferredGroup: false
+    qosPriority: unspecified
+    selectors: []
+    subnets:
+    - aggregate: []
+      ip: 10.148.64.0/19
+      scope:
+      - export-rtctrl
+    tagAnnotations: []
+    uuid: b4efdefa-fca8-407a-9d54-c1971defa0cd
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - contractRelationships: []
+    description: ''
+    displayName: qf0-common-dmz-f5-routing-eepg
+    extEpgType: on-premise
+    externalEpgRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/externalEpgs/qf0-common-dmz-f5-routing-eepg
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/l3outs/qf0-common-to-dmz-f5s-l3out
+    name: qf0-common-dmz-f5-routing-eepg
+    preferredGroup: false
+    qosPriority: unspecified
+    selectors: []
+    subnets: []
+    tagAnnotations: []
+    uuid: 4cb3c635-cf94-479f-890c-032387873697
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  filters:
+  - description: ''
+    displayName: qf0-dmz-icmp
+    entries:
+    - arpFlag: unspecified
+      description: ''
+      destinationFrom: unspecified
+      destinationTo: unspecified
+      displayName: int-icmp
+      etherType: ip
+      ipProtocol: icmp
+      matchOnlyFragments: false
+      name: int-icmp
+      sourceFrom: unspecified
+      sourceTo: unspecified
+      stateful: false
+      tcpSessionRules:
+      - unspecified
+    filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-icmp
+    name: qf0-dmz-icmp
+    tagAnnotations: []
+    uuid: 55b966d0-1cd1-4634-b5f9-c0c820bda1ac
+  - description: ''
+    displayName: qf0-dmz-tcp-est
+    entries:
+    - arpFlag: unspecified
+      description: ''
+      destinationFrom: unspecified
+      destinationTo: unspecified
+      displayName: tcp-est
+      etherType: ip
+      ipProtocol: tcp
+      matchOnlyFragments: false
+      name: tcp-est
+      sourceFrom: unspecified
+      sourceTo: unspecified
+      stateful: false
+      tcpSessionRules:
+      - established
+    filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-tcp-est
+    name: qf0-dmz-tcp-est
+    tagAnnotations: []
+    uuid: 9959c973-fd33-450b-8d7d-098678969f7b
+  - description: ''
+    displayName: qf0-dmz-any
+    entries:
+    - arpFlag: unspecified
+      description: ''
+      destinationFrom: unspecified
+      destinationTo: unspecified
+      displayName: qf0-dmz-any
+      etherType: ip
+      ipProtocol: unspecified
+      matchOnlyFragments: false
+      name: qf0-dmz-any
+      sourceFrom: unspecified
+      sourceTo: unspecified
+      stateful: false
+      tcpSessionRules:
+      - unspecified
+    filterRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/filters/qf0-dmz-any
+    name: qf0-dmz-any
+    tagAnnotations: []
+    uuid: e48def0c-187e-4515-b9b7-b2f175746660
+  intersiteL3outs:
+  - description: ''
+    displayName: qf0-common-to-palo-dmz-l3out
+    externalEpgs: []
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/l3outs/qf0-common-to-palo-dmz-l3out
+    name: qf0-common-to-palo-dmz-l3out
+    uuid: e691b6c7-1370-4127-8ad7-d985a40defb1
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  - description: ''
+    displayName: qf0-common-to-dmz-f5s-l3out
+    externalEpgs: []
+    l3outRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/l3outs/qf0-common-to-dmz-f5s-l3out
+    name: qf0-common-to-dmz-f5s-l3out
+    uuid: fbc34d91-9a4e-4b3b-b5fc-8408a77abe57
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+  name: qf0-common-dmz-routing
+  networks: []
+  serviceGraphs: []
+  templateID: 66885ba910f009661af1a0a2
+  templateType: stretched-template
+  tenantId: 0000ffff0000000000000010
+  version: 25
+  vrfs:
+  - autoRouteTargetExport:
+    - aci: route-target:as4-nn2:16777226:24236
+    autoRouteTargetImport:
+    - aci: route-target:as4-nn2:16777225:24236
+    bdEnfStatus: false
+    description: ''
+    displayName: qf0-dmz
+    externalPrefixes: []
+    ipDataPlaneLearning: enabled
+    l3MCast: false
+    name: qf0-dmz
+    pcEnfPref: enforced
+    preferredGroup: false
+    routeLeak: []
+    routeTargetExport: []
+    routeTargetExportEvpn: []
+    routeTargetImport: []
+    routeTargetImportEvpn: []
+    rpConfigs: []
+    rtAutoDisabled: false
+    siteAwarePolicyEnforcementMode: false
+    tagAnnotations: []
+    uuid: a4fb3647-0ef7-4fc5-b4fb-69f8de2b6483
+    vrfRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/vrfs/qf0-dmz
+    vzAnyConsumerContracts:
+    - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/contracts/qf0-dmz-vzany
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-common-to-palo-dmz-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-dmz-infosec_scan-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-dmz-ad-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-c-f5-dmz-self-policy-p-ctr
+    - contractRef: /schemas/669191c080d7581e70800ff5/templates/qf0-common-policy/contracts/qf0-c-f5-dmz-vips-p-ctr
+    vzAnyEnabled: true
+    vzAnyProviderContracts:
+    - contractRef: /schemas/66884a4f10f009661af1a077/templates/qf0-common-dmz-routing/contracts/qf0-dmz-vzany

@@ -1,0 +1,62 @@
+---
+
+- name: add L3out Build 
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_l3out_vars.yaml
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+  
+  tasks:
+    - name: Add a new L3out
+      cisco.mso.mso_schema_template_l3out: 
+        <<: *connection_details
+        schema: "{{ item.l3out_schema_name }}"
+        template: "{{ item.l3out_template_name }}"  # this is the template where the L3Out will be defined
+        vrf: 
+         name: "{{ item.vrf_name }}"
+         schema: "{{ item.vrf_schema }}"
+         template: "{{ item.vrf_template }}" # this is the template where the vrf is        
+        l3out: "{{ item.l3out_name }}"
+        state: present
+      delegate_to: localhost
+      loop: "{{ l3outs }}"
+      when: l3outs | length > 0
+      tags:
+        - "build L3outs" 
+    
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 
+
+
+            
+     
+
+
+
+
+# usage: ansible-playbook --ask-vault-pass 1h.AddL3OutSite1Only.yaml -i hosts -vvv
+# usage: ansible-playbook --vault-id vaultPass 1h.AddL3OutSite1Only.yaml -i hosts -vvv
+# mso_schema – Manage schemas:  https://docs.ansible.com/ansible/latest/modules/mso_schema_module.html#mso-schema-module
+# mso_schema_site – Manage sites in schemas: https://docs.ansible.com/ansible/latest/modules/mso_schema_site_module.html#mso-schema-site-module

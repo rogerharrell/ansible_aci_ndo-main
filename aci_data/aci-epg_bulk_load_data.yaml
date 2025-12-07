@@ -1,0 +1,48 @@
+epg_data:
+- ap: vmware-ap
+  epg: esx-mgmt-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 49
+    interface: pccnfis-fd05-a-vpc
+    interface_mode: trunk
+    interface_type: vpc
+    leafs: 259-260
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 49
+    interface: pccnfis-fd05-b-vpc
+    interface_mode: trunk
+    interface_type: vpc
+    leafs: 259-260
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 49
+    interface: pccnfis-fd06-a-vpc
+    interface_mode: trunk
+    interface_type: vpc
+    leafs: 261-262
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 49
+    interface: pccnfis-fd06-b-vpc
+    interface_mode: trunk
+    interface_type: vpc
+    leafs: 261-262
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 49
+    interface: pccnfis-fd07-a-vpc
+    interface_mode: trunk
+    interface_type: vpc
+    leafs: 265-266
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 49
+    interface: pccnfis-fd07-b-vpc
+    interface_mode: trunk
+    interface_type: vpc
+    leafs: 265-266
+    pod: 1
+  state: present
+  tenant: Infra-Prod

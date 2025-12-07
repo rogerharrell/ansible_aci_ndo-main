@@ -1,0 +1,61 @@
+---
+- name: add Schema/Template and sites
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_bd_epg_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+  tasks:
+
+
+
+
+    - name: Create schema 1 with Template 1
+      cisco.mso.mso_schema_template:
+        <<: *connection_details
+        tenant: "{{ item.tenant }}"
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      when: template_to_deploy | length > 0
+      tags:
+        - "build_templates" 
+
+    - name: Connect a site to a schema and its template from bd vars
+      cisco.mso.mso_schema_site:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        site: "{{ item.site_name }}"
+        template: "{{ item.template_name }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ templates }}"
+      when: templates | length > 0
+      tags:
+        - "connect_sites_templates" 
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 

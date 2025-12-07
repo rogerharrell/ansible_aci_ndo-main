@@ -1,0 +1,80 @@
+---
+
+- name: add L3out EEPG Subnet
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_l3out_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+  tasks:
+    # - name: Add a new external EPG
+    #   cisco.mso.mso_schema_template_external_epg_subnet:
+    #     <<: *connection_details
+    #     schema: "{{ item.l3out_eepg_schema }}"
+    #     template: "{{ item.l3out_eepg_template }}"  # this is the template where the L3Out will be defined       
+    #     external_epg: "{{ item.l3out_eepg_name }}"
+    #     subnet: 1.1.1.1/32
+    #     state: "{{ item.state }}"
+    #   delegate_to: localhost
+    #   loop: "{{ l3out_eepg }}"
+    #   loop: "{{ l3out_eepg.l3out_eegp_subnet}}"
+    #   loop_control:
+        
+    #   when: l3out_eepg | length > 0
+    #   tags:
+    #     - "build_eepgs"
+
+  - name: Add a new Policy EEPG Subnet
+    cisco.mso.mso_schema_template_external_epg_subnet:
+      <<: *connection_details
+      schema: "{{ item.0.l3out_eepg_policy_schema }}"
+      template: "{{ item.0.l3out_eepg_policy_template }}"
+      external_epg: "{{ item.0.l3out_eepg_policy_name }}"
+      subnet: "{{ item.1 }}"
+      state: "{{ item.0.state }}"
+      scope: "import-security"
+    delegate_to: localhost
+    loop: "{{ l3out_eepg_policy | subelements('eepg_subnets') }}"
+    when: item.1 is defined and item.1 != ''
+    tags:
+      - "build_eepgs"
+
+  - name: Add a new Routing EEPG Subnet
+    cisco.mso.mso_schema_template_external_epg_subnet:
+      <<: *connection_details
+      schema: "{{ item.0.l3out_eepg_routing_schema }}"
+      template: "{{ item.0.l3out_eepg_routing_template }}"
+      external_epg: "{{ item.0.l3out_eepg_routing_name }}"
+      subnet: "{{ item.1 }}"
+      state: "{{ item.0.state }}"
+      scope: "export-rtctrl"
+    delegate_to: localhost
+    loop: "{{ l3out_eepg_routing | subelements('eepg_subnets') }}"
+    when: item.1 is defined and item.1 != ''
+    tags:
+      - "build_eepgs"
+
+  - name: deploy new template or updates
+    cisco.mso.ndo_schema_template_deploy:
+      <<: *connection_details
+      schema: "{{ item.schema_name }}"
+      template: "{{ item.template_name }}"
+      state: deploy
+    delegate_to: localhost
+    loop: "{{ template_to_deploy }}"
+    tags:
+      - "deploy" 

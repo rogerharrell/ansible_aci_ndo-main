@@ -1,0 +1,50 @@
+- name: Add MGMT IPs
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - aci_data/aci_switch_vars.yaml
+    - uid_pwd.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: "{{ validate_certs }}"
+
+  tasks:
+  
+    
+    - name: Add ipv4 address to in band mgmt interface
+      cisco.aci.aci_static_node_mgmt_address:
+        <<: *connection_details
+        epg: inband-epg
+        pod_id: "{{ item.pod_id }}"
+        type: in_band
+        node_id: "{{ item.node_id }}"
+        ipv4_address: "{{ item.ipv4_address }}"
+        ipv4_gw: "{{ item.ipv4_gw }}"
+        state: "{{ item.state }}"
+      loop: "{{ inb_mgmt_ips }}"
+      when: inb_mgmt_ips | length > 0
+      tags:
+        - "inb_mgmt_ips"
+    - name: Add ipv4 address to out of band mgmt interface
+      cisco.aci.aci_static_node_mgmt_address:
+        <<: *connection_details
+        epg: default
+        pod_id: "{{ item.pod_id }}"
+        type: out_of_band
+        node_id: "{{ item.node_id }}"
+        ipv4_address: "{{ item.ipv4_address }}"
+        ipv4_gw: "{{ item.ipv4_gw }}"
+        state: "{{ item.state }}"
+      loop: "{{ oob_mgmt_ips }}"
+      when: oob_mgmt_ips | length > 0
+      tags:
+        - "oob_mgmt_ips"
+

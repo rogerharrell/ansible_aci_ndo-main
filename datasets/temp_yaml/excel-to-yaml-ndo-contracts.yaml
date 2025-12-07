@@ -1,0 +1,2184 @@
+- contract: qf0-n-servsupp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-servsupp
+  epg_tenant_template: qf0-servsupp
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-servsupp-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-src_cr-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-src_cr
+  epg_tenant_template: qf0-src_cr
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-src_cr-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-src_other-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-src_other
+  epg_tenant_template: qf0-src_other
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-src_other-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-alm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-alm
+  epg_tenant_template: qf0-alm
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-alm-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-data-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-data
+  epg_tenant_template: qf0-data
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-data-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-invest-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-invest
+  epg_tenant_template: qf0-invest
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-invest-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-ccs_bank-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-ccs_bank
+  epg_tenant_template: qf0-ccs_bank
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-ccs_bank-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-corp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-corp
+  epg_tenant_template: qf0-corp
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-corp-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-practice-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-practice
+  epg_tenant_template: qf0-practice
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-practice-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-trading_ops-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-trading_ops
+  epg_tenant_template: qf0-trading_ops
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-trading_ops-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-lsg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-lsg
+  epg_tenant_template: qf0-lsg
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-lsg-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-cw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-cw
+  epg_tenant_template: qf0-cw
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-cw-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-av-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-av
+  epg_tenant_template: qf0-av
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-av-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-shared
+  epg_tenant_template: qf0-shared
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-dmz-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-shared
+  epg_tenant_template: qf0-shared
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-tools
+  epg_tenant_template: qf0-tools
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-dmz-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-tools
+  epg_tenant_template: qf0-tools
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-storage-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-storage
+  epg_tenant_template: qf0-storage
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-storage-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-replicate-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-storage
+  epg_tenant_template: qf0-storage
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-replicate-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-mw_filetrans
+  epg_tenant_template: qf0-mw_filetrans
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-dmz-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-mw_filetrans
+  epg_tenant_template: qf0-mw_filetrans
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-mw_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-mw_mgt
+  epg_tenant_template: qf0-mw_mgt
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-mw_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-mw_msg
+  epg_tenant_template: qf0-mw_msg
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-dmz-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-mw_msg
+  epg_tenant_template: qf0-mw_msg
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-infosec_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-infosec_mgt
+  epg_tenant_template: qf0-infosec_mgt
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-infosec_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-infosec_scan
+  epg_tenant_template: qf0-infosec_scan
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf0-dmz-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-infosec_scan
+  epg_tenant_template: qf0-infosec_scan
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf0-n-infosec_mon-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-infosec_mon
+  epg_tenant_template: qf0-infosec_mon
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-infosec_mon-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-techfound_netw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-techfound_netw
+  epg_tenant_template: qf0-techfound_netw
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-techfound_netw
+  epg_tenant_template: qf0-techfound_netw
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-techfound_exch-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-techfound_exch
+  epg_tenant_template: qf0-techfound_exch
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-techfound_exch-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-techfound_citrix-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-techfound_citrix
+  epg_tenant_template: qf0-techfound_citrix
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-techfound_citrix-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-techfound_vpn-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-techfound_vpn
+  epg_tenant_template: qf0-techfound_vpn
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-techfound_vpn-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-techfound_infra
+  epg_tenant_template: qf0-techfound_infra
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-techfound_infra
+  epg_tenant_template: qf0-techfound_infra
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf0-n-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-ad
+  epg_tenant_template: qf0-ad
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf0-dmz-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf0-ad
+  epg_tenant_template: qf0-ad
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-dmz-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf0-n-redhatsat-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-redhatsat
+  epg_tenant_template: qf0-redhatsat
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-redhatsat-epg
+  state: present
+  vzany: 'yes'
+- contract: qf0-n-sccm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf0-policy
+  contract_template: qf0-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf0-sccm
+  epg_tenant_template: qf0-sccm
+  filter: qf0-ip-any
+  filter_schema: qf0-policy
+  filter_template: qf0-common-policy
+  src epg: qf0-n-sccm-epg
+  state: present
+  vzany: 'yes'
+- contract: qf1-n-servsupp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-servsupp
+  epg_tenant_template: qf1-servsupp
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-servsupp-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-src_cr-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-src_cr
+  epg_tenant_template: qf1-src_cr
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-src_cr-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-src_other-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-src_other
+  epg_tenant_template: qf1-src_other
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-src_other-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-alm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-alm
+  epg_tenant_template: qf1-alm
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-alm-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-data-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-data
+  epg_tenant_template: qf1-data
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-data-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-invest-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-invest
+  epg_tenant_template: qf1-invest
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-invest-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-ccs_bank-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-ccs_bank
+  epg_tenant_template: qf1-ccs_bank
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-ccs_bank-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-corp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-corp
+  epg_tenant_template: qf1-corp
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-corp-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-practice-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-practice
+  epg_tenant_template: qf1-practice
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-practice-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-trading_ops-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-trading_ops
+  epg_tenant_template: qf1-trading_ops
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-trading_ops-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-lsg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-lsg
+  epg_tenant_template: qf1-lsg
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-lsg-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-cw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-cw
+  epg_tenant_template: qf1-cw
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-cw-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-av-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-av
+  epg_tenant_template: qf1-av
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-av-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-shared
+  epg_tenant_template: qf1-shared
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-dmz-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-shared
+  epg_tenant_template: qf1-shared
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-tools
+  epg_tenant_template: qf1-tools
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-dmz-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-tools
+  epg_tenant_template: qf1-tools
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-storage-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-storage
+  epg_tenant_template: qf1-storage
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-storage-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-replicate-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-storage
+  epg_tenant_template: qf1-storage
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-replicate-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-mw_filetrans
+  epg_tenant_template: qf1-mw_filetrans
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-dmz-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-mw_filetrans
+  epg_tenant_template: qf1-mw_filetrans
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-mw_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-mw_mgt
+  epg_tenant_template: qf1-mw_mgt
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-mw_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-mw_msg
+  epg_tenant_template: qf1-mw_msg
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-dmz-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-mw_msg
+  epg_tenant_template: qf1-mw_msg
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-infosec_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-infosec_mgt
+  epg_tenant_template: qf1-infosec_mgt
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-infosec_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-infosec_scan
+  epg_tenant_template: qf1-infosec_scan
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf1-dmz-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-infosec_scan
+  epg_tenant_template: qf1-infosec_scan
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf1-n-infosec_mon-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-infosec_mon
+  epg_tenant_template: qf1-infosec_mon
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-infosec_mon-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-techfound_netw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-techfound_netw
+  epg_tenant_template: qf1-techfound_netw
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-techfound_netw
+  epg_tenant_template: qf1-techfound_netw
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-techfound_exch-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-techfound_exch
+  epg_tenant_template: qf1-techfound_exch
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-techfound_exch-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-techfound_citrix-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-techfound_citrix
+  epg_tenant_template: qf1-techfound_citrix
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-techfound_citrix-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-techfound_vpn-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-techfound_vpn
+  epg_tenant_template: qf1-techfound_vpn
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-techfound_vpn-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-techfound_infra
+  epg_tenant_template: qf1-techfound_infra
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-techfound_infra
+  epg_tenant_template: qf1-techfound_infra
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf1-n-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-ad
+  epg_tenant_template: qf1-ad
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf1-dmz-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf1-ad
+  epg_tenant_template: qf1-ad
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-dmz-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf1-n-redhatsat-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-redhatsat
+  epg_tenant_template: qf1-redhatsat
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-redhatsat-epg
+  state: present
+  vzany: 'yes'
+- contract: qf1-n-sccm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf1-policy
+  contract_template: qf1-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf1-sccm
+  epg_tenant_template: qf1-sccm
+  filter: qf1-ip-any
+  filter_schema: qf1-policy
+  filter_template: qf1-common-policy
+  src epg: qf1-n-sccm-epg
+  state: present
+  vzany: 'yes'
+- contract: qf2-n-servsupp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-servsupp
+  epg_tenant_template: qf2-servsupp
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-servsupp-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-src_cr-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-src_cr
+  epg_tenant_template: qf2-src_cr
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-src_cr-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-src_other-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-src_other
+  epg_tenant_template: qf2-src_other
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-src_other-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-alm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-alm
+  epg_tenant_template: qf2-alm
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-alm-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-data-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-data
+  epg_tenant_template: qf2-data
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-data-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-invest-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-invest
+  epg_tenant_template: qf2-invest
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-invest-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-ccs_bank-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-ccs_bank
+  epg_tenant_template: qf2-ccs_bank
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-ccs_bank-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-corp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-corp
+  epg_tenant_template: qf2-corp
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-corp-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-practice-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-practice
+  epg_tenant_template: qf2-practice
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-practice-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-trading_ops-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-trading_ops
+  epg_tenant_template: qf2-trading_ops
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-trading_ops-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-lsg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-lsg
+  epg_tenant_template: qf2-lsg
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-lsg-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-cw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-cw
+  epg_tenant_template: qf2-cw
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-cw-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-av-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-av
+  epg_tenant_template: qf2-av
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-av-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-shared
+  epg_tenant_template: qf2-shared
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-dmz-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-shared
+  epg_tenant_template: qf2-shared
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-tools
+  epg_tenant_template: qf2-tools
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-dmz-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-tools
+  epg_tenant_template: qf2-tools
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-storage-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-storage
+  epg_tenant_template: qf2-storage
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-storage-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-replicate-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-storage
+  epg_tenant_template: qf2-storage
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-replicate-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-mw_filetrans
+  epg_tenant_template: qf2-mw_filetrans
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-dmz-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-mw_filetrans
+  epg_tenant_template: qf2-mw_filetrans
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-mw_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-mw_mgt
+  epg_tenant_template: qf2-mw_mgt
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-mw_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-mw_msg
+  epg_tenant_template: qf2-mw_msg
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-dmz-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-mw_msg
+  epg_tenant_template: qf2-mw_msg
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-infosec_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-infosec_mgt
+  epg_tenant_template: qf2-infosec_mgt
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-infosec_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-infosec_scan
+  epg_tenant_template: qf2-infosec_scan
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf2-dmz-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-infosec_scan
+  epg_tenant_template: qf2-infosec_scan
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf2-n-infosec_mon-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-infosec_mon
+  epg_tenant_template: qf2-infosec_mon
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-infosec_mon-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-techfound_netw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-techfound_netw
+  epg_tenant_template: qf2-techfound_netw
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-techfound_netw
+  epg_tenant_template: qf2-techfound_netw
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-techfound_exch-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-techfound_exch
+  epg_tenant_template: qf2-techfound_exch
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-techfound_exch-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-techfound_citrix-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-techfound_citrix
+  epg_tenant_template: qf2-techfound_citrix
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-techfound_citrix-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-techfound_vpn-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-techfound_vpn
+  epg_tenant_template: qf2-techfound_vpn
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-techfound_vpn-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-techfound_infra
+  epg_tenant_template: qf2-techfound_infra
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-techfound_infra
+  epg_tenant_template: qf2-techfound_infra
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf2-n-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-ad
+  epg_tenant_template: qf2-ad
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf2-dmz-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf2-ad
+  epg_tenant_template: qf2-ad
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-dmz-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf2-n-redhatsat-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-redhatsat
+  epg_tenant_template: qf2-redhatsat
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-redhatsat-epg
+  state: present
+  vzany: 'yes'
+- contract: qf2-n-sccm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf2-policy
+  contract_template: qf2-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf2-sccm
+  epg_tenant_template: qf2-sccm
+  filter: qf2-ip-any
+  filter_schema: qf2-policy
+  filter_template: qf2-common-policy
+  src epg: qf2-n-sccm-epg
+  state: present
+  vzany: 'yes'
+- contract: qf3-n-servsupp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-servsupp
+  epg_tenant_template: qf3-servsupp
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-servsupp-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-src_cr-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-src_cr
+  epg_tenant_template: qf3-src_cr
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-src_cr-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-src_other-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-src_other
+  epg_tenant_template: qf3-src_other
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-src_other-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-alm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-alm
+  epg_tenant_template: qf3-alm
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-alm-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-data-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-data
+  epg_tenant_template: qf3-data
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-data-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-invest-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-invest
+  epg_tenant_template: qf3-invest
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-invest-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-ccs_bank-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-ccs_bank
+  epg_tenant_template: qf3-ccs_bank
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-ccs_bank-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-corp-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-corp
+  epg_tenant_template: qf3-corp
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-corp-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-practice-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-practice
+  epg_tenant_template: qf3-practice
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-practice-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-trading_ops-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-trading_ops
+  epg_tenant_template: qf3-trading_ops
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-trading_ops-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-lsg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-lsg
+  epg_tenant_template: qf3-lsg
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-lsg-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-cw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-cw
+  epg_tenant_template: qf3-cw
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-cw-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-av-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-av
+  epg_tenant_template: qf3-av
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-av-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-shared
+  epg_tenant_template: qf3-shared
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-dmz-shared-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-shared
+  epg_tenant_template: qf3-shared
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-shared-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-tools
+  epg_tenant_template: qf3-tools
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-dmz-tools-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-tools
+  epg_tenant_template: qf3-tools
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-tools-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-storage-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-storage
+  epg_tenant_template: qf3-storage
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-storage-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-replicate-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-storage
+  epg_tenant_template: qf3-storage
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-replicate-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-mw_filetrans
+  epg_tenant_template: qf3-mw_filetrans
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-dmz-mw_filetrans-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-mw_filetrans
+  epg_tenant_template: qf3-mw_filetrans
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-mw_filetrans-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-mw_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-mw_mgt
+  epg_tenant_template: qf3-mw_mgt
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-mw_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-mw_msg
+  epg_tenant_template: qf3-mw_msg
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-dmz-mw_msg-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-mw_msg
+  epg_tenant_template: qf3-mw_msg
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-mw_msg-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-infosec_mgt-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-infosec_mgt
+  epg_tenant_template: qf3-infosec_mgt
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-infosec_mgt-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-infosec_scan
+  epg_tenant_template: qf3-infosec_scan
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf3-dmz-infosec_scan-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-infosec_scan
+  epg_tenant_template: qf3-infosec_scan
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-infosec_scan-epg
+  state: present
+  vzany: 'yes'
+- contract: qf3-n-infosec_mon-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-infosec_mon
+  epg_tenant_template: qf3-infosec_mon
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-infosec_mon-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-techfound_netw-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-techfound_netw
+  epg_tenant_template: qf3-techfound_netw
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-techfound_netw
+  epg_tenant_template: qf3-techfound_netw
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-techfound_netw-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-techfound_exch-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-techfound_exch
+  epg_tenant_template: qf3-techfound_exch
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-techfound_exch-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-techfound_citrix-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-techfound_citrix
+  epg_tenant_template: qf3-techfound_citrix
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-techfound_citrix-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-techfound_vpn-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-techfound_vpn
+  epg_tenant_template: qf3-techfound_vpn
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-techfound_vpn-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-techfound_infra
+  epg_tenant_template: qf3-techfound_infra
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-dmz-techfound_infra-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-techfound_infra
+  epg_tenant_template: qf3-techfound_infra
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-techfound_infra-epg
+  state: present
+  vzany: 'no'
+- contract: qf3-n-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-ad
+  epg_tenant_template: qf3-ad
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf3-dmz-ad-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: dmz-ap
+  epg_schema: qf3-ad
+  epg_tenant_template: qf3-ad
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-dmz-ad-epg
+  state: present
+  vzany: 'yes'
+- contract: qf3-n-redhatsat-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-redhatsat
+  epg_tenant_template: qf3-redhatsat
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-redhatsat-epg
+  state: present
+  vzany: 'yes'
+- contract: qf3-n-sccm-p-ctr
+  contract_description: null
+  contract_direction: provider
+  contract_schema: qf3-policy
+  contract_template: qf3-common-policy
+  epg_app profile: internal-ap
+  epg_schema: qf3-sccm
+  epg_tenant_template: qf3-sccm
+  filter: qf3-ip-any
+  filter_schema: qf3-policy
+  filter_template: qf3-common-policy
+  src epg: qf3-n-sccm-epg
+  state: present
+  vzany: 'yes'

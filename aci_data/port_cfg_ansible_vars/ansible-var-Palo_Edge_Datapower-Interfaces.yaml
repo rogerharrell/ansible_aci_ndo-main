@@ -1,0 +1,224 @@
+interface_policy_group:
+  leaf:
+    vpc_pc:
+    - aep: lpl-global
+      desc: lwrnfwp-fedge01-vpc
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: lwrnfwp-fedge01-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: lwrnfwp-fedge02-vpc
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: lwrnfwp-fedge02-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: lwrnapv-sdpin01-int-vpc
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: lwrnapv-sdpin01-int-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: lwrnapv-sdpex01-int-vpc
+      desired_state: present
+      lag_type: node
+      link_level: link-40G
+      lldp: lldp-on
+      name: lwrnapv-sdpex01-int-vpc
+      portchannel: lacp-active
+    - aep: lpl-global
+      desc: lwrnapv-sdpex01-ext-vpc
+      desired_state: present
+      lag_type: node
+      link_level: 10gb-auto
+      lldp: lldp-on
+      name: lwrnapv-sdpex01-ext-vpc
+      portchannel: lacp-active
+interface_selectors:
+- desc: lwrnapv-sdpin01 Mgmt/P0
+  desired_state: present
+  end: '1'
+  from: '1'
+  ifProf: lwrnswp-flef205
+  ifSel: eth1_1
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: lwrnapv-sdpex01 Mgmt/P0
+  desired_state: present
+  end: '1'
+  from: '1'
+  ifProf: lwrnswp-flef206
+  ifSel: eth1_1
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: lwrnapv-sdpin02 Mgmt/P0
+  desired_state: present
+  end: '2'
+  from: '2'
+  ifProf: lwrnswp-flef205
+  ifSel: eth1_2
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: lwrnapv-sdpex02 Mgmt/P0
+  desired_state: present
+  end: '2'
+  from: '2'
+  ifProf: lwrnswp-flef206
+  ifSel: eth1_2
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 1gb-auto
+- desc: qpanswp-fcore01 Eth1/24
+  desired_state: present
+  end: '49'
+  from: '49'
+  ifProf: lwrnswp-flef202
+  ifSel: eth1_49
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 100gb-auto
+- desc: qpanswp-fcore02 Eth1/24
+  desired_state: present
+  end: '50'
+  from: '50'
+  ifProf: lwrnswp-flef202
+  ifSel: eth1_50
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 100gb-auto
+- desc: qpanswp-fcore01 Eth1/23
+  desired_state: present
+  end: '49'
+  from: '49'
+  ifProf: lwrnswp-flef201
+  ifSel: eth1_49
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 100gb-auto
+- desc: qpanswp-fcore02 Eth1/23
+  desired_state: present
+  end: '50'
+  from: '50'
+  ifProf: lwrnswp-flef201
+  ifSel: eth1_50
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 100gb-auto
+- desc: lwrnfwp-fedge01 Eth41
+  desired_state: present
+  end: '51'
+  from: '51'
+  ifProf: lwrnswp-flef201_202
+  ifSel: eth1_51
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnfwp-fedge01-vpc
+- desc: lwrnfwp-fedge01 Eth42
+  desired_state: present
+  end: '51'
+  from: '51'
+  ifProf: lwrnswp-flef201_202
+  ifSel: eth1_51
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnfwp-fedge01-vpc
+- desc: lwrnfwp-fedge02 Eth41
+  desired_state: present
+  end: '52'
+  from: '52'
+  ifProf: lwrnswp-flef201_202
+  ifSel: eth1_52
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnfwp-fedge02-vpc
+- desc: lwrnfwp-fedge02 Eth42
+  desired_state: present
+  end: '52'
+  from: '52'
+  ifProf: lwrnswp-flef201_202
+  ifSel: eth1_52
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnfwp-fedge02-vpc
+- desc: lwrnapv-sdpin01 Card4/P1
+  desired_state: present
+  end: '49'
+  from: '49'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_49
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpin01-int-vpc
+- desc: lwrnapv-sdpin01 Card4/P2
+  desired_state: present
+  end: '49'
+  from: '49'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_49
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpin01-int-vpc
+- desc: lwrnapv-sdpex01 Card4/P1
+  desired_state: present
+  end: '50'
+  from: '50'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_50
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpex01-int-vpc
+- desc: lwrnapv-sdpex01 Card4/P2
+  desired_state: present
+  end: '50'
+  from: '50'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_50
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpex01-int-vpc
+- desc: lwrnapv-sdpex01 Card3/P0
+  desired_state: present
+  end: '1'
+  from: '1'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_1
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpex01-ext-vpc
+- desc: lwrnapv-sdpex01 Card3/P1
+  desired_state: present
+  end: '2'
+  from: '2'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_2
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpex01-ext-vpc
+- desc: lwrnapv-sdpex01 Card3/P2
+  desired_state: present
+  end: '1'
+  from: '1'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_1
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpex01-ext-vpc
+- desc: lwrnapv-sdpex01 Card3/P3
+  desired_state: present
+  end: '2'
+  from: '2'
+  ifProf: lwrnswp-flef207_208
+  ifSel: eth1_2
+  iftype: vpc
+  lfblk: '1'
+  polGrp: lwrnapv-sdpex01-ext-vpc

@@ -1,0 +1,109 @@
+interface_selectors:
+- desc: Q0ANSTP-INF02T Node1/Eth9
+  desired_state: present
+  end: '9'
+  from: '9'
+  ifProf: qpanswp-flef219
+  ifSel: eth1_9
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node1/Eth9
+  desired_state: present
+  end: '9'
+  from: '9'
+  ifProf: qpanswp-flef219
+  ifSel: eth1_9
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node1/Eth10
+  desired_state: present
+  end: '9'
+  from: '9'
+  ifProf: qpanswp-flef220
+  ifSel: eth1_9
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node1/Eth10
+  desired_state: present
+  end: '9'
+  from: '9'
+  ifProf: qpanswp-flef220
+  ifSel: eth1_9
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node2/Eth9
+  desired_state: present
+  end: '10'
+  from: '10'
+  ifProf: qpanswp-flef219
+  ifSel: eth1_10
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node2/Eth9
+  desired_state: present
+  end: '10'
+  from: '10'
+  ifProf: qpanswp-flef219
+  ifSel: eth1_10
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node2/Eth10
+  desired_state: present
+  end: '10'
+  from: '10'
+  ifProf: qpanswp-flef220
+  ifSel: eth1_10
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node2/Eth10
+  desired_state: present
+  end: '10'
+  from: '10'
+  ifProf: qpanswp-flef220
+  ifSel: eth1_10
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node3/Eth9
+  desired_state: present
+  end: '11'
+  from: '11'
+  ifProf: qpanswp-flef219
+  ifSel: eth1_11
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node3/Eth9
+  desired_state: present
+  end: '11'
+  from: '11'
+  ifProf: qpanswp-flef219
+  ifSel: eth1_11
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node3/Eth10
+  desired_state: present
+  end: '11'
+  from: '11'
+  ifProf: qpanswp-flef220
+  ifSel: eth1_11
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server
+- desc: Q0ANSTP-INF02T Node3/Eth10
+  desired_state: present
+  end: '11'
+  from: '11'
+  ifProf: qpanswp-flef220
+  ifSel: eth1_11
+  iftype: switch_port
+  lfblk: '1'
+  polGrp: 25gb-server

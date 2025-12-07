@@ -1,0 +1,87 @@
+epg_data:
+- ap: internal-ap
+  epg: qf0-n-replicate-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: q0anstp-fnacls_a-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 205-206
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 405
+    interface: q0anstp-fnacls_b-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 205-206
+    pod: 1
+  state: present
+  tenant: qf0-storage
+- ap: netcentric
+  epg: np_qa_vlan_708
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 708
+    interface: q00nstp-fnacls_a-vpc
+    interface_mode: untagged
+    interface_type: vpc
+    leafs: 205-206
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 708
+    interface: q00nstp-fnacls_b-vpc
+    interface_mode: untagged
+    interface_type: vpc
+    leafs: 205-206
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 708
+    interface: 1/5
+    interface_mode: untagged
+    leafs: 205
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 708
+    interface: 1/5
+    interface_mode: untagged
+    leafs: 206
+    pod: 1
+  state: present
+  tenant: leg-np-qa-netcentric
+- ap: internal-ap
+  epg: qf0-n-techfound_infra-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 420
+    interface: 1/6
+    interface_mode: untagged
+    leafs: 205
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 420
+    interface: 1/6
+    interface_mode: untagged
+    leafs: 206
+    pod: 1
+  state: present
+  tenant: qf0-techfound_infra
+- ap: internal-ap
+  epg: qf0-n-storage-epg
+  interface_configs:
+  - deploy_immediacy: immediate
+    encap_id: 404
+    interface: q0anstp-fnacls_a-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 205-206
+    pod: 1
+  - deploy_immediacy: immediate
+    encap_id: 404
+    interface: q0anstp-fnacls_b-vpc
+    interface_mode: tagged
+    interface_type: vpc
+    leafs: 205-206
+    pod: 1
+  state: present
+  tenant: qf0-storage

@@ -1,0 +1,75 @@
+---
+
+- name: add ANP & EPG
+  hosts: mso
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - uid_pwd.yaml
+    - ndo_data/ndo_schema_bd_epg_vars.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+      use_ssl: true 
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+
+
+  tasks:
+
+
+
+    - name: Create the Application Profiles
+      mso_schema_template_anp:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        anp: "{{ item.name }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ anps }}"
+      when: anps | length > 0
+      tags:
+        - "build_ap" 
+
+
+    - name: Create Endpoint Groups
+      mso_schema_template_anp_epg:
+        <<: *connection_details
+        schema: "{{ item.epg_schema }}"
+        template: "{{ item.epg_template }}"
+        anp: "{{ item.epg_anp }}"
+        epg: "{{ item.epg_name }}"
+        description: "{{ item.epg_desc }}"
+        bd:
+          name: "{{ item.bd }}"
+          schema: "{{ item.bd_schema }}"
+          template: "{{ item.bd_template }}"
+        state: "{{ item.state }}"
+      delegate_to: localhost
+      loop: "{{ epgs }}"
+      when: epgs | length > 0
+      tags:
+        - "build_epg" 
+
+
+    - name: deploy new template or updates
+      cisco.mso.ndo_schema_template_deploy:
+        <<: *connection_details
+        schema: "{{ item.schema_name }}"
+        template: "{{ item.template_name }}"
+        state: deploy
+      delegate_to: localhost
+      loop: "{{ template_to_deploy }}"
+      tags:
+        - "deploy" 
+   
+#usage: ansible-playbook --ask-vault-pass 2e-MSO-AddEPG.yaml -i hosts -vvv

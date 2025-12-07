@@ -1,0 +1,101 @@
+- name: Add Fabric Details
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+  vars_files:
+    - datasets/SoT/fabric_vars.yaml
+    - uid_pwd.yaml
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: "{{ validate_certs }}"
+
+  tasks:
+    - name: Filter fabric list by target_fabric
+      set_fact:
+        selected_fabric: >-
+          {{ fabric | selectattr('fabric_name', 'equalto', target_fabric) | list }}
+
+    - name: Add a new NTP policy
+      cisco.aci.aci_ntp_policy:
+        <<: *connection_details
+        ntp_policy: default
+        admin_state: enabled
+        state: present
+
+    - name: Add a new pod profile
+      cisco.aci.aci_fabric_pod_profile:
+        <<: *connection_details
+        name: default
+        state: present
+
+    - name: Add a new fabric pod policy group
+      cisco.aci.aci_fabric_pod_policy_group:
+        <<: *connection_details
+        name: default
+        snmp_policy: default
+        bgp_rr_policy: default
+        date_time_policy: default
+        coop_group_policy: default
+        isis_policy: default
+        management_access_policy: default
+        macsec_policy: default
+        state: present
+
+    - name: Add a new pod selector with type all
+      cisco.aci.aci_fabric_pod_selector:
+        <<: *connection_details
+        pod_profile: default
+        name: pod_selector
+        type: all
+        policy_group: default
+        state: present
+    
+    - name: Add a new DNS profile with a out-of-band management EPG
+      cisco.aci.aci_dns_profile:
+        <<: *connection_details
+        dns_profile: default
+        management_epg: default
+        management_epg_type: ooband
+        state: present
+    - name: Add a new DNS domain per fabric
+      cisco.aci.aci_dns_domain:
+        <<: *connection_details
+        dns_profile: default
+        domain: "{{ item.dns_domain }}"
+        state: present
+      loop: "{{ selected_fabric }}"
+      loop_control:
+        label: "{{ item.fabric_name }}"
+  
+    - name: Add a new DNS provider
+      cisco.aci.aci_dns_provider:
+        <<: *connection_details
+        dns_profile: default
+        address: "{{ item.1 }}"
+        state: present
+      loop: "{{ selected_fabric | subelements('dns_servers') }}"
+      loop_control:
+        label: "{{ item.0.fabric_name }} -> {{ item.1 }}"
+  
+
+    - name: Add NTP servers from selected fabric
+      cisco.aci.aci_ntp_server:
+        <<: *connection_details
+        ntp_policy: default
+        ntp_server: "{{ item.1 }}"
+        min_poll: 4
+        max_poll: 6
+        preferred: true
+        epg_name: default
+        epg_type: oob
+        state: present
+      loop: "{{ selected_fabric | subelements('ntp_servers') }}"
+      loop_control:
+        label: "{{ item.0.fabric_name }} -> {{ item.1 }}"

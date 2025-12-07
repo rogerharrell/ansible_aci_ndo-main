@@ -1,0 +1,6 @@
+qf0-common-to-qacore,qf0-common-to-palo-internal-l3out,qf0-common-to-internal-f5s-l3out,qf0-common-to-palo-dmz-l3out,qf0-common-to-dmz-f5s-l3out
+"{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}"
+"{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}"
+"{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}"
+"{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}"
+"{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-int', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}","{'vrf': 'qf0-dmz', 'description': ''}"

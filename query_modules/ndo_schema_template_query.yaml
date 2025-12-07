@@ -1,0 +1,132 @@
+
+- name: deploy Schema
+  hosts: mso
+  connection: local
+  gather_facts: false
+  #comment
+
+  vars_files:
+    - ../uid_pwd.yaml
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      #login_domain: "{{ mso_login_domain }}"
+      validate_certs: "{{ validate_certs }}"
+      use_ssl: true 
+    ansible_connection: ansible.netcommon.httpapi
+    ansible_network_os: cisco.nd.nd
+    ansible_httpapi_use_ssl: True
+
+  tasks:
+    - name: Query all schemas
+      cisco.mso.mso_schema:
+        <<: *connection_details
+        state: query
+      delegate_to: localhost
+      register: query_result
+    - name: Export displayNames to YAML file
+      copy:
+        content: "{{ query_result.current | map(attribute='displayName') | list | to_nice_yaml }}"
+        dest: "./datasets/temp_yaml/schema_displaynames.yaml"
+      delegate_to: localhost
+    - name: Create list of display names
+      set_fact:
+        display_names: "{{ query_result.current | map(attribute='displayName') | list }}"
+    - name: Print display names
+      debug:
+        var: display_names
+    - name: Query all templates
+      cisco.mso.mso_schema_template:
+        <<: *connection_details
+        tenant: common
+        schema: global-routing
+        state: query
+      register: query_result2
+    - name: Print display names
+      debug:
+        var: query_result
+    - name: Export displayNames to YAML file
+      copy:
+        content: "{{ query_result.current | to_nice_yaml }}"
+        dest: "./datasets/temp_yaml/schema_current.yaml"
+      delegate_to: localhost
+
+    - name: Create list of display names and template details
+      set_fact:
+        schema_info: "{{ query_result.current | json_query('[].{displayName: displayName, templates: templates[].{name: name, tenantId: tenantId}}') | list }}"
+
+    - name: Print schema info
+      debug:
+        var: schema_info
+    - name: Export schema_info to YAML file
+      copy:
+        content: "{{ schema_info | to_nice_yaml }}"
+        dest: "./datasets/temp_yaml/schema_info.yaml"
+      delegate_to: localhost
+    - name: Query all tenants
+      cisco.mso.mso_tenant:
+        <<: *connection_details
+        state: query
+      register: query_result_tenant
+    - name: Create list of display names and tenant id details
+      set_fact:
+        tenant_info: "{{ query_result_tenant.current | json_query('[].{displayName: displayName, name: name, id: id}') | list }}"
+    - name: Export tenant_info to YAML file
+      copy:
+        content: "{{ tenant_info | to_nice_yaml }}"
+        dest: "./datasets/temp_yaml/tenant_info.yaml"
+    - name: Export query_result_tenant to YAML file
+      copy:
+        content: "{{ query_result_tenant | to_nice_yaml }}"
+        dest: "./datasets/temp_yaml/query_result_tenant.yaml"
+      delegate_to: localhost
+
+    - name: Debug schema_info
+      debug:
+        msg:
+          - "Schema Info Type: {{ schema_info | type_debug }}"
+          - "Schema Info Content: {{ schema_info | default('MISSING') }}"
+
+    - name: Debug tenant_info
+      debug:
+        msg:
+          - "Tenant Info Type: {{ tenant_info | type_debug }}"
+          - "Tenant Info Content: {{ tenant_info | default('MISSING') }}"
+
+    - name: Set default empty values if needed
+      set_fact:
+        schema_info: "{{ schema_info | default([]) }}"
+        tenant_info: "{{ tenant_info | default([]) }}"
+
+    - name: Update schema_info with tenant displaynames
+      set_fact:
+        schema_info_updated: >-
+          [
+            {% for schema in (schema_info | default([])) %}
+            {
+              'schema-name': '{{ schema.displayName | default("") }}',
+              'templates': [
+                {% for template in (schema.templates | default([])) %}
+                {% set matched_tenants = (tenant_info | default([]) | selectattr('id', 'equalto', template.tenantId) | list) %}
+                {
+                  'name': '{{ template.name | default("") }}',
+                  'tenantId': '{{ template.tenantId | default("") }}',
+                  'TenantName': '{{ (matched_tenants[0].displayName if matched_tenants else "") }}'
+                }{{ '' if loop.last else ',' }}
+                {% endfor %}
+              ]
+            }{{ '' if loop.last else ',' }}
+            {% endfor %}
+          ]
+
+    - name: Show updated schema_info
+      debug:
+        var: schema_info_updated
+
+    - name: Export schema_info_updated to YAML file
+      copy:
+        content: "{{ schema_info_updated | to_nice_yaml }}"
+        dest: "./datasets/temp_yaml/schema_info_updated.yaml"
+      delegate_to: localhost

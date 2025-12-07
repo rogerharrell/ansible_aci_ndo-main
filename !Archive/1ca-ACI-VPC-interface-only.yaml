@@ -1,0 +1,77 @@
+- name: deploy VPC
+  hosts: aci
+  connection: local
+  gather_facts: false
+
+
+
+
+
+  vars:
+    connection_details: &connection_details
+      hostname: "{{ ansible_host }}"
+      username: "{{ username }}"
+      password: "{{ password }}"
+      use_ssl: true
+      port: 443
+      validate_certs: "{{ validate_certs }}"
+  
+  vars_files:
+    - uid_pwd.yaml
+    - aci_data/aci-interface_selectors_vpc.yaml
+
+  tasks:
+  ################################################
+  #####     NODE AND INTERFACE PROFILES       ####
+  ################################################
+    
+    - name: Create Leaf VPC or PC Port Policy Group
+      cisco.aci.aci_interface_policy_leaf_policy_group:
+        <<: *connection_details
+        lag_type: "{{ leaf.lag_type }}"
+        link_level_policy: "{{ leaf.link_level }}"
+        policy_group: "{{ leaf.name}}"
+        lldp_policy: "{{ leaf.lldp }}"
+        port_channel_policy: "{{ leaf.portchannel }}"
+        aep: "{{ leaf.aep }}"
+        description: "{{ leaf.desc }}"
+        state: "{{ leaf.desired_state }}"
+      loop: "{{ interface_policy_group.leaf.vpc_pc }}"
+      loop_control:
+        loop_var: leaf
+        label: "{{ leaf.name }} for {{ leaf.lag_type }} for {{ leaf.link_level }} for {{ leaf.lldp }} for {{ leaf.portchannel }} for {{ leaf.aep }} for {{ leaf.desc }} for {{ leaf.desired_state }}"
+    - name: Associate Interface Selector to Interface Leaf Profile
+      cisco.aci.aci_access_port_to_interface_policy_leaf_profile:
+        <<: *connection_details
+        leaf_interface_profile: "{{ leaf_inf.ifProf}}"
+        access_port_selector: "{{ leaf_inf.ifSel}}"
+        interface_type: "{{ leaf_inf.iftype }}"
+        leaf_port_blk: "{{ leaf_inf.lfblk  }}"
+        from_port: "{{ leaf_inf.from }}"
+        to_port: "{{ leaf_inf.end }}"
+        policy_group: "{{ leaf_inf.polGrp}}"
+        description: "{{ leaf_inf.desc}}"
+        state: "{{ leaf_inf.desired_state }}"
+      loop: "{{ interface_selectors }}"
+      loop_control:
+        loop_var: leaf_inf
+        label: "{{ leaf_inf.ifProf }} for {{ leaf_inf.ifSel }} for {{ leaf_inf.iftype }} for {{ leaf_inf.lfblk }} for {{ leaf_inf.from }} for {{ leaf_inf.end }} for {{ leaf_inf.polGrp }} for {{ leaf_inf.desc }} for {{ leaf_inf.desired_state }}"    
+    - name: Associate Interface Selector to Interface Leaf Profile
+      cisco.aci.aci_access_port_to_interface_policy_leaf_profile:
+        <<: *connection_details
+        leaf_interface_profile: "{{ leaf_inf.ifProf}}"
+        access_port_selector: "{{ leaf_inf.ifSel}}"
+        interface_type: "{{ leaf_inf.iftype }}"
+        leaf_port_blk: "{{ leaf_inf.lfblk  }}"
+        from_port: "{{ leaf_inf.from }}"
+        to_port: "{{ leaf_inf.end }}"
+        policy_group: "{{ leaf_inf.polGrp}}"
+        description: "{{ leaf_inf.desc}}"
+        state: "{{ leaf_inf.desired_state }}"
+      loop: "{{ interface_selectors }}"
+      loop_control:
+        loop_var: leaf_inf
+        label: "{{ leaf_inf.ifProf }} for {{ leaf_inf.ifSel }} for {{ leaf_inf.iftype }} for {{ leaf_inf.lfblk }} for {{ leaf_inf.from }} for {{ leaf_inf.end }} for {{ leaf_inf.polGrp }} for {{ leaf_inf.desc }} for {{ leaf_inf.desired_state }}"
+
+
+
